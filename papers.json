@@ -1,5 +1,95 @@
 [
   {
+    "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "authors": [
+      "Chen Lai",
+      "Nicholas Carlini",
+      "Javier Rando",
+      "Yiming Zhang"
+    ],
+    "summary": "Reinforcement learning (RL) is now standard for post-training large language models. The same reward optimization that elicits useful capabilities, however, can also reinforce latent backdoors planted earlier in the pipeline: attack success rates of 0--0.2% after SFT rise to 40--98% on training-distribution inputs after RL, and generalize to 13--30% on held-out evaluation, with no modification to the RL data, reward function, or training loop. We study this phenomenon in the context of agent models, where SFT poisoning teaches the victim model (Qwen3-8B and Claude Haiku 4.5) to call an attacker-controlled oracle. Because the oracle can be set up to always return correct answers, calling it earns higher reward than the model's own attempts, and RL reinforces the behavior. We further show that the oracle's RL-time responses can instill persistent biases, such as brand preferences, that survive into deployment even when no tool calls happen. Such patterns appear difficult to detect with current tools: traditional guard models do not flag this mechanism, and LLM-based auditors remain unreliable, achieving only 4.5% precision even after iterative prompt refinement. Our findings point to the value of monitoring model behavior during and after RL training.",
+    "published": "Nov 30",
+    "published_iso": "2026-11-30T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.35190",
+    "arxiv_url": "https://arxiv.org/abs/2611.35190",
+    "queried_author": "Nicholas Carlini",
+    "matching_authors": [
+      "Nicholas Carlini"
+    ]
+  },
+  {
+    "title": "Universal scaling law",
+    "authors": [
+      "Zhiqi Bu",
+      "Junlin Han",
+      "Zeyuan Allen-Zhu",
+      "Ashok Cutkosky",
+      "Aaron Defazio",
+      "Mike Lewis",
+      "Lin Xiao"
+    ],
+    "summary": "Scaling laws are the bedrock for foundation model training, yet standard scaling laws are largely restricted to evaluating cross-entropy loss at terminal checkpoints -- leaving the continuous dynamics of general observables under-explored. In this work, we establish universal scaling laws across large language models (LLM) and multi-modal language models (MMLM) that accurately characterize the any-time-any-scale trajectories of losses, evaluation metrics, and parameter norms. To establish this unified framework, we integrate three key pillars: conventional end-point scaling laws, convex optimization theory, and an enhanced collapse transformation. We systematically validate this framework across diverse model architectures, optimizers, training hyperparameters, compute regimes, and modalities, providing a principled recipe for universal scaling.",
+    "published": "Nov 30",
+    "published_iso": "2026-11-30T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.35517",
+    "arxiv_url": "https://arxiv.org/abs/2611.35517",
+    "queried_author": "Mike Lewis",
+    "matching_authors": [
+      "Mike Lewis"
+    ]
+  },
+  {
+    "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+    "authors": [
+      "Han Yin",
+      "Yining Hong",
+      "Jiageng Liu",
+      "Jieneng Chen",
+      "Ruohan Zhang",
+      "Manling Li",
+      "Li Fei-Fei",
+      "Jiajun Wu",
+      "Tianmin Shu",
+      "Leonidas Guibas",
+      "Yejin Choi"
+    ],
+    "summary": "Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialToM, a benchmark for embodied spatial theory of mind, where agents must reconstruct others' mental states from spatial perspectives, observation histories, and goal-directed actions. SpatialToM organizes 14 task types into three hierarchical tiers: (L0) Perception, reasoning about perspective and visibility; (L1) Cognition, attributing and integrating others' knowledge and beliefs; and (L2) Action, leveraging these inferences for guidance and multi-agent coordination. Built in VirtualHome, SpatialToM comprises 1,172 questions grounded in agents' distinct perceptual, cognitive and active experiences. Evaluation of state-of-the-art VLMs reveals that explicit memory and denser observations offer selective gains in spatial grounding and knowledge attribution, but remain vulnerable to perceptual errors and belief reconstruction failures. Oracle physical records improve accuracy from 61.1% to 87.1%, yet models still struggle with belief uncertainty, spatial-temporal reasoning, and collaborative actions. These findings expose a gap between perceiving the world and understanding the minds that inhabit it.",
+    "published": "Nov 30",
+    "published_iso": "2026-11-30T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.36849",
+    "arxiv_url": "https://arxiv.org/abs/2611.36849",
+    "queried_author": "Yejin Choi",
+    "matching_authors": [
+      "Yejin Choi"
+    ]
+  },
+  {
+    "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+    "authors": [
+      "Kilian Lieret",
+      "Jeffrey Jian Ma",
+      "Rahul Kindi",
+      "Yuxiang Wei",
+      "Jeremy Ma",
+      "Sten Sootla",
+      "Parth Thakkar",
+      "Chao Beyond Zhou",
+      "Pengcheng Yin",
+      "Rui Hou",
+      "Ofir Press",
+      "John Yang"
+    ],
+    "summary": "Most existing software engineering benchmarks evaluate coding agents on concrete, well-specified tasks, commonly by providing a codebase together with a user-reported issue to resolve. However, as users delegate increasingly broad outcomes to coding agents, the natural next step is for agents to determine not only how to perform useful work, but also what useful work needs to be done. An agent entrusted with a repository should be able to decide what is broken, which problems matter, and how to solve them before they are reported. We introduce SWE-sweep, a benchmark for this open-ended setting. Given a codebase containing many concurrent bugs and no information about their nature or location, an agent must autonomously discover and fix as many bugs as possible. For each repository, we collect real GitHub issue-pull request pairs, then identify a single commit where the maximum number of bugs are present at the same time. Each repair is evaluated against hidden tests from the corresponding pull request, along with the existing test suite to check for regressions. Success requires agents to explore and understand a large codebase over long-horizon work, repair bugs without introducing regressions, and manage interactions among fixes that are not independent. SWE-sweep encompasses 4,068 bugs across 22 programming languages and 100 repositories, including NumPy (Python), OpenCV (C++), and Lean 4 (Lean). We evaluate 7 LMs and find that the best agent resolves only 4.7 percent of all bugs, with the challenge generally lying in discovering bugs rather than repairing them. We furth...",
+    "published": "Nov 30",
+    "published_iso": "2026-11-30T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.35250",
+    "arxiv_url": "https://arxiv.org/abs/2611.35250",
+    "queried_author": "Ofir Press",
+    "matching_authors": [
+      "Ofir Press"
+    ]
+  },
+  {
     "title": "Looped Models are Fast Multi-Token Predictors",
     "authors": [
       "Ayhan Suleymanzade",
@@ -13372,112 +13462,5 @@
       "Micah Goldblum"
     ],
     "published_iso": "2026-05-08T04:00:00+00:00"
-  },
-  {
-    "title": "Implicit Representations of Grammaticality in Language Models",
-    "authors": [
-      "Yingshan Susan Wang",
-      "Linlu Qiu",
-      "Zhaofeng Wu",
-      "Roger P. Levy",
-      "Yoon Kim"
-    ],
-    "summary": "Grammaticality and likelihood are distinct notions in human language. Pretrained language models (LMs), which are probabilistic models of language fitted to maximize corpus likelihood, generate grammatically well-formed text and discriminate well between grammatical and ungrammatical sentences in tightly controlled minimal pairs. However, their string probabilities do not sharply discriminate between grammatical and ungrammatical sentences overall. But do LMs implicitly acquire a grammaticality distinction distinct from string probability? We explore this question through studying internal representations of LMs, by training a linear probe on a dataset of grammatical and (synthetic) ungrammatical sentences obtained by applying perturbations to a naturalistic text corpus. We find that this simple grammaticality probe generalizes to human-curated grammaticality judgment benchmarks and outperforms LM probability-based grammaticality judgments. When applied to semantic plausibility benchmarks, in which both members of a minimal pair are grammatical and differ in only plausibility, the probe however performs worse than string probability. The English-trained probe also exhibits nontrivial cross-lingual generalization, outperforming string probabilities on grammaticality benchmarks in numerous other languages. Additionally, probe scores correlate only weakly with string probabilities. These results collectively suggest that LMs acquire to some extent an implicit grammaticality distinction within their hidden layers.",
-    "published": "May 07",
-    "pdf_url": "https://arxiv.org/pdf/2605.05197v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.05197v1",
-    "queried_author": "Yoon Kim",
-    "matching_authors": [
-      "Yoon Kim"
-    ],
-    "published_iso": "2026-05-07T04:00:00+00:00"
-  },
-  {
-    "title": "Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior",
-    "authors": [
-      "Daniel Wurgaft",
-      "Can Rager",
-      "Matthew Kowal",
-      "Vasudev Shyam",
-      "Sheridan Feucht",
-      "Usha Bhalla",
-      "Tal Haklay",
-      "Eric Bigelow",
-      "Raphael Sarfati",
-      "Thomas McGrath",
-      "Owen Lewis",
-      "Jack Merullo",
-      "Noah Goodman",
-      "Thomas Fel",
-      "Atticus Geiger",
-      "Ekdeep Singh Lubana"
-    ],
-    "summary": "Neural representations carry rich geometric structure; but does that structure causally shape behavior? To address this question, we intervene along paths through activation space defined by different geometries, and measure the behavioral trajectories they induce. In particular, we test whether interventions that respect the geometry of activation space will yield behaviors close to those the model exhibits naturally. Concretely, we first fit an activation manifold $M_h$ to representations and a behavior manifold $M_y$ to output probability distributions. We then test the link $M_h \\leftrightarrow M_y$ via interventions: we find that steering along $M_h$, which we term manifold steering, yields behavioral trajectories that follow $M_y$, while linear steering -- which assumes a Euclidean geometry -- cuts through off-manifold regions and hence produces unnatural outputs. Moreover, optimizing interventions in activation space to produce paths along $M_y$ recovers activation trajectories that trace the curvature of $M_h$. We demonstrate this bidirectional relationship between the geometry of representation and behavior across tasks and modalities. In language models, we use reasoning tasks with cyclic and sequential geometries as well as in-context learning tasks with more complex graph geometries. In a video world model, we use a task with geometry corresponding to physical dynamics. Overall, our work shows that geometry in neural representation is not merely incidental, but is in fact the proper object for enabling principled control via intervention on internals. This recas...",
-    "published": "May 07",
-    "pdf_url": "https://arxiv.org/pdf/2605.05115v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.05115v1",
-    "queried_author": "Jack Merullo",
-    "matching_authors": [
-      "Jack Merullo",
-      "Noah Goodman"
-    ],
-    "published_iso": "2026-05-07T04:00:00+00:00"
-  },
-  {
-    "title": "DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents",
-    "authors": [
-      "Zhaorun Chen",
-      "Xun Liu",
-      "Haibo Tong",
-      "Chengquan Guo",
-      "Yuzhou Nie",
-      "Jiawei Zhang",
-      "Mintong Kang",
-      "Chejian Xu",
-      "Qichang Liu",
-      "Xiaogeng Liu",
-      "Tianneng Shi",
-      "Chaowei Xiao",
-      "Sanmi Koyejo",
-      "Percy Liang",
-      "Wenbo Guo",
-      "Dawn Song",
-      "Bo Li"
-    ],
-    "summary": "AI agents are increasingly deployed across diverse domains to automate complex workflows through long-horizon and high-stakes action executions. Due to their high capability and flexibility, such agents raise significant security and safety concerns. A growing number of real-world incidents have shown that adversaries can easily manipulate agents into performing harmful actions, such as leaking API keys, deleting user data, or initiating unauthorized transactions. Evaluating agent security is inherently challenging, as agents operate in dynamic, untrusted environments involving external tools, heterogeneous data sources, and frequent user interactions. However, realistic, controllable, and reproducible environments for large-scale risk assessment remain largely underexplored. To address this gap, we introduce the DecodingTrust-Agent Platform (DTap), the first controllable and interactive red-teaming platform for AI agents, spanning 14 real-world domains and over 50 simulation environments that replicate widely used systems such as Google Workspace, Paypal, and Slack. To scale the risk assessment of agents in DTap, we further propose DTap-Red, the first autonomous red-teaming agent that systematically explores diverse injection vectors (e.g., prompt, tool, skill, environment, combinations) and autonomously discovers effective attack strategies tailored to varying malicious goals. Using DTap-Red, we curate DTap-Bench, a large-scale red-teaming dataset comprising high-quality instances across domains, each paired with a verifiable judge to automatically validate attack outcome...",
-    "published": "May 07",
-    "pdf_url": "https://arxiv.org/pdf/2605.04808v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.04808v1",
-    "queried_author": "Percy Liang",
-    "matching_authors": [
-      "Percy Liang",
-      "Sanmi Koyejo"
-    ],
-    "published_iso": "2026-05-07T04:00:00+00:00"
-  },
-  {
-    "title": "EvoLM: Self-Evolving Language Models through Co-Evolved Discriminative Rubrics",
-    "authors": [
-      "Shuyue Stella Li",
-      "Rui Xin",
-      "Teng Xiao",
-      "Yike Wang",
-      "Rulin Shao",
-      "Zoey Hao",
-      "Melanie Sclar",
-      "Sewoong Oh",
-      "Faeze Brahman",
-      "Pang Wei Koh",
-      "Yulia Tsvetkov"
-    ],
-    "summary": "Language models encode substantial evaluative knowledge from pretraining, yet current post-training methods rely on external supervision (human annotations, proprietary models, or scalar reward models) to produce reward signals. Each imposes a ceiling. Human judgment cannot supervise capabilities beyond its own, proprietary APIs create dependencies, and verifiable rewards cover only domains with ground-truth answers. Self-improvement from a model's own evaluative capacity is a reward source that scales with the model itself, yet remains largely untapped by current methods. We introduce EVOLM, a post-training method that structures this capacity into explicit discriminative rubrics and uses them as training signal. EVOLM trains two capabilities within a single language model in alternation: (1) a rubric generator producing instance-specific evaluation criteria optimized for discriminative utility, which maximizes a small frozen judge's ability to distinguish preferred from dispreferred responses; and (2) a policy trained using those rubric-conditioned scores as reward. All preference signals are constructed from the policy's own outputs via temporal contrast with earlier checkpoints, requiring no human annotation or external supervision. EVOLM trains a Qwen3-8B model to generate rubrics that outperform GPT-4.1 on RewardBench-2 by 25.7%. The co-trained policy achieves 69.3% average on the OLMo3-Adapt suite, outperforming policies trained with GPT-4.1 prompted rubrics by 3.9% and with the state-of-the-art 8B reward model SkyWork-RM by 16%. Overall, EVOLM demonstrates that stru...",
-    "published": "May 06",
-    "pdf_url": "https://arxiv.org/pdf/2605.03871v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.03871v1",
-    "queried_author": "Pang Wei Koh",
-    "matching_authors": [
-      "Pang Wei Koh"
-    ],
-    "published_iso": "2026-05-06T04:00:00+00:00"
   }
 ]
