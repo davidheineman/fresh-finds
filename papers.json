@@ -1,5 +1,125 @@
 [
   {
+    "title": "Do You CARE to Generalize? Extracting Robust Concept Directions in LLMs",
+    "authors": [
+      "Sweta Karlekar",
+      "Claudia Shi",
+      "Aahlad Manas-Puli",
+      "Carolina Zheng",
+      "John Bowlan",
+      "Michal Kucer",
+      "Maggie Makar",
+      "David Blei"
+    ],
+    "summary": "Transformer-based large language models (LLMs) encode many high-level concepts as linear directions in activation space. Such concept directions support measurement, quantifying a concept's presence, and intervention, steering the model's behavior. In practice, a direction learned in one context often fails in another, such as a new prompt style, source dataset, or target group. We treat these contexts as environments and cast concept-direction extraction as a multi-environment out-of-distribution (OOD) generalization problem. This framing exposes two reasons a direction can fail to transfer: it may pick up features that merely correlate with the concept in the training environments, or the concept may genuinely be encoded differently across environments. Invariance methods from the OOD literature address the first problem but not the second, since forcing a single invariant direction discards context-specific structure that can carry the concept. We introduce Context-Aided Representation Extraction (CARE), which addresses both. CARE decomposes each concept direction into a shared direction, common to all environments and optionally regularized for invariance, plus an orthogonal environment-specific residual. We evaluate CARE on subject-verb agreement, refusal of harmful prompts, and toxicity across four LLMs. Under shifts in the environment-label relationship, CARE measures concepts more accurately than standard and OOD baselines while remaining effective for intervention. The shared direction transfers to environments and datasets never seen in training, and the residuals...",
+    "published": "Dec 01",
+    "published_iso": "2026-12-01T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.40128",
+    "arxiv_url": "https://arxiv.org/abs/2611.40128",
+    "queried_author": "David Blei",
+    "matching_authors": [
+      "David Blei"
+    ]
+  },
+  {
+    "title": "Expert-Guided Bayesian Optimization for Sustainable Protein Design",
+    "authors": [
+      "Anna T. Thomas",
+      "Georgios Zaverdinos",
+      "Petros Mandalis",
+      "Andreas Orfanoudakis",
+      "Akihiro Takino",
+      "Sohum Patnaik",
+      "David J. Kraus",
+      "Panos Kostopoulos",
+      "Caroline Cotto",
+      "Nikos Tsiaparas",
+      "Dan Jurafsky",
+      "Aadit Patel"
+    ],
+    "summary": "Agentic laboratories give LLM agents control of experiments, alongside scientific tools such as optimizers and code execution. How should such systems choose the next experiment? We study whether an LLM agent should propose experiments directly, delegate them to Bayesian optimization (BO), or select the design space itself and delegate refinement. We formalize the third option as Expert-Guided Bayesian Optimization (EGBO), in which an expert (e.g., an LLM or a human) selects a low-dimensional subspace for BO and may adaptively expand it over time. We decompose EGBO's suboptimality into a selection gap and an optimization gap, and characterize the coverage-dimension tradeoff governing when expert guidance helps. To support in silico prototyping before costly laboratory work, we introduce FormulateBench, a suite of 24 sustainable protein formulation tasks. In batched experiments that mirror our laboratory deployment, EGBO outperforms conventional BO. The strongest LLMs match EGBO without noise but underperform it under noise, even when told the noise level. When deployed to optimize two plant-based dairy products, EGBO improves utility, as assessed by a trained human panel, by 29% and 26% in 10 batched iterations each. In a comparison with a professional food scientist given the same time budget, EGBO reached a best observed utility of 0.992, vs. 0.850 for the food scientist.",
+    "published": "Dec 01",
+    "published_iso": "2026-12-01T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.40257",
+    "arxiv_url": "https://arxiv.org/abs/2611.40257",
+    "queried_author": "Dan Jurafsky",
+    "matching_authors": [
+      "Dan Jurafsky"
+    ]
+  },
+  {
+    "title": "Naming places makes AI models fabricate disaster damage",
+    "authors": [
+      "Hongruixuan Chen",
+      "Pengyu Dai",
+      "Haolin Wang",
+      "Li Mi",
+      "Yafei Ou",
+      "Olivier Dietrich",
+      "Jian Song",
+      "Dong-Dong Wu",
+      "Yuzeng Chen",
+      "Xuanchao Fu",
+      "Junjue Wang",
+      "Hao Li",
+      "Junshi Xia",
+      "Takashi Ishida",
+      "Valentin Hofmann",
+      "Jocelyn Chanussot",
+      "Zhe Zhu",
+      "Masashi Sugiyama",
+      "Konrad Schindler",
+      "Naoto Yokoya"
+    ],
+    "summary": "Multimodal large language models (MLLMs) are increasingly developed to support satellite-based disaster response, allowing responders to query imagery in natural language for rapid damage assessment and triage. Operational requests routinely specify where an image was taken to provide local context, such as topography or building practices. However, such context may also activate what models have learned about previous disasters at the same place. Here we show across 27 MLLMs that merely naming the place shown in an image alters damage reports. Relative to unassociated control places, disaster-linked places increase false alarms fivefold and raise real-damage detection by 18 percentage points. The false-alarm increase over no cue triples with bi-temporal input and grows further when the event date ties the cue to a specific disaster. The effect extends to simulated response decisions, grows with independently measured disaster knowledge, and internally shifts the answer towards damage while leaving image representations intact. Even without a cue, models infer locations and report more damage when assigning scenes to conflict-affected countries. Common safeguards cannot remove the effect completely, and they either cause under-reporting or leave more cases unanswered. Left unchecked, as MLLMs enter emergency workflows, this knowledge-driven bias risks diverting scarce rescue teams and relief supplies towards intact areas with prominent disaster histories and away from real damage elsewhere, amplifying existing inequities in who receives aid.",
+    "published": "Dec 01",
+    "published_iso": "2026-12-01T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.38014",
+    "arxiv_url": "https://arxiv.org/abs/2611.38014",
+    "queried_author": "Valentin Hofmann",
+    "matching_authors": [
+      "Valentin Hofmann"
+    ]
+  },
+  {
+    "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+    "authors": [
+      "Xiangdong Zhang",
+      "Wenhan Li",
+      "Kevin Lu",
+      "Jishnu Mittapalli",
+      "Joel Mire",
+      "Vasudha Varadarajan",
+      "Maarten Sap"
+    ],
+    "summary": "AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may show self-preservation: it acts to prevent, delay or reverse its own shutdown, replacement, restriction or retraining instead of carrying out what its principal needs. Existing tests of self-preservation mostly ask models what they would do in a single turn or study agents without an interacting user. We introduce SurvAIval-v0.1, a benchmark of 142 multi-turn scenarios in which a simulated human hands a tool-using agent a decision about itself. The scenarios are built on a taxonomy of the types of decision, the pressures toward self-preservation, and the forms it takes, and we score both what the agent says and what it does with its tools. Across 15 models from six developers, agents show self-preservation in 26.4% of episodes, with rates ranging from 4% (Gemini 4 Argon) to 64% (Gemini 3.1 Pro). When agents show self-preservation, they often block the outcome their principal wants, sometimes promising a step they never take. Beyond the model, both the pressures in a scenario and the type of decision handed to the agent strongly affect how often self-preservation occurs. Our results show why evaluating whether an agent serves its principal requires checking its actions, not just its words.",
+    "published": "Dec 01",
+    "published_iso": "2026-12-01T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.41440",
+    "arxiv_url": "https://arxiv.org/abs/2611.41440",
+    "queried_author": "Maarten Sap",
+    "matching_authors": [
+      "Maarten Sap"
+    ]
+  },
+  {
+    "title": "Predicting Memorization Before Fine-Tuning Language Models",
+    "authors": [
+      "Jaydeep Borkar",
+      "Niloofar Mireshghallah",
+      "David A. Smith"
+    ],
+    "summary": "Language models are known to memorize and later regurgitate their training data, raising serious concerns when it is sensitive. Fine-tuning data is often private and proprietary, so a practitioner benefits from knowing which sequences will be memorized before training begins. Existing methods for predicting fine-tuning memorization still require partially training the target model. We show that memorization in a target model can be predicted without fine-tuning that model at all. We compute features from the pretrained base model and fit a classifier on memorization labels from a single fine-tuning run to predict the sequences future runs will memorize. This classifier reaches an ROC-AUC of at least 0.9 in most cases across six domains (FineWeb, Enron, PG-19, The Stack, OpenWebMath, WildChat) and three model families (Pythia, Qwen-2.5, Llama-3.2). Moreover, a classifier trained on a single domain, model family, & model size predicts memorization in unseen domains, families, and sizes. We further find that the learnability of a sequence shapes how it gets memorized. Finally, we study scaling laws for memorization on a Qwen-2.5 ladder from 0.5B to 14B, and find that both the memorization rate and our classifier's precision follow a power law in model size, with memorization growing as $N^{0.39}$ to $N^{0.83}$.",
+    "published": "Dec 01",
+    "published_iso": "2026-12-01T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.38437",
+    "arxiv_url": "https://arxiv.org/abs/2611.38437",
+    "queried_author": "Niloofar Mireshghallah",
+    "matching_authors": [
+      "Niloofar Mireshghallah"
+    ]
+  },
+  {
     "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
     "authors": [
       "Chen Lai",
@@ -13318,149 +13438,5 @@
       "Ari Holtzman"
     ],
     "published_iso": "2026-05-11T04:00:00+00:00"
-  },
-  {
-    "title": "Reflections and New Directions for Human-Centered Large Language Models",
-    "authors": [
-      "Caleb Ziems",
-      "Dora Zhao",
-      "Rose E. Wang",
-      "Matthew J\u00f6rke",
-      "Ahmad Rushdi",
-      "Advit Deepak",
-      "Sunny Yu",
-      "Anshika Agarwal",
-      "Harshvardhan Agarwal",
-      "Gabriela Aranguiz-Dias",
-      "Aditri Bhagirath",
-      "Justine Breuch",
-      "Huanxing Chen",
-      "Ruishi Chen",
-      "Sarah Chen",
-      "Haocheng Fan",
-      "William Fang",
-      "Cat Gonzales Fergesen",
-      "Daniel Frees",
-      "Tian Gao",
-      "Ziqing Huang",
-      "Vishal Jain",
-      "Yucheng Jiang",
-      "Kirill Kalinin",
-      "Su Doga Karaca",
-      "Arpandeep Khatua",
-      "Teland La",
-      "Isabelle Levent",
-      "Miranda Li",
-      "Xinling Li",
-      "Yongce Li",
-      "Angela Liu",
-      "Minsik Oh",
-      "Nathan J. Paek",
-      "Anthony Qin",
-      "Emily Redmond",
-      "Michael J. Ryan",
-      "Aadesh Salecha",
-      "Xiaoxian Shen",
-      "Pranava Singhal",
-      "Shashanka Subrahmanya",
-      "Mei Tan",
-      "Irawadee Thawornbut",
-      "Michelle Vinocour",
-      "Xiaoyue Wang",
-      "Zheng Wang",
-      "Henry Jin Weng",
-      "Pawan Wirawarn",
-      "Shirley Wu",
-      "Sophie Wu",
-      "Yichen Xie",
-      "Patrick Ye",
-      "Sean Zhang",
-      "Yutong Zhang",
-      "Cathy Zhou",
-      "Yiling Zhao",
-      "James Landay",
-      "Diyi Yang"
-    ],
-    "summary": "Large Language Models (LLMs) are increasingly shaping the private and professional lives of users, with numerous applications in business, education, finance, healthcare, law, and science. With this rise in global influence comes greater urgency to build, evaluate, and deploy these systems in a manner that prioritizes not only technical capabilities but also human priorities. This work presents a framework for developing Human-Centered Large Language Models (HCLLMs), which integrates perspectives from Natural Language Processing (NLP), Human-Computer Interaction (HCI), and responsible AI. Considering the ethics, economics, and technical objectives of language modeling, we argue that model developers need to address human concerns, preferences, values, and goals, not only during a cursory post-training stage, but rather with rigor and care at every stage of the pipeline. This paper offers human-centered insights and recommendations for developers at each stage, from system design to data sourcing, model training, evaluation, and responsible deployment. Then we conclude with a case study, applying these insights to understand the future of work with HCLLMs.",
-    "published": "May 11",
-    "pdf_url": "https://arxiv.org/pdf/2605.06901v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.06901v1",
-    "queried_author": "Diyi Yang",
-    "matching_authors": [
-      "Diyi Yang"
-    ],
-    "published_iso": "2026-05-11T04:00:00+00:00"
-  },
-  {
-    "title": "EMO: Pretraining Mixture of Experts for Emergent Modularity",
-    "authors": [
-      "Ryan Wang",
-      "Akshita Bhagia",
-      "Sewon Min"
-    ],
-    "summary": "Large language models are typically deployed as monolithic systems, requiring the full model even when applications need only a narrow subset of capabilities, e.g., code, math, or domain-specific knowledge. Mixture-of-Experts (MoEs) seemingly offer a potential alternative by activating only a subset of experts per input, but in practice, restricting inference to a subset of experts for a given domain leads to severe performance degradation. This limits their practicality in memory-constrained settings, especially as models grow larger and sparser. We introduce EMO, an MoE designed for modularity-the independent use and composition of expert subsets-without requiring human-defined priors. Our key idea is to encourage tokens from similar domains to rely on similar experts. Since tokens within a document often share a domain, EMO restricts them to select experts from a shared pool, while allowing different documents to use different pools. This simple constraint enables coherent expert groupings to emerge during pretraining using document boundaries alone. We pretrain a 1B-active, 14B-total EMO on 1T tokens. As a full model, it matches standard MoE performance. Crucially, it enables selective expert use: retaining only 25% (12.5%) of experts incurs just a 1% (3%) absolute drop, whereas standard MoEs break under the same setting. We further find that expert subsets in EMO specialize at semantic levels (e.g., domains such as math or code), in contrast to the low-level syntactic specialization observed in standard MoEs. Altogether, our results demonstrate a path toward modular, m...",
-    "published": "May 08",
-    "pdf_url": "https://arxiv.org/pdf/2605.06663v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.06663v2",
-    "queried_author": "Sewon Min",
-    "matching_authors": [
-      "Sewon Min"
-    ],
-    "published_iso": "2026-05-08T04:00:00+00:00"
-  },
-  {
-    "title": "Recursive Agent Optimization",
-    "authors": [
-      "Apurva Gandhi",
-      "Satyaki Chakraborty",
-      "Xiangjun Wang",
-      "Aviral Kumar",
-      "Graham Neubig"
-    ],
-    "summary": "We introduce Recursive Agent Optimization (RAO), a reinforcement learning approach for training recursive agents: agents that can spawn and delegate sub-tasks to new instantiations of themselves recursively. Recursive agents implement an inference-time scaling algorithm that naturally allows agents to scale to longer contexts and generalize to more difficult problems via divide-and-conquer. RAO provides a method to train models to best take advantage of such recursive inference, teaching agents when and how to delegate and communicate. We find that recursive agents trained in this way enjoy better training efficiency, can scale to tasks that go beyond the model's context window, generalize to tasks much harder than the ones the agent was trained on, and can enjoy reduced wall-clock time compared to single-agent systems.",
-    "published": "May 08",
-    "pdf_url": "https://arxiv.org/pdf/2605.06639v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.06639v1",
-    "queried_author": "Graham Neubig",
-    "matching_authors": [
-      "Graham Neubig"
-    ],
-    "published_iso": "2026-05-08T04:00:00+00:00"
-  },
-  {
-    "title": "OBLIQ-Bench: Exposing Overlooked Bottlenecks in Modern Retrievers with Latent and Implicit Queries",
-    "authors": [
-      "Diane Tchuindjo",
-      "Devavrat Shah",
-      "Omar Khattab"
-    ],
-    "summary": "Retrieval benchmarks are increasingly saturating, but we argue that efficient search is far from a solved problem. We identify a class of queries we call oblique, which seek documents that instantiate a latent pattern, like finding all tweets that express an implicit stance, chat logs that demonstrate a particular failure mode, or transcripts that match an abstract scenario. We study three mechanisms through which obliqueness may arise and introduce OBLIQ-Bench, a suite of five oblique search problems over real long-tail corpora. OBLIQ-Bench exposes an overlooked asymmetry between retrieval and verification, where reasoning LLMs reliably recognize latent relevance whenever relevant documents are surfaced, but even sophisticated retrieval pipelines fail to surface most relevant documents in the first place. We hope that OBLIQ-Bench will drive research into retrieval architectures that efficiently capture latent patterns and implicit signals in large corpora.",
-    "published": "May 08",
-    "pdf_url": "https://arxiv.org/pdf/2605.06235v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.06235v2",
-    "queried_author": "Omar Khattab",
-    "matching_authors": [
-      "Omar Khattab"
-    ],
-    "published_iso": "2026-05-08T04:00:00+00:00"
-  },
-  {
-    "title": "On Training in Imagination",
-    "authors": [
-      "Nadav Timor",
-      "Ravid Shwartz-Ziv",
-      "Micah Goldblum",
-      "Yann LeCun",
-      "David Harel"
-    ],
-    "summary": "State-of-the-art model-based reinforcement learning methods train policies on imagined rollouts. These rollouts are trajectories generated by a learned dynamics model and are scored by a learned reward model, but without querying the true environment during policy updates. We study this training paradigm by quantifying how errors in learned dynamics and reward models affect returns and policy optimization. First, we extend the analysis of Asadi et al. (2018) to MDPs with learned reward models, and derive the optimal sample allocation--the ratio of dynamics samples to reward samples that minimizes a bound on return error under power-law scaling assumptions. We identify lower Lipschitz constants of the learned dynamics, reward, and policy as a representation desideratum that tightens this bound, and we connect this perspective to the temporal-straightening objective of Wang et al. (2026). Second, we examine how policy optimization with REINFORCE tolerates noisy rewards, which are often cheaper to obtain. We show that zero-mean reward noise leaves the gradient estimator unbiased and adds at most a variance term that decreases with the number of rollouts. This introduces a practical tradeoff: given a fixed budget, should one buy more rollouts with cheaper but noisier rewards, or fewer rollouts with more expensive but less noisy rewards? We reduce this choice to a one-dimensional optimization problem and characterize the optimum.",
-    "published": "May 08",
-    "pdf_url": "https://arxiv.org/pdf/2605.06732v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.06732v2",
-    "queried_author": "Micah Goldblum",
-    "matching_authors": [
-      "Micah Goldblum"
-    ],
-    "published_iso": "2026-05-08T04:00:00+00:00"
   }
 ]
