@@ -74,7 +74,28 @@ jobs:
         with:
           path: '.'
       
+      # The artifact API is eventually consistent, so deploy-pages can intermittently
+      # fail with 'No artifacts named "github-pages" were found' right after upload.
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retrying deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before final deploy attempt
+        if: steps.deployment_retry.outcome == 'failure'
+        run: sleep 120
+
+      - name: Deploy to GitHub Pages (final attempt)
+        if: steps.deployment_retry.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
