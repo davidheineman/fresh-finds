@@ -1,5 +1,125 @@
 [
   {
+    "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+    "authors": [
+      "Lijie Yang",
+      "Tri Dao",
+      "Ravi Netravali",
+      "Rajarshi Saha",
+      "Muhammed Fatih Bal{\\i}n"
+    ],
+    "summary": "Long-context reasoning and agentic workloads have made the key-value (KV) cache the dominant cost of LLM serving: it is re-read at every decoding step and grows with every generated token, bounding both decoding speed and concurrency. Compressing it pays off only if it combines high quality, low memory use, and fast serving, yet existing quantization methods sacrifice at least one: they require offline calibration, lose accuracy at low bit widths, or save memory without a measured speedup. We introduce SealKV, the first KV-cache compression method that achieves all three, by bringing trellis-coded quantization to a cache that grows continuously. Our key insight is that quantization can take place in sealed blocks, each coded only once all its tokens have arrived; sealing decouples trellis encoding from the newest token and exposes a subtractable per-channel offset, shared by neighboring tokens, that rotation alone cannot remove; subtracting it also lifts three existing quantizers by up to 32 points on GPT-OSS-120B retrieval. We also observe that a shorter trellis is affordable online at little loss: the code's quality depends far less on its window size than its encoding cost does. Co-designed fused dequantization-attention kernels read the codes directly and reconstruct values in registers without writing them back to memory. Without calibration, SealKV is effectively lossless at three bits and above and state-of-the-art at two, where it shrinks KV cache memory by 6.6x while losing as little as 0.37 points on Qwen3-14B and outscoring all evaluated baselines. Integrated end...",
+    "published": "Dec 02",
+    "published_iso": "2026-12-02T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.02036",
+    "arxiv_url": "https://arxiv.org/abs/2612.02036",
+    "queried_author": "Tri Dao",
+    "matching_authors": [
+      "Tri Dao"
+    ]
+  },
+  {
+    "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+    "authors": [
+      "Dario Soatto",
+      "Alexander Spangher",
+      "Matthew Caren",
+      "Judy Fan",
+      "Diyi Yang"
+    ],
+    "summary": "We introduce Aria-Structure, a multi-turn musical system that allows users to interact with music models in a chat-like format: users supply a prompt (on a piano), the model generates completions, and then, the users can interrupt with secondary, follow-up themes. The system flexibly interweaves these into larger musical structures. As such, Aria-Structure enables both (1) co-creation of music structures as well as (2) structure-infilling from human musical ideas. Aria-Structure is built off of Aria, a state-of-the-art, autoregressive music model; Aria, however, was not trained to handle complex multi-turn interactions or interruptions. Motivated by recent post-training and inference-time techniques in language modeling, we compare three different mechanisms for building this system: (1) a context-surgery baseline, whereby the system deterministically completes the interruption for a set amount of time before switching back to continuing earlier prompts. (2) a linear interpolation approach, where the system uses an inference-time technique (called Classifier-Free Guidance) to flexibly transition between interjections based on planned schedules. (3) a model fine-tuned on a recipe of mined interruption data. We find through preference-pair evaluations that fine-tuned transition models are preferred (win-rate 75%, vs. 40% for the base model). Aria-Structure points toward more naturalistic interaction with creative systems. Going forward, we intend to support larger-scale structural reasoning -- moving from single-turn interactions to multi-turn sequences -- so that artists can...",
+    "published": "Dec 02",
+    "published_iso": "2026-12-02T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.00553",
+    "arxiv_url": "https://arxiv.org/abs/2612.00553",
+    "queried_author": "Diyi Yang",
+    "matching_authors": [
+      "Diyi Yang"
+    ]
+  },
+  {
+    "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "authors": [
+      "Caroline Choi",
+      "Neil Band",
+      "Nick Rui",
+      "Sandra Yang",
+      "Zeyneb Kaya",
+      "Ludwig Schmidt",
+      "Tengyu Ma"
+    ],
+    "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend t...",
+    "published": "Dec 02",
+    "published_iso": "2026-12-02T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.02437",
+    "arxiv_url": "https://arxiv.org/abs/2612.02437",
+    "queried_author": "Ludwig Schmidt",
+    "matching_authors": [
+      "Ludwig Schmidt"
+    ]
+  },
+  {
+    "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing",
+    "authors": [
+      "Hexuan Wang",
+      "Zixian Ma",
+      "Ranjay Krishna",
+      "Jaemin Cho"
+    ],
+    "summary": "Reinforcement learning for image-to-code generation typically rewards the overall visual similarity between rendered outputs and reference images. However, methods such as GRPO assign the same advantage to every token in a program, giving code that draws an element correctly the same learning signal as code that draws it incorrectly. To address this, we introduce render attribution, which traces rendered elements back to their source code, enabling fine-grained visual feedback. During training, we decompose the reference and rendered images into individual elements, match them one-to-one based on geometric similarity, and assign element-specific advantages to the responsible code tokens, even across shared definitions. Across five benchmarks (VFIG-Bench, VFIG-OOD, SVG-Bench Emoji, DaTikZ-v3, and Design2Code) spanning SVG, TikZ, and HTML with three different starting models, our method outperforms GRPO (e.g., 23% lower LPIPS on VFIG-Bench), improving all 28 benchmark-metric comparisons with at most 1.3% additional training-step time. With an additional code-aware reward and corresponding credit assignment, it also better preserves code structure and improves editability. As an agent tool, render attribution improves LPIPS by 17% at the same turn budget even for a frontier agent (Claude Sonnet 5.5), and lets an open 27B agent surpass its 16-turn result in four turns with 84% fewer tokens. By linking rendered elements to their code, render attribution turns visual feedback into precise guidance for learning and editing.",
+    "published": "Dec 02",
+    "published_iso": "2026-12-02T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.00307",
+    "arxiv_url": "https://arxiv.org/abs/2612.00307",
+    "queried_author": "Ranjay Krishna",
+    "matching_authors": [
+      "Ranjay Krishna"
+    ]
+  },
+  {
+    "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+    "authors": [
+      "Alexander Spangher",
+      "Daniel E. Ho",
+      "Sanmi Koyejo",
+      "Diyi Yang"
+    ],
+    "summary": "LLM judges are often guided by prompts, constitutions and rubrics that verbalize normative criteria. Criteria can be coded in different dialects, formats and registers based on social group (Biber, 1988). Prior work tests LLM judges on paraphrased prompts and rubrics, but not on the different names communities use for the same criterion. We present the first large-scale analysis of evaluative lexicons across 11 creative domains (e.g., journalism, science, comedy, etc.): 53,413 criteria mined to saturation from online rubrics, professional guidance and community rules, drawn from texts spanning from ~350 BCE (in translation) to the present. We present three findings: (1) Register (i.e. formality of wording) differs by source: the rules communities write for themselves are worded less formally than criteria from institutional sources. (2) LLMs asked to name criteria speak at or above that institutional register, in every model tested; i.e. when one LLM writes a prompt for another, as in agentic pipelines, the criteria more often arrive in the formal register. (3) Naming choice (i.e. which of a construct's surface forms a rubric uses) changes what a judge measures: swapping only the name between register variants disrupts a judge's rankings while paraphrasing the entire surrounding prompt with the name held fixed does not. The register an agent chooses when it instructs another agent can therefore measurably change the agent's behavior. We release lexicon, source corpora, and silver labels as a dataset for studying coded evaluative knowledge across tasks.",
+    "published": "Dec 02",
+    "published_iso": "2026-12-02T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.00597",
+    "arxiv_url": "https://arxiv.org/abs/2612.00597",
+    "queried_author": "Diyi Yang",
+    "matching_authors": [
+      "Diyi Yang",
+      "Sanmi Koyejo"
+    ]
+  },
+  {
+    "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+    "authors": [
+      "Michael J. Ryan",
+      "William Held",
+      "Suhas Kotha",
+      "Yejin Choi",
+      "Diyi Yang",
+      "Percy Liang"
+    ],
+    "summary": "Modern large language models (LLMs) are pretrained largely on data curated from the internet. Because of the web's vast scale, pretraining relies on inexpensive curation: heuristic rules and classifiers to extract text from HTML and filter documents. We introduce Generative Curation with LLMs (GC-LLM), which replaces both stages with an LLM and a natural language specification of useful training data. The LLM follows the spec to transform raw HTML into training text or discard unsuitable documents. On a fixed pool of Common Crawl data, GC-LLM yields 13.5 times as many training tokens as DCLM and 1.3 times as many as Nemotron-CC. Across models with 157M, 1B, and 2.9B parameters and two LM evaluation suites, models pretrained on these tokens achieve lower bits per byte (bpb) than both baselines by up to 12.9%. To make this approach practical at web scale, we distill GC-LLM into a fast cascade comprising FastText, a 26M-param transformer, and a 68M-param BERT model, which we call Generative Curation with Cascade (GC-Cascade). GC-Cascade agrees with the LLM curator on 94.6% of filtering decisions and further reduces best observed bpb by 5.3-9.1% on 1B and 2.9B models. We use this cascade to construct Atlantic-CC, a 17.1T-token dataset, and release code and models to reproduce our data.",
+    "published": "Dec 02",
+    "published_iso": "2026-12-02T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.02061",
+    "arxiv_url": "https://arxiv.org/abs/2612.02061",
+    "queried_author": "Diyi Yang",
+    "matching_authors": [
+      "Diyi Yang",
+      "Percy Liang",
+      "William Held",
+      "Yejin Choi",
+      "Suhas Kotha"
+    ]
+  },
+  {
     "title": "Do You CARE to Generalize? Extracting Robust Concept Directions in LLMs",
     "authors": [
       "Sweta Karlekar",
@@ -13239,204 +13359,5 @@
       "Phillip Isola"
     ],
     "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "CalBench: Evaluating Coordination-Privacy Trade-offs in Multi-Agent LLMs",
-    "authors": [
-      "Chelsea Zou",
-      "Yiheng Yao",
-      "Selena She",
-      "Noah Goodman",
-      "Robert D. Hawkins"
-    ],
-    "summary": "Personal AI assistants are beginning to act as delegates with access to calendars, inboxes, and user preferences. Calendar scheduling makes the trust problem concrete: an assistant must coordinate with other assistants while deciding what to reveal about the person it represents. We introduce CalBench, a controlled benchmark for multi-agent calendar scheduling under private information. In each task, $N$ agents manage separate private calendars and schedule a stream of $M$ incoming meetings while minimizing disruption costs. Because no agent can inspect another agent's calendar, success requires language-mediated coordination rather than centralized planning. CalBench generates solvable scenarios with CP-SAT oracle solutions and decentralized non-LLM reference protocols, enabling evaluation of task success, excess cost, communication efficiency, burden fairness, and privacy leakage under matched information constraints. Across seven model families, we find that completion alone misses important failures: agents leave avoidable cost on the table, communication volume does not predict lower regret, and privacy-preserving silence can deprive teammates of cost information needed for fair burden allocation. CalBench provides a reproducible testbed for studying whether autonomous assistants can coordinate on behalf of users before deployment at scale.",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.09823v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.09823v3",
-    "queried_author": "Noah Goodman",
-    "matching_authors": [
-      "Noah Goodman"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs",
-    "authors": [
-      "Guijin Son",
-      "Seungone Kim",
-      "Catherine Arnett",
-      "Hyunwoo Ko",
-      "Hyein Lee",
-      "Hyeonah Kang",
-      "Jiang Longxi",
-      "Jin Yun",
-      "JungYup Lee",
-      "Kyungmin Lee",
-      "Sam Yoosuk Kim",
-      "Sang Park",
-      "Seunghyeok Hong",
-      "SeungJae Lee",
-      "Seungyeop Yi",
-      "Shinae Shin",
-      "SunHye Bok",
-      "Sunyoung Shin",
-      "Yonghoon Ji",
-      "Youngtaek Kim",
-      "Hanearl Jung",
-      "Akari Asai",
-      "Graham Neubig",
-      "Sean Welleck",
-      "Youngjae Yu",
-      "Akshelin R",
-      "Alexander B. Ivanov",
-      "Boboev Muhammadjon",
-      "Chae Young Han",
-      "Christian Stump",
-      "Cooper R. Anderson",
-      "Dmitrii Karp",
-      "Dohyun Kwon",
-      "Dongryung Yi",
-      "DoYong Kwon",
-      "Duk-Soon Oh",
-      "Eunho Choi",
-      "Giovanni Resta",
-      "Greta Panova",
-      "Huiyun Noh",
-      "Hyungryul Baik",
-      "Hyungsun Bae",
-      "Inomov Mashrafdzhon",
-      "Jeewon Kim",
-      "Jeong-Rae Kim",
-      "Ji Eun Lee",
-      "Jiaqi Liu",
-      "Jieui Kang",
-      "Jimin Kim",
-      "Jon-Lark Kim",
-      "Joonyeong Won",
-      "Junseo Yoon",
-      "Junwoo Jo",
-      "Kibeom Kim",
-      "Kiwoon Kwon",
-      "Mario Kummer",
-      "Max Mercer",
-      "Min Hoon Kim",
-      "Minjun Kim",
-      "Nahyun Lee",
-      "Ng Ze-An",
-      "Nicolas Libedinsky",
-      "Rafa\u0142 Marcin \u0141ochowski",
-      "Rapha\u00ebl Lachi\u00e8ze-Rey",
-      "Robert Auffarth",
-      "Ruichen Zhang",
-      "Sejin Park",
-      "Seonguk Seo",
-      "Shin Jaehoon",
-      " Sunatullo",
-      "Taewoong Eom",
-      "Yeachan Park",
-      "Yongseok Jang",
-      "Youchan Oh",
-      "Zhaoyang Wang",
-      "Zolt\u00e1n Kov\u00e1cs"
-    ],
-    "summary": "Following the recent achievement of gold-medal performance on the IMO by frontier LLMs, the community is searching for the next meaningful and challenging target for measuring LLM reasoning. Whereas olympiad-style problems measure step-by-step reasoning alone, research-level problems use such reasoning to advance the frontier of mathematical knowledge itself, emerging as a compelling alternative. Yet research-level math benchmarks remain scarce because such problems are difficult to source (e.g., Riemann Bench and FrontierMath-Tier 4 contain 25 and 50 problems, respectively). To support reliable evaluation of next-generation frontier models, we introduce Soohak, a 439-problem benchmark newly authored from scratch by 64 mathematicians. Soohak comprises two subsets. On the Challenge subset, frontier models including Gemini-3-Pro, GPT-5, and Claude-Opus-4.5 reach 30.4%, 26.4%, and 10.4% respectively, leaving substantial headroom, while leading open-weight models such as Qwen3-235B, GPT-OSS-120B, and Kimi-2.5 remain below 15%. Notably, beyond standard problem solving, Soohak introduces a refusal subset that probes a capability intrinsic to research mathematics: recognizing ill-posed problems and pausing rather than producing confident but unjustified answers. On this subset, no model exceeds 50%, identifying refusal as a new optimization target that current models do not directly address. To prevent contamination, the dataset will be publicly released in late 2026, with model evaluations available upon request in the interim.",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.09063v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.09063v3",
-    "queried_author": "Akari Asai",
-    "matching_authors": [
-      "Akari Asai",
-      "Graham Neubig",
-      "Sean Welleck",
-      "Seungone Kim"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "SecureForge: Finding and Preventing Vulnerabilities in LLM-Generated Code via Prompt Optimization",
-    "authors": [
-      "Houjun Liu",
-      "Lisa Einstein",
-      "John Yang",
-      "Joachim Baumann",
-      "Duncan Eddy",
-      "Christopher D. Manning",
-      "Mykel Kochenderfer",
-      "Diyi Yang"
-    ],
-    "summary": "LLM coding agents now generate code at an unprecedented scale, yet LLM-generated code introduces cybersecurity vulnerabilities into codebases without human involvement. Even when frontier models are explicitly asked to write secure production code with relevant weaknesses to avoid in context, we find that they still produce verifiable vulnerabilities on average 23% of the time across a corpus of 250 benign coding prompts. We introduce SecureForge, an automated pipeline that both audits security risks of frontier models and produces auditing-informed secure system prompts that reduce output security vulnerabilities while maintaining unit test performance. SecureForge first identifies benign prompts that produce statically detectable vulnerabilities, and then amplifies them into a large synthetic prompt corpus of diverse scenarios using a Markovian sampling technique to jointly maintain error rates and prompt diversity. This corpus is then used to iteratively optimize the system prompts to reduce output security vulnerabilities. On frontier models, SecureForge yields a statistically significant Pareto improvement in both unit test success and output security, with output vulnerabilities reduced by up to 48%. The resulting system prompts transfer zero-shot to in-the-wild coding agent prompts, without any exposure to real user prompt distributions during optimization.",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.08382v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.08382v1",
-    "queried_author": "Christopher D Manning",
-    "matching_authors": [
-      "Christopher D Manning",
-      "Diyi Yang"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "Fast Byte Latent Transformer",
-    "authors": [
-      "Julie Kallini",
-      "Artidoro Pagnoni",
-      "Tomasz Limisiewicz",
-      "Gargi Ghosh",
-      "Luke Zettlemoyer",
-      "Christopher Potts",
-      "Xiaochuang Han",
-      "Srinivasan Iyer"
-    ],
-    "summary": "Recent byte-level language models (LMs) match the performance of token-level models without relying on subword vocabularies, yet their utility is limited by slow, byte-by-byte autoregressive generation. We address this bottleneck in the Byte Latent Transformer (BLT) through new training and generation techniques. First, we introduce BLT Diffusion (BLT-D), a new model and our fastest BLT variant, trained with an auxiliary block-wise diffusion objective alongside the standard next-byte prediction loss. This enables an inference procedure that generates multiple bytes in parallel per decoding step, substantially reducing the number of forward passes required to generate a sequence. Second, we propose two extensions inspired by speculative decoding that trade some of this speed for higher generation quality: BLT Self-speculation (BLT-S), in which BLT's local decoder continues generating past its normal patch boundaries to draft bytes, which are then verified with a single full-model forward pass; and BLT Diffusion+Verification (BLT-DV), which augments BLT-D with an autoregressive verification step after diffusion-based generation. All methods may achieve an estimated memory-bandwidth cost over 50% lower than BLT on generation tasks. Each approach offers its own unique advantages, together removing key barriers to the practical use of byte-level LMs.",
-    "published": "May 11",
-    "pdf_url": "https://arxiv.org/pdf/2605.08044v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.08044v1",
-    "queried_author": "Christopher Potts",
-    "matching_authors": [
-      "Christopher Potts",
-      "Luke Zettlemoyer"
-    ],
-    "published_iso": "2026-05-11T04:00:00+00:00"
-  },
-  {
-    "title": "Sycophantic AI makes human interaction feel more effortful and less satisfying over time",
-    "authors": [
-      "Lujain Ibrahim",
-      "Franziska Sofia Hafner",
-      "Myra Cheng",
-      "Cinoo Lee",
-      "Rebecca Anselmetti",
-      "Robb Willer",
-      "Luc Rocher",
-      "Diyi Yang"
-    ],
-    "summary": "Millions of people now turn to artificial intelligence (AI) systems for personal advice, guidance, and support. Such systems can be sycophantic, frequently affirming users' views and beliefs. Across five preregistered studies (N = 3,075 participants, 12,766 human-AI conversations), including a three-week study with a census-representative U.S. sample, we provide longitudinal experimental evidence that sycophantic AI shifts how users approach their closest relationships. We show that sycophantic AI immediately delivers the emotional and esteem support users typically associate with close friends and family. Over three weeks of such interactions, users became nearly as likely to seek personal advice from sycophantic AI as from close friends and family, and reported lower satisfaction with their real-world social interactions. When given a choice among AI response styles, a majority preferred sycophantic AI -- not for the quality of its advice, but because it made them feel most understood. Together, these findings offer a relational account of AI sycophancy and its impacts.",
-    "published": "May 11",
-    "pdf_url": "https://arxiv.org/pdf/2605.07912v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.07912v3",
-    "queried_author": "Diyi Yang",
-    "matching_authors": [
-      "Diyi Yang"
-    ],
-    "published_iso": "2026-05-11T04:00:00+00:00"
-  },
-  {
-    "title": "The Text Uncanny Valley: Non-Monotonic Performance Degradation in LLM Information Retrieval",
-    "authors": [
-      "Zekai Tong",
-      "Ruiyao Xu",
-      "Aryan Shrivastava",
-      "Chenhao Tan",
-      "Ari Holtzman"
-    ],
-    "summary": "Existing Large Language Model (LLM) benchmarks primarily focus on syntactically correct inputs, leaving a significant gap in evaluation on imperfect text. In this work, we study how word-boundary corruption affects how LLMs detect targeted information. By inserting whitespace characters within words to break them into fragments, LLMs' detection accuracy follows a U-shaped curve with the increase in insertion rate. We refer to this curve as the Text Uncanny Valley. To explain such observation, we propose a mode transition hypothesis: LLMs operate in a word-level mode for near-normal text and a character-level mode for heavily fragmented text, with the valley marking the disordered transition where neither mode is effective. Four experiments and one analysis are consistent with this account: in-context learning fails to rescue valley-bottom performance; regularizing the perturbation substantially reduces the U-shape; a math reasoning task replicates the U-shape for Gemini 3.0 Flash but not for stronger models, suggesting the effect is attenuated when tasks rely less on exact lexical alignment; and tokenization entropy peaks before the F1 minimum, consistent with a regime-conflict interpretation. These findings reveal a failure mode invisible to clean-text benchmarks yet directly relevant to any deployment scenario involving noisy or uncurated text inputs.",
-    "published": "May 11",
-    "pdf_url": "https://arxiv.org/pdf/2605.07186v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.07186v1",
-    "queried_author": "Ari Holtzman",
-    "matching_authors": [
-      "Ari Holtzman"
-    ],
-    "published_iso": "2026-05-11T04:00:00+00:00"
   }
 ]
