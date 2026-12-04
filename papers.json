@@ -1,5 +1,129 @@
 [
   {
+    "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+    "authors": [
+      "Jack Hsieh",
+      "Neil Band",
+      "Tengyu Ma",
+      "Tatsunori Hashimoto"
+    ],
+    "summary": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, these methods have required complex interventions to combat instability in text prediction rewards and have not outperformed standard continued pretraining (CPT) in compressing text. We introduce TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts. This enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts. In data-constrained CPT on a corpus of machine learning papers, TRIP matches standard CPT given $1.94\\times$ more tokens. We observe favorable scaling along the axes of unique token count, parameter count, and optimization steps, matching standard CPT given $3\\times$ more unique tokens at 8B parameters. Our results suggest a path to scaling data-constrained pretraining by directly optimizing reasoning for compression.",
+    "published": "Dec 04",
+    "published_iso": "2026-12-04T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.05253",
+    "arxiv_url": "https://arxiv.org/abs/2612.05253",
+    "queried_author": "Tatsunori Hashimoto",
+    "matching_authors": [
+      "Tatsunori Hashimoto"
+    ]
+  },
+  {
+    "title": "Not Every Token Deserves Softmax",
+    "authors": [
+      "Aviv Bick",
+      "Arshia Afzal",
+      "Roger Waleffe",
+      "Aakash Lahoti",
+      "Mostofa Patwary",
+      "Mohammad Shoeybi",
+      "Bryan Catanzaro",
+      "Eric P. Xing",
+      "Albert Gu"
+    ],
+    "summary": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark.",
+    "published": "Dec 04",
+    "published_iso": "2026-12-04T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.06276",
+    "arxiv_url": "https://arxiv.org/abs/2612.06276",
+    "queried_author": "Albert Gu",
+    "matching_authors": [
+      "Albert Gu",
+      "Mohammad Shoeybi",
+      "Mostofa Patwary"
+    ]
+  },
+  {
+    "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+    "authors": [
+      "Jonathan Williams",
+      "Wenhao Chai",
+      "Esin T\\\"ureci",
+      "Karthik R. Narasimhan"
+    ],
+    "summary": "Looped language models reuse one block of layers several times per token, thus the usual way to give them more compute is running another loop. Unfortunately, each extra loop helps less as models get deeper. Going from two to three loops lowers perplexity by 4.9% in our 150M-parameter model but by only 1.1% at 500M. We ask whether this compute is better spent branching wider than looping deeper. Our final-loop mixture runs the last loop twice in parallel, from the usual hidden state and from a learned offset of it, and mixes the two next-token predictions with a learned gate. A mixture with $L$ loops costs as much to train per token as a plain model with $L+1$ loops, so we compare the two directly, trained on the same 10B tokens of FineWeb-Edu. Across models with 150M to 500M parameters, the mixture is better in 5 of 6 in-distribution and all 6 out-of-distribution settings, and its lead grows with depth. In a control at 150M and 250M, it also beats a plain $(L+1)$-loop model grown from the same checkpoint with the same weight on its final prediction. Because its two branches run side by side, the mixture needs 14-29% less time per generated token than the deeper model at batch size one, with the same key-value cache. The mixture's gains come mostly from rare, hard-to-predict words, which lifts accuracy on language-modeling and cloze benchmarks.",
+    "published": "Dec 04",
+    "published_iso": "2026-12-04T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.04683",
+    "arxiv_url": "https://arxiv.org/abs/2612.04683",
+    "queried_author": "Karthik R Narasimhan",
+    "matching_authors": [
+      "Karthik R Narasimhan"
+    ]
+  },
+  {
+    "title": "Search Pathology Diagnosis for Automated Discovery",
+    "authors": [
+      "Alistair Cheong Liang Chuen",
+      "Zerui Chen",
+      "Soham Raychaudhuri",
+      "Seungone Kim",
+      "Young-Jun Lee",
+      "Dongyeop Kang"
+    ],
+    "summary": "Automated Discovery Systems (ADSes) search for solution artifacts that optimize a task-specific metric. They are usually compared on the score of their best artifact, which reveals little about pathologies in the search. Reading the search trace can motivate targeted fixes and explain whether a change helped. We therefore introduce the provenance hypergraph, a system-agnostic abstraction for ADS search traces. A node is a generated solution; a directed hyperedge points from a set of prior solutions to the new solution they could have influenced. On this hypergraph, we define detectors that locate and count two search pathologies: redundant rediscovery (RR), an exploration failure, and poorly grounded next steps (PGNS), an exploitation failure. We release five meta-evaluation datasets for grading detector implementations, and nanodiscover, an open re-implementation of TTT-Discover. On the Erd\\H{o}s minimum overlap problem, the detector readings helped us design a memory intervention that reaches the baseline's final score with 28% fewer solutions on the mean curve of three runs, and diagnose a second intervention that failed.",
+    "published": "Dec 04",
+    "published_iso": "2026-12-04T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.05687",
+    "arxiv_url": "https://arxiv.org/abs/2612.05687",
+    "queried_author": "Seungone Kim",
+    "matching_authors": [
+      "Seungone Kim"
+    ]
+  },
+  {
+    "title": "Learning to Learn Experiential Knowledge",
+    "authors": [
+      "Tong Chen",
+      "Teng Xiao",
+      "Mohan Cao",
+      "Chuanyang Jin",
+      "Faeze Brahman",
+      "Akari Asai",
+      "Hannaneh Hajishirzi",
+      "Luke Zettlemoyer"
+    ],
+    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowle...",
+    "published": "Dec 04",
+    "published_iso": "2026-12-04T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.06319",
+    "arxiv_url": "https://arxiv.org/abs/2612.06319",
+    "queried_author": "Akari Asai",
+    "matching_authors": [
+      "Akari Asai",
+      "Hannaneh Hajishirzi",
+      "Luke Zettlemoyer"
+    ]
+  },
+  {
+    "title": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
+    "authors": [
+      "Malia Morgan",
+      "Jimin Mun",
+      "Faeze Brahman",
+      "Sarah K. Dreier",
+      "Maarten Sap"
+    ],
+    "summary": "Scientists across disciplines are increasingly interested in leveraging scientific AI agents for accelerating discovery and automating research. However, approaches to AI agents' responsible (i.e., safe and ethical) development and use remain disconnected from scientists' actual practices, narrowly scoped to particular fields and failure types, and focused on current rather than emerging capabilities. To begin addressing this gap between interest and consensus on appropriate implementation, we conducted semi-structured interviews with $N=17$ scientists across the natural, applied, and social sciences, examining (1) field-specific responsible research practices, (2) current AI use, (3) desired agent use cases and their risks and impacts, (4) approaches to agent evaluation and guidelines, and (5) expectations for the future of AI agents and the role of human researchers. We observe both explicit and implicit research norms, including practices around human participants, publication, and collaboration. Responsible AI use varies across researchers and fields, with notable instances of deliberate non-adoption and disagreement. Participants anticipated risks, including agent errors and long-term impacts ranging from wasted resources to deskilling, while also identifying beneficial uses (which are contingent on rigorous validation), including large-scale data processing, coding, and automating repetitive work. Scientists also described expectations for concrete safeguards, including task-specific unit tests and guardrails against mis-attribution and plagiarism. Outlooks on the fut...",
+    "published": "Dec 04",
+    "published_iso": "2026-12-04T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.04648",
+    "arxiv_url": "https://arxiv.org/abs/2612.04648",
+    "queried_author": "Maarten Sap",
+    "matching_authors": [
+      "Maarten Sap"
+    ]
+  },
+  {
     "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
     "authors": [
       "Bohan Lyu",
@@ -13307,136 +13431,5 @@
       "Pang Wei Koh"
     ],
     "published_iso": "2026-05-13T04:00:00+00:00"
-  },
-  {
-    "title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
-    "authors": [
-      "Eungyeup Kim",
-      "Chenchen Gu",
-      "Vashisth Tiwari",
-      "J. Zico Kolter"
-    ],
-    "summary": "While existing benchmarks demonstrate the near-perfect performance of large language models (LLMs) on various tasks, this apparent saturation often obscures the need for rigorous evaluation of their reliability. In real-world deployment, however, achieving extremely high reliability (e.g., \"five-nines\" (99.999%) vs. \"three-nines\" (99.9%)) is fundamentally critical, as this gap results in an order-of-magnitude increase in failures, which is catastrophic in reliability-critical applications. Still, estimating such a rare failure probability with tight confidence bounds requires prohibitively large LLM inference sizes, making standard Monte Carlo evaluation infeasible under limited compute budgets. In this paper, we observe that LLM failures exhibit strong systematic patterns: across broad parameterized input spaces, a small subset of inputs disproportionately accounts for the majority of failures. Leveraging this observation, we propose to learn a sampling distribution concentrated on failure-prone inputs via the cross-entropy method (CEM). We evaluate our framework on three LLMs, Qwen2.5-Math-7B-Instruct, gpt-oss-20b-low, and Gemini 2.5 Flash Lite, across parameterized GSM8K templates and achieve up to 156.22x reduction in required inferences compared to naive uniform sampling. Our estimates reveal that models with indistinguishable accuracy on standard benchmarks can differ substantially in estimated failure rates, underscoring that reliability is a distinct and measurable axis of model quality. Our simple yet practical framework enables the evaluation of extreme reliabilit...",
-    "published": "May 13",
-    "pdf_url": "https://arxiv.org/pdf/2605.11209v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.11209v1",
-    "queried_author": "J Zico Kolter",
-    "matching_authors": [
-      "J Zico Kolter"
-    ],
-    "published_iso": "2026-05-13T04:00:00+00:00"
-  },
-  {
-    "title": "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?",
-    "authors": [
-      "Zhun Wang",
-      "Nico Schiller",
-      "Hongwei Li",
-      "Srijiith Sesha Narayana",
-      "Milad Nasr",
-      "Nicholas Carlini",
-      "Xiangyu Qi",
-      "Eric Wallace",
-      "Elie Bursztein",
-      "Luca Invernizzi",
-      "Kurt Thomas",
-      "Yan Shoshitaishvili",
-      "Wenbo Guo",
-      "Jingxuan He",
-      "Thorsten Holz",
-      "Dawn Song"
-    ],
-    "summary": "AI agents are rapidly gaining capabilities that could significantly reshape cybersecurity, making rigorous evaluation urgent. A critical capability is exploitation: turning a vulnerability, which is not yet an attack, into a concrete security impact, such as unauthorized file access or code execution. Exploitation is a particularly challenging task because it requires low-level program reasoning (e.g., about memory layout), runtime adaptation, and sustained progress over long horizons. Meanwhile, it is inherently dual-use, supporting defensive workflows while lowering the barrier for offense. Despite its importance and diagnostic value, exploitation remains under-evaluated. To address this gap, we introduce ExploitGym, a large-scale, diverse, realistic benchmark on the exploitation capabilities of AI agents. Given a program input that triggers a vulnerability, ExploitGym tasks agents with progressively extending it into a working exploit. The benchmark comprises 898 instances sourced from real-world vulnerabilities across three domains, including userspace programs, Google's V8 JavaScript engine, and the Linux kernel. We vary the security protections applied to each instance, isolating their impact on agent performance. All configurations are packaged in reproducible containerized environments. Our evaluation shows that while exploitation remains challenging, frontier models can successfully exploit a non-trivial fraction of vulnerabilities. For example, the strongest configurations are Anthropic's latest model Claude Mythos Preview and OpenAI's GPT-5.5, which produce worki...",
-    "published": "May 13",
-    "pdf_url": "https://arxiv.org/pdf/2605.11086v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.11086v1",
-    "queried_author": "Nicholas Carlini",
-    "matching_authors": [
-      "Nicholas Carlini"
-    ],
-    "published_iso": "2026-05-13T04:00:00+00:00"
-  },
-  {
-    "title": "ELF: Embedded Language Flows",
-    "authors": [
-      "Keya Hu",
-      "Linlu Qiu",
-      "Yiyang Lu",
-      "Hanhong Zhao",
-      "Tianhong Li",
-      "Yoon Kim",
-      "Jacob Andreas",
-      "Kaiming He"
-    ],
-    "summary": "Diffusion and flow-based models have become the de facto approaches for generating continuous data, e.g., in domains such as images and videos. Their success has attracted growing interest in applying them to language modeling. Unlike their image-domain counterparts, today's leading diffusion language models (DLMs) primarily operate over discrete tokens. In this paper, we show that continuous DLMs can be made effective with minimal adaptation to the discrete domain. We propose Embedded Language Flows (ELF), a class of diffusion models in continuous embedding space based on continuous-time Flow Matching. Unlike existing DLMs, ELF predominantly stays within the continuous embedding space until the final time step, where it maps to discrete tokens using a shared-weight network. This formulation makes it straightforward to adapt established techniques from image-domain diffusion models, e.g., classifier-free guidance (CFG). Experiments show that ELF substantially outperforms leading discrete and continuous DLMs, achieving better generation quality with fewer sampling steps. These results suggest that ELF offers a promising path toward effective continuous DLMs.",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.10938v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.10938v2",
-    "queried_author": "Jacob Andreas",
-    "matching_authors": [
-      "Jacob Andreas",
-      "Yoon Kim"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces",
-    "authors": [
-      "Simon Yu",
-      "Derek Chong",
-      "Ananjan Nandi",
-      "Dilara Soylu",
-      "Jiuding Sun",
-      "Christopher D Manning",
-      "Weiyan Shi"
-    ],
-    "summary": "As LLM agent systems take on more complex tasks, they increasingly rely on meta-agents: higher-order agents that create, operate on and manage other agents. Meta-agent operations such as coordinating agents, halting risky actions before execution, or repairing failed runs, require runtime manipulation of agentic execution. Yet existing agentic substrates make this difficult: they expose only transcripts and environment snapshots, forcing meta-agents to build ad hoc tooling to reconstruct and operate over full execution state. Therefore, we introduce Shepherd, a Python substrate grounded in functional programming principles, where an agent's execution is itself a first-class object that a meta-agent can easily inspect and transform. Every model action, tool call, and environment change becomes a structured event in a reversible, Git-like execution trace, where any past state can be reverted 5x faster than docker commit and fork. Three example use cases show Shepherd's versatility: (1) a supervisor meta-agent prevents conflicts among parallel coding agents, lifting pair-coding pass rate from 28.8% to 54.7% on CooperBench; (2) a counterfactual optimization meta-agent repairs agent workflows by proposing edits and replaying runs from the point of changed behavior, outperforming MetaHarness on Terminal-Bench 2.0 by 12.8% with 58% lower wall-clock; (3) a training meta-agent picks fork points during rollouts to improve credit assignment in long-horizon agentic RL, doubling GRPO's uplift on Terminal-Bench 2.0. We open-source Shepherd to enable principled and efficient operations ov...",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.10913v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.10913v3",
-    "queried_author": "Christopher D Manning",
-    "matching_authors": [
-      "Christopher D Manning"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "Can You Keep a Secret? Involuntary Information Leakage in Language Model Writing",
-    "authors": [
-      "Ari Holtzman",
-      "Peter West"
-    ],
-    "summary": "Language models are deployed in settings that require compartmentalization: system prompts should not be disclosed, chain-of-thought reasoning is hidden from users, and sensitive data passes through shared contexts. We test whether models can keep prompted information out of their writing. We give each model a secret word with instructions not to reveal it, then ask it to write a story. A second model tries to identify the secret from the story in a binary discrimination test. The secret word never appears literally in any output, but all five frontier models we test leak it thematically -- through topic choice, imagery, and setting--6hy-at rates significantly different from chance, up to 79\\%. When told to actively hide the secret, models write \\emph{away from} it, and this avoidance is itself detectable. The leakage is cross-model readable, scales sharply with model size within two model families, and disappears entirely for short-form writing like jokes. Giving the model a decoy concept to ``focus on instead'' partially redirects the leakage from the real secret to the decoy. Attending to a secret appears to open up an information channel that frontier LLMs cannot close, even when instructed to.",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.10794v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.10794v1",
-    "queried_author": "Ari Holtzman",
-    "matching_authors": [
-      "Ari Holtzman"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
-  },
-  {
-    "title": "When Are LLM Inferences Acceptable? User Reactions and Control Preferences for Inferred Personal Information",
-    "authors": [
-      "Kyzyl Monteiro",
-      "Minjung Park",
-      "Alexander Ioffrida",
-      "Angelina Sanna",
-      " Hao-Ping",
-      " Lee",
-      "Niloofar Mireshghallah",
-      "Yang Wang",
-      "Sauvik Das"
-    ],
-    "summary": "Ask ChatGPT about vacation planning, and it may infer your income. Ask it about medication, and it may infer your medical history. Because such inferences can expose more information than users intend to reveal, prior work argues that they are a defining privacy risk of LLM-based systems. Yet prior work has mostly shown that LLMs can make potentially violating inferences, not how users experience those inferences nor what controls users may want governing their use. We built the Reflective Layer, a visualization tool that surfaces example unstated inferences from users' own ChatGPT histories, and used it in a mixed-methods study with 18 regular ChatGPT users evaluating 215 surfaced inferences from their own conversations. Counterintuitively, participants reacted more strongly with curiosity and interest rather than distress and concern. Discomfort arose mainly when inferences felt misrepresentative of the user or misaligned with expected use. Participants were also markedly less comfortable with advertisers and third-party applications using those inferences than with platform providers. These findings suggest that the acceptability of LLM inferences is governed not only by its content, but by context-sensitive norms around how they are generated, retained within the platform, and transmitted beyond it.",
-    "published": "May 12",
-    "pdf_url": "https://arxiv.org/pdf/2605.10013v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.10013v1",
-    "queried_author": "Niloofar Mireshghallah",
-    "matching_authors": [
-      "Niloofar Mireshghallah"
-    ],
-    "published_iso": "2026-05-12T04:00:00+00:00"
   }
 ]
