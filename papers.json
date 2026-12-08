@@ -1,5 +1,132 @@
 [
   {
+    "title": "RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding?",
+    "authors": [
+      "Jiarui Yan",
+      "Gaokai Zhang",
+      "Shubham Gandhi",
+      "Carolyn Ros\\'e",
+      "Daniel Fried",
+      "Yiqing Xie"
+    ],
+    "summary": "Model routers promise the accuracy of the strongest model at a fraction of its cost, which matters for coding agents, where every task takes many model calls. Existing router benchmarks, however, use a single fixed model pool and mostly single-turn queries, so it is unclear how much of a router's result comes from the router and how much from the pool. We introduce RouteMatrix, which treats the model pool as an experimental variable. It evaluates 28 routers on 19 model pools over SWE-bench Verified and Terminal-Bench 2 using real agent runs, reports both tasks solved and cost, and selects every router and baseline on training tasks. Our findings are: (1) a router's rank changes from one model pool to another but hardly from one task pool to another; (2) switching away from the pool's best model loses tasks, so routers solve fewer tasks than the best model at no lower cost; (3) routers learn how often to use each model, not which task needs which model; and (4) a larger pool helps a router only when the added model is stronger than every model already in it. In short, a router's result belongs to the pool it is measured on. We release the code and all agent runs.",
+    "published": "Dec 08",
+    "published_iso": "2026-12-08T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.09311",
+    "arxiv_url": "https://arxiv.org/abs/2612.09311",
+    "queried_author": "Daniel Fried",
+    "matching_authors": [
+      "Daniel Fried"
+    ]
+  },
+  {
+    "title": "What Does a Model Learn from a Changing World?",
+    "authors": [
+      "Gaurav R. Ghosal",
+      "Aditi Raghunathan"
+    ],
+    "summary": "Many of the facts that a model memorizes change over time, and how they change often has predictable regularities: some facts stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement). We refer to the set of regularities a model preserves under future updates as its factual world model and study how observing facts change during training influences it. Through controlled experiments, we find that all models that observe facts change learn persistence, preserving more of their constant facts through an update than a model that sees no change. However, the order in which they observe changing facts determines which of the other regularities they learn. When facts are observed in chronological order, the model learns which answer comes next (succession), but an update to one fact spreads little to the facts that change with it. When the same facts are shuffled, as in standard pretraining, the model instead learns which facts change together (co-movement), so an update to one fact spreads to the others in its group. We show that these two factual world models reflect individual versus shared storage of facts. Our findings indicate that models can learn how facts change during pretraining, suggesting that pretraining-time interventions could make models easier to edit.",
+    "published": "Dec 08",
+    "published_iso": "2026-12-08T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.10737",
+    "arxiv_url": "https://arxiv.org/abs/2612.10737",
+    "queried_author": "Aditi Raghunathan",
+    "matching_authors": [
+      "Aditi Raghunathan"
+    ]
+  },
+  {
+    "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+    "authors": [
+      "Vignesh Kothapalli",
+      "Vid Kocijan",
+      "Abdullah Alchihabi",
+      "Aaron Zolnai-Lucas",
+      "Rishabh Ranjan",
+      "Myunghwan Kim",
+      "Matthias Fey",
+      "Jure Leskovec"
+    ],
+    "summary": "Prediction on tabular data is seldom restricted to the table alone. Often it is domain specific information, such as expert domain knowledge, table, column, and task description, that provides valuable signal and complements the tabular data. However, existing models either rely solely on identifying statistical patterns in the data or attempt to combine the external information with the table by serializing its rows into text. Here we introduce Tabular-Language Predictor (TLP), a novel multimodal model that combines the statistical understanding from native tabular data with reasoning over external textual information. TLP uses a tabular encoder to generate query row embeddings, projects them into the LLM input space, and conditions them on external textual information for making predictions. We develop a synthetic alignment recipe for end-end training of TLP by pairing synthetic tables with textual descriptions and labeling rules. In an evaluation on 31 classification tasks, TLP consistently reduces error relative to both its tabular encoder and language/decision model components, outperforming them on context sizes ranging from 2 to 8,192 rows. At binary classification with smaller context sizes (under 32 context rows) TLP offers a 10-20% relative AUROC lift compared to the LLM- or TFM-based approach, with individual tasks seeing over 50% lift. Finally, we demonstrate a collection of novel model capabilities that existing TFMs do not exhibit, such as prediction on unseen classes and utilizing query-specific textual information. Overall, this work points to an exciting pa...",
+    "published": "Dec 08",
+    "published_iso": "2026-12-08T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.11190",
+    "arxiv_url": "https://arxiv.org/abs/2612.11190",
+    "queried_author": "Jure Leskovec",
+    "matching_authors": [
+      "Jure Leskovec"
+    ]
+  },
+  {
+    "title": "Action Decision Models for Computer Use",
+    "authors": [
+      "Zixian Ma",
+      "Piotr Teterwak",
+      "David An",
+      "Jiayuan Yan",
+      "Qijia He",
+      "Xunmei Liu",
+      "Arijit Ray",
+      "Shaoxuan Li",
+      "Linxin Song",
+      "Bryan A. Plummer",
+      "Kate Saenko",
+      "Zihan Wang",
+      "Jason Ren",
+      "Ranjay Krishna"
+    ],
+    "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcome-only baselines in online RL on Online-Mind2Web.",
+    "published": "Dec 08",
+    "published_iso": "2026-12-08T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.11711",
+    "arxiv_url": "https://arxiv.org/abs/2612.11711",
+    "queried_author": "Ranjay Krishna",
+    "matching_authors": [
+      "Ranjay Krishna"
+    ]
+  },
+  {
+    "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+    "authors": [
+      "Dong Won Lee",
+      "Hae Won Park",
+      "Chaitanya Ahuja",
+      "Yoon Kim",
+      "Paul Pu Liang",
+      "Jon Ferguson",
+      "Louis-Philippe Morency",
+      "Cynthia Breazeal"
+    ],
+    "summary": "Social robots encounter diverse people, environments, and interaction contexts that cannot be fully anticipated at design time. Consequently, both the failures that emerge and the social capabilities needed to address them are often revealed only through real-world interactions. Yet, most deployed social robotic systems remain static, relying on developers to manually identify failures, diagnose their causes, and implement improvements.We introduce Social Harness, a framework that treats real-world interactions as supervision for continual self-improvement of the robot's harness (the stack that integrates foundation models with the robot's perception, context management, and action capabilities) to improve robot social intelligence. The framework records multimodal interactions, diagnoses behavioral failures, proposes harness improvements and integrates them. Counterfactual practice via experience replay compares robot behaviors under the original and modified harnesses given identical recorded sensory inputs, using video compositing and a vision-language model judge to assess improvements. A five-day user study with six returning participants (18 sessions) demonstrates end-to-end feasibility: the loop incorporated 40 new modifications, while mean perceived social intelligence ratings rose across three visits. These findings provide promising evidence that Social Harness enables continual improvement of robot social intelligence through real-world human--robot interactions.",
+    "published": "Dec 08",
+    "published_iso": "2026-12-08T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.08766",
+    "arxiv_url": "https://arxiv.org/abs/2612.08766",
+    "queried_author": "Yoon Kim",
+    "matching_authors": [
+      "Yoon Kim"
+    ]
+  },
+  {
+    "title": "Now You See It, Now you Ground It: Temporal Grounding with Vision-Language Models",
+    "authors": [
+      "Zhengyu Hu",
+      "Jieyu Zhang",
+      "Ziqi Gao",
+      "Ranjay Krishna",
+      "Radha Poovendran"
+    ],
+    "summary": "Temporal video grounding requires identifying the boundaries of events described by natural-language queries, including multiple occurrences of the same event. Existing approaches either predict structured intervals from separately extracted video and language features or leverage pretrained vision-language models (VLMs) to generate timestamps autoregressively. Neither fully combines joint multimodal understanding with explicit temporal localization. We introduce GAM (Ground Any Moment), a framework that turns pretrained VLMs into structured temporal grounders through three technical innovations. First, learnable moment slots are jointly contextualized with video and language tokens within the pretrained backbone, enabling parallel prediction of event boundaries and frame-level membership. Second, an IoU-aware training objective combines boundary, membership, and localization-quality supervision, while multi-scale anchor-guided assignment supports events of different durations and repeated occurrences. Third, we investigate high-resolution video encoding that preserves spatial information. Across nine benchmarks and 27 baselines, GAM 0.8B achieves 44.4 average mIoU, outperforming Qwen3.6-27B with 33X fewer parameters and 11.5X fewer inference FLOPs. IoU-aware supervision improves average mIoU by 9.1 points, while preserving spatial information enables GAM-High 0.8B to reach 47.9 mIoU, matching our 4B model with one-fifth of its parameters. Code is available at https://groundanymoment.github.io/",
+    "published": "Dec 08",
+    "published_iso": "2026-12-08T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.09057",
+    "arxiv_url": "https://arxiv.org/abs/2612.09057",
+    "queried_author": "Ranjay Krishna",
+    "matching_authors": [
+      "Ranjay Krishna"
+    ]
+  },
+  {
     "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
     "authors": [
       "George Stoica",
@@ -13291,141 +13418,5 @@
       "Dan Jurafsky"
     ],
     "published_iso": "2026-05-15T04:00:00+00:00"
-  },
-  {
-    "title": "Self-Pruned Key-Value Attention: Learning When to Write by Predicting Future Utility",
-    "authors": [
-      "Gergely Szilvasy",
-      "Manuel Faysse",
-      "Maria Lomeli",
-      "Matthijs Douze",
-      "Pierre-Emmanuel Mazar\u00e9",
-      "Lo\u00efc Cabannes",
-      "Wen-tau Yih",
-      "Herv\u00e9 J\u00e9gou"
-    ],
-    "summary": "Under modern test-time compute and agentic paradigms, language models process ever-longer sequences. Efficient text generation with transformer architectures is increasingly constrained by the Key-Value cache memory footprint and bandwidth. To address this limitation, we introduce Self-Pruned Key-Value Attention (SP-KV), a mechanism designed to predict future KV utility in order to reduce the size of the long-term KV cache. This strategy operates at a fine granularity: a lightweight utility predictor scores each key-value pair, and while recent KVs are always available via a local window, older pairs are written in the cache and used in global attention only if their predicted utility surpasses a given threshold. The LLM and the utility predictor are trained jointly end-to-end exclusively through next-token prediction loss, and are adapted from pretrained LLM checkpoints.\n  Rather than enforcing a fixed compression ratio, SP-KV performs dynamic sparsification: the mechanism adapts to the input and typically reduces the KV cache size by a factor of $3$ to $10\\times$, longer sequences often being more compressible. This leads to vast improvements in memory usage and decoding speed, with little to no degradation of validation loss nor performance on a broad set of downstream tasks. Beyond serving as an effective KV-cache reduction mechanism, our method reveals structured layer- and head-specific sparsity patterns that we can use to guide the design of hybrid local-global attention architectures.",
-    "published": "May 15",
-    "pdf_url": "https://arxiv.org/pdf/2605.14037v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.14037v1",
-    "queried_author": "Wen-tau Yih",
-    "matching_authors": [
-      "Wen-tau Yih"
-    ],
-    "published_iso": "2026-05-15T04:00:00+00:00"
-  },
-  {
-    "title": "The Efficiency Gap in Byte Modeling",
-    "authors": [
-      "Celine Lee",
-      "Jing Nathan Yan",
-      "Chen Liang",
-      "Jiaxin Shi",
-      "Yin Zhang",
-      "Jeremiah Liu",
-      "Pengcheng Yin",
-      "Fernando Pereira",
-      "Ed Chi",
-      "Derek Cheng",
-      "Alexander M. Rush",
-      "Ruoxi Wang"
-    ],
-    "summary": "Modern language models have historically relied on two dominant design choices: subword tokenization and autoregressive (AR) ordering. These design decisions bake in priors that dictate a model's learning. Recently, two alternative paradigms have challenged this: byte-level modeling, which bypasses static statistically-derived token vocabularies, and masked diffusion modeling (MDM), which conducts parallel, non-sequential generation. Their intersection represents a fully end-to-end modality-agnostic generative prototype; however, removing these structural priors incurs a significant computational cost. In this work, we investigate this cost through a compute-matched scaling study. Our results reveal that the performance penalty of byte modeling is not uniform; across scale, the scaling overhead of byte modeling is worse for MDM than for AR. We hypothesize that this disparity stems from context fragility: while AR's stable causal history allows models to naturally rediscover subword patterns, the MDM objective destroys the local contiguity required to efficiently resolve semantics from raw bytes. Our findings from controlled permutation experiments suggest that future modality-agnostic designs must incorporate alternative structural biases to maintain viable scaling trajectories in the byte regime.",
-    "published": "May 14",
-    "pdf_url": "https://arxiv.org/pdf/2605.12928v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.12928v1",
-    "queried_author": "Alexander M Rush",
-    "matching_authors": [
-      "Alexander M Rush",
-      "Alexander M. Rush"
-    ],
-    "published_iso": "2026-05-14T04:00:00+00:00"
-  },
-  {
-    "title": "Early Data Exposure Improves Robustness to Subsequent Fine-Tuning",
-    "authors": [
-      "Lawrence Feng",
-      "Gaurav R. Ghosal",
-      "Jacob Mitchell Springer",
-      "Ziqian Zhong",
-      "Aditi Raghunathan"
-    ],
-    "summary": "How can we train models whose post-trained capabilities survive subsequent fine-tuning? Rather than focusing on downstream interventions to mitigate forgetting of upstream capabilities, we study how upstream training choices - that is, the manner in which a capability is acquired - shape how robustly that capability is retained. We investigate this question in a controlled three-stage language-model pipeline: pretraining, post-training to acquire a target capability, and downstream fine-tuning on a new objective. Across 135M and 1B models, two post-training domains, and two downstream fine-tuning tasks, we find that immediate post-training performance does not reliably predict retention after subsequent fine-tuning: training recipes that look equivalent immediately after post-training can retain the target capability very differently after subsequent fine-tuning. In particular, early exposure - mixing post-training data into pretraining - consistently improves the frontier between retained upstream performance and downstream performance. In compute-matched experiments, where the target data must be allocated between pretraining and post-training, we find that the optimum lies at neither extreme. Together with our other empirical and theoretical findings, this supports the view that post-training drives immediate specialization while early exposure improves robustness to later forgetting. Replay and dropout, typically used to mitigate forgetting as it occurs during fine-tuning, provide complementary gains to early exposure when applied during post-training. Our findings sugg...",
-    "published": "May 14",
-    "pdf_url": "https://arxiv.org/pdf/2605.12705v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.12705v2",
-    "queried_author": "Aditi Raghunathan",
-    "matching_authors": [
-      "Aditi Raghunathan"
-    ],
-    "published_iso": "2026-05-14T04:00:00+00:00"
-  },
-  {
-    "title": "Search Your Block Floating Point Scales!",
-    "authors": [
-      "Tanmaey Gupta",
-      "Hayden Prairie",
-      "Xiaoxia Wu",
-      "Reyna Abhyankar",
-      "Qingyang Wu",
-      "Austin Silveria",
-      "Pragaash Ponnusamy",
-      "Jue Wang",
-      "Ben Athiwaratkun",
-      "Leon Song",
-      "Tri Dao",
-      "Daniel Y. Fu",
-      "Chris De Sa"
-    ],
-    "summary": "Quantization has emerged as a standard technique for accelerating inference for generative models by enabling faster low-precision computations and reduced memory transfers. Recently, GPU accelerators have added first-class support for microscaling Block Floating Point (BFP) formats. Standard BFP algorithms use a fixed scale based on the maximum magnitude of the block. We observe that this scale choice can be suboptimal with respect to quantization errors. In this work, we propose ScaleSearch, an alternative strategy for selecting these scale factors: using a fine-grained search leveraging the mantissa bits in microscaling formats to minimize the quantization error for the given distribution. ScaleSearch can be integrated with existing quantization methods such as Post Training Quantization and low-precision attention, and is shown to improve their performance. Additionally, we introduce ScaleSearchAttention, an accelerated NVFP4-based attention algorithm, which uses ScaleSearch and adapted prior techniques to ensure near-0 performance loss for causal language modeling. Experiments show that ScaleSearch reduces quantization error by 27% for NVFP4 and improves language model PTQ by up to 15 points for MATH500 (Qwen3-8B), while ScaleSearchAttention improves Wikitext-2 PPL by upto 0.77 points for Llama 3.1 70B. The proposed methods closely match baseline performance while providing quantization accuracy improvements.",
-    "published": "May 13",
-    "pdf_url": "https://arxiv.org/pdf/2605.12464v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.12464v1",
-    "queried_author": "Tri Dao",
-    "matching_authors": [
-      "Tri Dao"
-    ],
-    "published_iso": "2026-05-13T04:00:00+00:00"
-  },
-  {
-    "title": "Stories in Space: In-Context Learning Trajectories in Conceptual Belief Space",
-    "authors": [
-      "Eric Bigelow",
-      "Rapha\u00ebl Sarfati",
-      "Daniel Wurgaft",
-      "Owen Lewis",
-      "Thomas McGrath",
-      "Jack Merullo",
-      "Atticus Geiger",
-      "Ekdeep Singh Lubana"
-    ],
-    "summary": "Large Language Models (LLMs) update their behavior in context, which can be viewed as a form of Bayesian inference. However, the structure of the latent hypothesis space over which this inference operates remains unclear. In this work, we propose that LLMs assign beliefs over a low-dimensional geometric space - a conceptual belief space - and that in-context learning corresponds to a trajectory through this space as beliefs are updated over time. Using story understanding as a natural setting for dynamic belief updating, we combine behavioral and representational analyses to study these trajectories. We find that (1) belief updates are well-described as trajectories on low-dimensional, structured manifolds; (2) this structure is reflected consistently in both model behavior and internal representations and can be decoded with simple linear probes to predict behavior; and (3) interventions on these representations causally steer belief trajectories, with effects that can be predicted from the geometry of the conceptual space. Together, our results provide a geometric account of belief dynamics in LLMs, grounding Bayesian interpretations of in-context learning in structured conceptual representations.",
-    "published": "May 13",
-    "pdf_url": "https://arxiv.org/pdf/2605.12412v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.12412v1",
-    "queried_author": "Jack Merullo",
-    "matching_authors": [
-      "Jack Merullo"
-    ],
-    "published_iso": "2026-05-13T04:00:00+00:00"
-  },
-  {
-    "title": "Slicing and Dicing: Configuring Optimal Mixtures of Experts",
-    "authors": [
-      "Margaret Li",
-      "Sneha Kudugunta",
-      "Danielle Rothermel",
-      "Luke Zettlemoyer"
-    ],
-    "summary": "Mixture-of-Experts (MoE) architectures have become standard in large language models, yet many of their core design choices - expert count, granularity, shared experts, load balancing, token dropping - have only been studied one or two at a time over narrow configuration ranges. It remains an open question whether these choices can be optimized independently, without considering interactions. We present the first systematic study of over 2,000 pretraining runs spanning models up to 6.6B total parameters, in which we exhaustively vary total experts, expert dimension, heterogeneous expert sizing within a single layer, shared expert size and load-balancing mechanisms. We find that at every active-parameter scale that we study, performance consistently improves with total MoE parameters even at extreme active expert parameter ratios like 128.Further, the optimal expert size is nearly invariant to total parameter count and depends only on active parameter count. Third, we see that other choices like shared experts, heterogeneous experts and load-balancing settings have small effects relative to expert count and granularity, although dropless routing yields a consistent gain. Overall, our results suggest a simpler recipe: focus on expert count and granularity, other choices have minimal effect on final quality.",
-    "published": "May 13",
-    "pdf_url": "https://arxiv.org/pdf/2605.11689v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.11689v1",
-    "queried_author": "Luke Zettlemoyer",
-    "matching_authors": [
-      "Luke Zettlemoyer",
-      "Margaret Li"
-    ],
-    "published_iso": "2026-05-13T04:00:00+00:00"
   }
 ]
