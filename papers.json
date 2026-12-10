@@ -1,5 +1,27 @@
 [
   {
+    "title": "How Native Are Native Vision-Language Models?",
+    "authors": [
+      "Yiming Liu",
+      "Linjie Li",
+      "Jiawei Gu",
+      "Shuai Liu",
+      "Yuhui Zhang",
+      "Qixin Xu",
+      "Serena Yeung-Levy",
+      "Ranjay Krishna"
+    ],
+    "summary": "Native vision-language models (VLMs) feed image patches directly into a language model instead of using a separate vision encoder, but they still trail encoder-based VLMs. Efforts to close this gap mostly aim to make the language model a better encoder. We ask whether the gap remains when the two are built from the same weights and data. In public native VLMs, text reads the image mainly in the middle layers, even in models that encode the image much earlier. Because these models also differ in data and scale, we build a native and an encoder-based VLM from the same learned layers, parameters and data. The encoder-based VLM still performs better, and changing how text attends to the image does not close the gap. Instead, our results point to depth. When visual encoding spans most of the layers, it competes with reading for the same depth, because each job needs substantial depth of its own. Cutting either job short in the encoder-based model brings it back toward the native model. Future native VLMs should therefore budget depth for both jobs, rather than only improve the encoder.",
+    "published": "Dec 10",
+    "published_iso": "2026-12-10T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.15118",
+    "arxiv_url": "https://arxiv.org/abs/2612.15118",
+    "queried_author": "Ranjay Krishna",
+    "matching_authors": [
+      "Ranjay Krishna"
+    ]
+  },
+  {
     "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
     "authors": [
       "Olawale Salaudeen",
@@ -13551,23 +13573,6 @@
     "queried_author": "Niloofar Mireshghallah",
     "matching_authors": [
       "Niloofar Mireshghallah"
-    ],
-    "published_iso": "2026-05-18T04:00:00+00:00"
-  },
-  {
-    "title": "Reasoning Models Don't Just Think Longer, They Move Differently",
-    "authors": [
-      "Anders Gj\u00f8lbye",
-      "Lars Kai Hansen",
-      "Sanmi Koyejo"
-    ],
-    "summary": "Reasoning-trained language models often spend more tokens on harder problems, but longer chains of thought do not show whether a model is merely computing for more steps or following a different internal trajectory. We study this distinction through hidden-state trajectories during chain-of-thought generation across competitive programming, mathematics, and Boolean satisfiability. Raw trajectory geometry is strongly shaped by generation length: longer generations mechanically alter path statistics, so difficulty-dependent comparisons are misleading without adjustment. After residualizing trajectory statistics on length, difficulty remains systematically coupled to corrected trajectory geometry across all domains studied. The clearest reasoning-specific separation appears in the code domain, where harder problems show more direct corrected trajectories and less heterogeneous local curvature in reasoning-trained models than in matched instruction-tuned baselines. Corrected difficulty-geometry coupling is weaker, but still present, in mathematics and Boolean satisfiability. Prompt-stage linear probes do not mirror the code-domain separation, and behavioral annotations show that stronger corrected coupling co-occurs with strategy shifts and uncertainty monitoring. Together, these findings establish length correction as a prerequisite for generation-time trajectory analysis and show that reasoning training can be associated with distinct corrected trajectory geometry, with the strength of the effect depending on the domain.",
-    "published": "May 18",
-    "pdf_url": "https://arxiv.org/pdf/2605.15454v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.15454v2",
-    "queried_author": "Sanmi Koyejo",
-    "matching_authors": [
-      "Sanmi Koyejo"
     ],
     "published_iso": "2026-05-18T04:00:00+00:00"
   }
