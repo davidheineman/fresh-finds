@@ -1,5 +1,41 @@
 [
   {
+    "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+    "authors": [
+      "Ilia Mahrooghi",
+      "Emmanuel Abbe",
+      "Antoine Bosselut"
+    ],
+    "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-generated trajectories rather than computing loss on fixed ground-truth sequences. To adapt membership inference to the RL regime, we examine how RL training leaves traces in generated outputs rather than loss values. We find that RL prompt exposure can leave complementary signals in the model's generated outputs, such as higher confidence in sampled continuations, more consistent solution paths and final answers, more saturated verifier outcomes, and reduced variance across independent rollouts. However, because the magnitude of these signatures varies substantially across model and tasks, no single signal reliably distinguishes seen prompts from unseen ones. In response, we introduce SCAR, which defines 15 measurable signatures of RL exposure, organized into four axes (Self-sharpening, Collapse, Answer saturation, and Rollout-sharpening), and combines them through label-free multi-axis aggregation, avoiding reliance on any single signature. Across eleven unsupervised aggregation rules...",
+    "published": "Dec 14",
+    "published_iso": "2026-12-14T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.18954",
+    "arxiv_url": "https://arxiv.org/abs/2612.18954",
+    "queried_author": "Antoine Bosselut",
+    "matching_authors": [
+      "Antoine Bosselut"
+    ]
+  },
+  {
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "authors": [
+      "William Watson",
+      "Nicole Cho",
+      "Chip Huyen",
+      "Brian Jabarian",
+      "Niloofar Mireshghallah"
+    ],
+    "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 foreca...",
+    "published": "Dec 14",
+    "published_iso": "2026-12-14T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.17741",
+    "arxiv_url": "https://arxiv.org/abs/2612.17741",
+    "queried_author": "Niloofar Mireshghallah",
+    "matching_authors": [
+      "Niloofar Mireshghallah"
+    ]
+  },
+  {
     "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
     "authors": [
       "Nicole Meister",
@@ -13422,51 +13458,6 @@
     "queried_author": "Jure Leskovec",
     "matching_authors": [
       "Jure Leskovec"
-    ],
-    "published_iso": "2026-05-19T04:00:00+00:00"
-  },
-  {
-    "title": "Why Do Safety Guardrails Degrade Across Languages?",
-    "authors": [
-      "Max Zhang",
-      "Ameen Patel",
-      "Sang T. Truong",
-      "Sanmi Koyejo"
-    ],
-    "summary": "Large language models exhibit safety degradation in non-English languages. Standard evaluation relies on Jailbreak Success Rate (JSR), which confounds several safety-driving factors into one, obscuring the specific cause(s) of safety failure. We introduce a latent variable model, a Multi-Group Item Response Theory (IRT) framework, that decouples language-agnostic safety robustness ($\u03b8$), intrinsic prompt hardness ($\u03b2$), global language processing difficulty ($\u03b3$), and a prompt-specific cross-lingual safety gap ($\u03c4$). Using the MultiJail dataset, we evaluate the safety robustness of 61 model configurations across 5 closed-model families and 10 languages of varying resource, aggregating a dataset of 1.9 million responses. Exploratory Factor Analysis shows safety is primarily unidimensional: models refuse different harm types mainly through a shared mechanism. Contrary to the expected trend that safety degrades largely in low-resource languages, 22 model configurations are more vulnerable in English than in low-resource languages. Low-resource languages produce more uncertain responses (high entropy) than high-resource languages. Also, high-$\u03c4$ prompts cluster in physical harm categories like Theft and Weapons and lower-resource languages, trends validated through cross-dataset generalization. While global translation quality shows low correlation with $\u03c4$, severe mistranslations drive high-bias outliers, as validated by native speakers. Cultural and conceptual grounding mismatches may also contribute to $\u03c4$. In predictive validation, the IRT framework achieves $\\mathrm{AUC} =...",
-    "published": "May 19",
-    "pdf_url": "https://arxiv.org/pdf/2605.17173v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.17173v2",
-    "queried_author": "Sanmi Koyejo",
-    "matching_authors": [
-      "Sanmi Koyejo"
-    ],
-    "published_iso": "2026-05-19T04:00:00+00:00"
-  },
-  {
-    "title": "OpenJarvis: Personal AI, On Personal Devices",
-    "authors": [
-      "Jon Saad-Falcon",
-      "Avanika Narayan",
-      "Robby Manihani",
-      "Tanvir Bhathal",
-      "Herumb Shandilya",
-      "Hakki Orhun Akengin",
-      "Gabriel Bo",
-      "Andrew Park",
-      "Matthew Hart",
-      "Caia Costello",
-      "Chuan Li",
-      "Christopher R\u00e9",
-      "Azalia Mirhoseini"
-    ],
-    "summary": "Personal AI stacks, like OpenClaw and Hermes Agent, are becoming central to daily work, yet they route nearly every query (often over sensitive local data) to cloud-hosted frontier models. Replacing frontier models with local models inside existing stacks does not work: swapping Claude Opus 4.6 for Qwen3.5-9B drops accuracy by 25-39 pp across personal AI tasks like PinchBench and GAIA. Existing stacks bundle agentic prompts, tool descriptions, memory configuration, and runtime settings around a specific cloud model. Only the prompts can be tuned, and state-of-the-art prompt optimizers close just 5 pp of the local-cloud gap on their own. This motivates a decomposed personal AI stack: one that exposes individual primitives which can be optimized individually or jointly to close the local-cloud gap. We present OpenJarvis, an architecture that represents a personal AI system as a typed spec over five primitives: Intelligence, Engine, Agents, Tools & Memory, and Learning. Each primitive is an independently editable field, making the stack end-to-end optimizable and measurable against accuracy, cost, and latency. Towards closing the local-cloud gap without surrendering local-model properties, OpenJarvis introduces LLM-guided spec search, a local-cloud collaboration in which frontier cloud models propose edits across the spec at search time, only non-regressing edits are accepted, and the resulting spec runs entirely on-device at inference time. With LLM-guided spec search, on-device specs match or exceed cloud accuracy on 4 of 8 benchmarks and land within 3.2 pp of the best cloud...",
-    "published": "May 19",
-    "pdf_url": "https://arxiv.org/pdf/2605.17172v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.17172v1",
-    "queried_author": "Christopher R\u00e9",
-    "matching_authors": [
-      "Christopher R\u00e9"
     ],
     "published_iso": "2026-05-19T04:00:00+00:00"
   }
