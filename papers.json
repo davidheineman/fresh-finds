@@ -1,5 +1,123 @@
 [
   {
+    "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
+    "authors": [
+      "Saif Punjwani",
+      "Zhiting Zhu",
+      "Wael Boukhobza",
+      "Jiang Yan Xu",
+      "Cong Ding",
+      "Micah Goldblum",
+      "Klaus Ma"
+    ],
+    "summary": "NP-hard problems are expensive to solve exactly at scale, so practitioners resort to heuristics, hand-written rules that execute quickly and give acceptable approximate answers. Workload scheduling is one such case. If a system receives more requests than it can serve, the rule chooses the next request, and experts rewrite the rule when the workload or goals change. Since a priority rule is a concise expression, and a simulator can score it precisely on recorded traces, those scores can serve as verifiable rewards to teach a language model to write such rules. But no rule will work well across all traffic patterns and service targets, so our goal is a library of complementary heuristics. We introduce RuleForge, a framework for building this library. On each round, we ask a writer model to write rules given scheduling goals the current library misses, test the candidates in a simulator, and retain those that most improve the library. We train the writer with a Shapley-value reward we call library credit, which rates each candidate by what it contributes over the current library across all training goals (giving duplicates zero credit and dividing joint gains among samples). A separate selector model learns which rule to use in each window of a workload, and we repeat the process several times to build a small library. For the same simulator budget or GPU time, RuleForge beats thirteen LLM-driven baselines on overloaded LLM inference scheduling and all eleven LLM-driven baselines tested on four classical NP-hard problems (job-shop and flow-shop scheduling, bin packing, and th...",
+    "published": "Dec 15",
+    "published_iso": "2026-12-15T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.20271",
+    "arxiv_url": "https://arxiv.org/abs/2612.20271",
+    "queried_author": "Micah Goldblum",
+    "matching_authors": [
+      "Micah Goldblum"
+    ]
+  },
+  {
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+    "authors": [
+      "Yichuan Wang",
+      "Zhifei Li",
+      "Fangzhou Zhao",
+      "Jiacheng Zhu",
+      "Shuhua Yu",
+      "Tianyu Liu",
+      "Davide Italiano",
+      "Ravi Netravali",
+      "Tri Dao",
+      "Alex Dimakis",
+      "Ion Stoica",
+      "Matei Zaharia",
+      "Joseph E. Gonzalez"
+    ],
+    "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7% and 42.9% to 46.1% and 56.0%, while fixed-task RL stalls at 39.6% and 50.8%. Gains transfer to held-...",
+    "published": "Dec 15",
+    "published_iso": "2026-12-15T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.21970",
+    "arxiv_url": "https://arxiv.org/abs/2612.21970",
+    "queried_author": "Tri Dao",
+    "matching_authors": [
+      "Tri Dao"
+    ]
+  },
+  {
+    "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+    "authors": [
+      "Jasin Cekinmez",
+      "Addison J. Wu",
+      "Thomas L. Griffiths",
+      "Zhuang Liu",
+      "Karthik Narasimhan"
+    ],
+    "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their actions can help or interfere with one another. Across frontier models, we find that larger teams generally build faster, but with diminishing returns. Doubling a jigsaw team from one to two agents yields a median 1.7$\\times$ speedup, compared with 1.2$\\times$ from 16 to 32 agents. Larger tasks benefit more from additional agents, but oversized teams can perform worse. Tasks requiring agents to move objects together take longer, but benefit more from additional agents than tasks without such constraints. ConstructionBench provides a foundation for studying how AI agents coordinate and build together in shared physical environments.",
+    "published": "Dec 15",
+    "published_iso": "2026-12-15T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.22831",
+    "arxiv_url": "https://arxiv.org/abs/2612.22831",
+    "queried_author": "Karthik Narasimhan",
+    "matching_authors": [
+      "Karthik Narasimhan"
+    ]
+  },
+  {
+    "title": "REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation",
+    "authors": [
+      "Tahir Miri",
+      "Arhun Abdullazade",
+      "Gautam Machiraju",
+      "Sanmi Koyejo",
+      "Christoph Lippert"
+    ],
+    "summary": "The growing adoption of internally hosted large language models (LLMs) and vision-language models (VLMs) by healthcare institutions points towards a future in which institutionally maintained foundation models become standard clinical AI infrastructure. In this setting, to preserve data privacy, operational stability, and the integrity of validated clinical workflows, any downstream application must be able to extend existing models without fine-tuning, retraining, or modification. However, existing medical image segmentation methods rely predominantly on backbone fine-tuning or internal adaptation, limiting their applicability under such constraints. We introduce REFORM, a read-only segmentation framework that operates exclusively outside pretrained medical VLMs. A lightweight trainable plug-in transforms frozen visual and textual representations into regional segmentation predictions and pixel-wise error estimates. At inference, overlapping image regions are encoded, and their predictions are fused into a global segmentation map through reliability-weighted, regularised inverse reconstruction.Evaluated under a single-source domain generalisation protocol spanning four medical imaging modalities and 14 datasets, our four-VLM ensemble achieves mean Dice scores of 79.74% across ten target datasets and 82.33% across all datasets, non-inferior within 2 Dice points, in a paired comparison on the same test images, to the state-of-the-art MedCLIPSeg (CVPR 2026), which relies on internal backbone adaptation and achieves 79.02% and 81.90%, respectively. These results demonstrate th...",
+    "published": "Dec 15",
+    "published_iso": "2026-12-15T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.19192",
+    "arxiv_url": "https://arxiv.org/abs/2612.19192",
+    "queried_author": "Sanmi Koyejo",
+    "matching_authors": [
+      "Sanmi Koyejo"
+    ]
+  },
+  {
+    "title": "From Language to Weights: Models Can Inspect And Control Their Own Learning",
+    "authors": [
+      "Linas Nasvytis",
+      "Barak Widawsky",
+      "Usha Bhalla",
+      "Satchel Grant",
+      "Vasudev Shyam",
+      "Ekdeep Singh Lubana",
+      "Siddharth Boppana",
+      "Thomas Fel",
+      "Atticus Geiger",
+      "Simon Jerome Han",
+      "Owen Lewis",
+      "Thomas McGrath",
+      "Ben Prystawski",
+      "Connor Watts",
+      "Noah Goodman",
+      "Judith E Fan",
+      "Jack Merullo"
+    ],
+    "summary": "Language models can learn from their own experience using reward signals, but reward alone does not reveal what strategies a model has learned: it may acquire exploits alongside useful skills. We study how models can improve task performance while inspecting and controlling which strategies they consolidate into their own weights. We first show that models can learn strategies as modular, individually tested natural-language insights and consolidate them through insight distillation: fine-tuning on solutions generated using those insights. Insight distillation preserves in-context performance gains almost exactly, outperforming rejection-sampled fine-tuning (R-SFT) on all 12 task-model pairs and tuned GRPO on 10 of 12 at matched rollout budgets. We then show that models can inspect and control their learning: they can identify and remove insights before distillation, reducing performance gains on a specified skill while preserving gains on others. They can also identify and remove harmful insights, reducing the transfer of hacking behaviors into their weights. Leveraging this ability, we introduce CORE Alignment, in which models learn their own alignment principles in natural language alongside task-solving insights. Models judge their attempts as honest or hacking, then contrast them to write principles that discourage hacking. Both insights and principles guide the solutions used for distillation. This substantially reduces reward hacking relative to insight distillation alone and improves honest task performance over the base model in all 12 task-model pairs. In contrast...",
+    "published": "Dec 15",
+    "published_iso": "2026-12-15T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.20352",
+    "arxiv_url": "https://arxiv.org/abs/2612.20352",
+    "queried_author": "Jack Merullo",
+    "matching_authors": [
+      "Jack Merullo",
+      "Noah Goodman"
+    ]
+  },
+  {
     "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
     "authors": [
       "Ilia Mahrooghi",
@@ -13359,106 +13477,5 @@
       "Yejin Choi"
     ],
     "published_iso": "2026-05-20T04:00:00+00:00"
-  },
-  {
-    "title": "A Bitter Lesson for Data Filtering",
-    "authors": [
-      "Christopher Mohri",
-      "John Duchi",
-      "Tatsunori Hashimoto"
-    ],
-    "summary": "We investigate data filtering for large model pretraining via new scaling studies that target the high compute, data-scarce regime. In spite of an apparently common belief that filtering data to include only high-quality information is essential, our experiments suggest that with enough compute, the best data filter is no data filter. We find that sufficiently trained large parameter models not only tolerate low-quality and distractor data, but in fact benefit from nominally ``poor'' data.",
-    "published": "May 20",
-    "pdf_url": "https://arxiv.org/pdf/2605.19407v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.19407v1",
-    "queried_author": "Tatsunori Hashimoto",
-    "matching_authors": [
-      "Tatsunori Hashimoto"
-    ],
-    "published_iso": "2026-05-20T04:00:00+00:00"
-  },
-  {
-    "title": "CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs",
-    "authors": [
-      "Han Guo",
-      "Jack Zhang",
-      "Arjun Menon",
-      "Driss Guessous",
-      "Vijay Thakkar",
-      "Yoon Kim",
-      "Tri Dao"
-    ],
-    "summary": "Transformer training systems are built around dense linear algebra, yet a nontrivial fraction of end-to-end time is spent on surrounding memory-bound operators. Normalization, activations, residual updates, reductions, and related computations repeatedly move large intermediate tensors through global memory while performing little arithmetic, making data movement an increasingly important bottleneck in otherwise highly optimized training stacks. We introduce CODA, a GPU kernel abstraction that expresses these computations as GEMM-plus-epilogue programs. CODA is based on the observation that many Transformer operators exposed as separate framework kernels can be algebraically reparameterized to execute while a GEMM output tile remains on chip, before it is written to memory. The abstraction fixes the GEMM mainloop and exposes a small set of composable epilogue primitives for scaling, reductions, pairwise transformations, and accumulation. This constrained interface preserves the performance structure of expert-written GEMMs while remaining expressive enough to cover nearly all non-attention computation in the forward and backward pass of a standard Transformer block. Across representative Transformer workloads, both human- and LLM-authored CODA kernels achieve high performance, suggesting that GEMM-plus-epilogue programming offers a practical path toward combining framework-level productivity with hardware-level efficiency.",
-    "published": "May 20",
-    "pdf_url": "https://arxiv.org/pdf/2605.19269v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.19269v2",
-    "queried_author": "Tri Dao",
-    "matching_authors": [
-      "Tri Dao",
-      "Yoon Kim"
-    ],
-    "published_iso": "2026-05-20T04:00:00+00:00"
-  },
-  {
-    "title": "ESI-Bench: Towards Embodied Spatial Intelligence that Closes the Perception-Action Loop",
-    "authors": [
-      "Yining Hong",
-      "Jiageng Liu",
-      "Han Yin",
-      "Manling Li",
-      "Leonidas Guibas",
-      "Li Fei-Fei",
-      "Jiajun Wu",
-      "Yejin Choi"
-    ],
-    "summary": "Spatial intelligence unfolds through a perception-action loop: agents act to acquire observations, and reason about how observations vary as a function of action. Rather than passively processing what is seen, they actively uncover what is unseen - occluded structure, dynamics, containment, and functionality that cannot be resolved from passive sensing alone. We move beyond prior formulations of spatial intelligence that assume oracle observations by recasting the observer as an actor. We introduce ESI-BENCH, a comprehensive benchmark for embodied spatial intelligence spanning 10 task categories and 29 subcategories built on OmniGibson, grounded in Spelke's core knowledge systems. Agents must decide what abilities to deploy - perception, locomotion, and manipulation - and how to sequence them to actively accumulate task-relevant evidence. We conduct extensive experiments on state-of-the-art MLLMs and find that active exploration substantially outperforms passive counterparts, with agents spontaneously discovering emergent spatial strategies without explicit instructions, while random multi-view often adds noise rather than signal despite consuming far more images. Most failures stem not from weak perception but from action blindness: poor action choices lead to poor observations, which in turn drive cascading errors. While explicit 3D grounding stabilizes reasoning on depth-sensitive tasks, imperfect 3D representation proves more harmful than 2D baselines by distorting spatial relations. Human studies further reveal that unlike humans who seek falsifying viewpoints and revi...",
-    "published": "May 19",
-    "pdf_url": "https://arxiv.org/pdf/2605.18746v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.18746v2",
-    "queried_author": "Yejin Choi",
-    "matching_authors": [
-      "Yejin Choi"
-    ],
-    "published_iso": "2026-05-19T04:00:00+00:00"
-  },
-  {
-    "title": "General Preference Reinforcement Learning",
-    "authors": [
-      "Muhammad Umer",
-      "Muhammad Ahmed Mohsin",
-      "Ahsan Bilal",
-      "Arslan Chaudhry",
-      "Andreas Haupt",
-      "Sanmi Koyejo",
-      "Emily Fox",
-      "John M. Cioffi"
-    ],
-    "summary": "Post-training has split large language model (LLM) alignment into two largely disconnected tracks. Online reinforcement learning (RL) with verifiable rewards drives emergent reasoning on math and code but depends on a programmatic verifier that cannot reach open-ended tasks, while preference optimization handles open-ended generation yet forgoes the continuous exploration that powers online RL. Closing this gap requires a verifier for open-ended quality, but a scalar reward model is the wrong shape for the job. Quality is multi-dimensional, and any scalar score is an incomplete proxy that lets online RL collapse onto whichever axis the score is most sensitive to. We turn instead to the General Preference Model (GPM), which embeds responses into $k$ skew-symmetric subspaces and represents preference as a structured, intransitivity-aware comparison. Building on this, we propose General Preference Reinforcement Learning (GPRL), which carries the $k$-way structure through to the policy update. GPRL computes per-dimension group-relative advantages, normalizes each on its own scale so no axis can dominate, and aggregates them with context-dependent eigenvalues. The same structure powers a closed-loop drift monitor that detects single-axis exploitation and corrects it on the fly by reweighting dimensions and tightening the trust region. Starting from $\\texttt{Llama-3-8B-Instruct}$, GPRL reaches a length-controlled win rate of $56.51\\%$ on AlpacaEval~2.0 while also outperforming SimPO and SPPO on Arena-Hard, MT-Bench, and WildBench by resisting reward hacking across extended traini...",
-    "published": "May 19",
-    "pdf_url": "https://arxiv.org/pdf/2605.18721v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.18721v3",
-    "queried_author": "Sanmi Koyejo",
-    "matching_authors": [
-      "Sanmi Koyejo"
-    ],
-    "published_iso": "2026-05-19T04:00:00+00:00"
-  },
-  {
-    "title": "Learning over Positive and Negative Edges with Contrastive Message Passing",
-    "authors": [
-      "Peter Pao-Huang",
-      "Charilaos I. Kanatsoulis",
-      "Michael Bereket",
-      "Jure Leskovec"
-    ],
-    "summary": "Conventional approaches to learning on graphs involve message passing along existing (i.e., positive) edges to update node features. However, these approaches often disregard the potentially valuable information contained in the absence (i.e., negative) of edges. Here, we theoretically analyze the value of negative edges in graph representations and prove that in settings of low label rates, high homophily, and high edge density, access to negative edges provides significant information gain over using only positive edges. Motivated by this insight, we introduce Contrastive Message Passing (CMP), a general message passing architecture that enable graph neural network layers to reason over positive and negative edges. By imposing soft positive semidefinite constraints on the learnable weights, our approach differentially applies similarity-preserving transformations to positively connected nodes and dissimilarity-inducing transformations to negatively connected nodes. Over simulated and real datasets in varying data regimes, CMP consistently outperforms baselines in low-label settings when negative edges are informative.",
-    "published": "May 19",
-    "pdf_url": "https://arxiv.org/pdf/2605.17854v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.17854v1",
-    "queried_author": "Jure Leskovec",
-    "matching_authors": [
-      "Jure Leskovec"
-    ],
-    "published_iso": "2026-05-19T04:00:00+00:00"
   }
 ]
