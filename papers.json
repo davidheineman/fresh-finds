@@ -1,5 +1,25 @@
 [
   {
+    "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+    "authors": [
+      "Mickel Liu",
+      "Arman Zharmagambetov",
+      "Liwei Jiang",
+      "Jacqueline He",
+      "Luke Zettlemoyer",
+      "Natasha Jaques"
+    ],
+    "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversa...",
+    "published": "Dec 16",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.23707v1",
+    "arxiv_url": "http://arxiv.org/abs/2612.23707v1",
+    "queried_author": "Luke Zettlemoyer",
+    "matching_authors": [
+      "Luke Zettlemoyer"
+    ]
+  },
+  {
     "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
     "authors": [
       "Saif Punjwani",
@@ -13451,30 +13471,6 @@
     "matching_authors": [
       "J Zico Kolter",
       "Aditi Raghunathan"
-    ],
-    "published_iso": "2026-05-20T04:00:00+00:00"
-  },
-  {
-    "title": "Introspective X Training: Feedback Conditioning Improves Scaling Across all LLM Training Stages",
-    "authors": [
-      "Brandon Cui",
-      "Ximing Lu",
-      "Jaehun Jung",
-      "Syeda Nahida Akter",
-      "Hyunwoo Kim",
-      "Yuxiao Qu",
-      "David Acuna",
-      "Shrimai Prabhumoye",
-      "Yejin Choi",
-      "Prithviraj Ammanabrolu"
-    ],
-    "summary": "We tackle the question of how to scale more efficiently across the many, ever-growing stages of current LLM training pipelines. Our guiding intuition stems from the fact that the dynamics of later stages of the pipeline, e.g. post-training, can be used to inform earlier stages such as pre-training. To this end, we propose Introspective Training (or IXT), inspired by offline reward-conditioned reinforcement learning and applicable to any stage of training. IXT uses a thinking reward model to annotate data with natural language critique based feedback, enabling quality aware training from the earliest stages of the pipeline. Models are then trained by prefix-conditioning the data with the generated feedback -- ensuring that not all tokens are treated equally starting much earlier in training than usual. Comprehensive experiments on 7.5-12B transformer-based dense LLMs trained from scratch all the way up to 18 Trillion tokens seen show that our method: bends scaling curves resulting in up to 2.8x more compute efficiency generally; and reaches performance levels unachievable for models trained otherwise in domains such as math and code.",
-    "published": "May 20",
-    "pdf_url": "https://arxiv.org/pdf/2605.20285v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.20285v1",
-    "queried_author": "Yejin Choi",
-    "matching_authors": [
-      "Yejin Choi"
     ],
     "published_iso": "2026-05-20T04:00:00+00:00"
   }
