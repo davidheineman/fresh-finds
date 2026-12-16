@@ -20,6 +20,49 @@
     ]
   },
   {
+    "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+    "authors": [
+      "Ashkan Mirzaei",
+      "Ximing Lu",
+      "Muhammad Khalifa",
+      "Aviral Kumar",
+      "Karan Sapra",
+      "Atefeh Sohrabizadeh",
+      "Yejin Choi",
+      "Jan Kautz",
+      "David Acuna"
+    ],
+    "summary": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning operations, with questions generated during training at the policy's learning frontier, and during evaluation at increasing difficulty until the model fails. We instantiate this vision in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets that connect perception to reasoning. It samples atomic visual tasks per image as individual questions and composes their answers using parametric reasoning programs, ranging from algebraic expressions and recurrences to combinatorials. The model must answer each visual question from the image and carry out the reasoning operation on its own answers to get the final answer. Rollout feedback adjusts compositional difficulty dynamically. We evaluate VisualReasoningGym as (1) a source of on-policy RL training data and (2) a benchmark to measure compositional proficiency. During evaluation, even the best of 7 frontier models completes 8 difficulty levels of our benchmark on only 71.4% of images. During training, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 comp...",
+    "published": "Dec 16",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.24740",
+    "arxiv_url": "https://arxiv.org/abs/2612.24740",
+    "queried_author": "Yejin Choi",
+    "matching_authors": [
+      "Yejin Choi"
+    ]
+  },
+  {
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "authors": [
+      "Anirudh Khatry",
+      "Calvin Smith",
+      "Greg Durrett",
+      "Isil Dillig",
+      "Graham Neubig"
+    ],
+    "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+    "published": "Dec 16",
+    "published_iso": "2026-12-16T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.22969",
+    "arxiv_url": "https://arxiv.org/abs/2612.22969",
+    "queried_author": "Graham Neubig",
+    "matching_authors": [
+      "Graham Neubig",
+      "Greg Durrett"
+    ]
+  },
+  {
     "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
     "authors": [
       "Saif Punjwani",
@@ -13423,54 +13466,6 @@
     "queried_author": "Omar Khattab",
     "matching_authors": [
       "Omar Khattab"
-    ],
-    "published_iso": "2026-05-20T04:00:00+00:00"
-  },
-  {
-    "title": "optimize_anything: A Universal API for Optimizing any Text Parameter",
-    "authors": [
-      "Lakshya A Agrawal",
-      "Donghyun Lee",
-      "Shangyin Tan",
-      "Wenjie Ma",
-      "Karim Elmaaroufi",
-      "Rohit Sandadi",
-      "Sanjit A. Seshia",
-      "Koushik Sen",
-      "Dan Klein",
-      "Ion Stoica",
-      "Joseph E. Gonzalez",
-      "Omar Khattab",
-      "Alexandros G. Dimakis",
-      "Matei Zaharia"
-    ],
-    "summary": "Can a single LLM-based optimization system match specialized tools across fundamentally different domains? We show that when optimization problems are formulated as improving a text artifact evaluated by a scoring function, a single AI-based optimization system-supporting single-task search, multi-task search with cross-problem transfer, and generalization to unseen inputs-achieves state-of-the-art results across six diverse tasks. Our system discovers agent architectures that nearly triple Gemini Flash's ARC-AGI accuracy (32.5% to 89.5%), finds scheduling algorithms that cut cloud costs by 40%, generates CUDA kernels where 87% match or beat PyTorch, and outperforms AlphaEvolve's reported circle packing solution (n=26). Ablations across three domains reveal that actionable side information yields faster convergence and substantially higher final scores than score-only feedback, and that multi-task search outperforms independent optimization given equivalent per-problem budget through cross-task transfer, with benefits scaling with the number of related tasks. Together, we show for the first time that text optimization with LLM-based search is a general-purpose problem-solving paradigm, unifying tasks traditionally requiring domain-specific algorithms under a single framework. We open-source optimize\\_anything with support for multiple backends as part of the GEPA project at https://github.com/gepa-ai/gepa .",
-    "published": "May 20",
-    "pdf_url": "https://arxiv.org/pdf/2605.19633v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.19633v1",
-    "queried_author": "Omar Khattab",
-    "matching_authors": [
-      "Omar Khattab"
-    ],
-    "published_iso": "2026-05-20T04:00:00+00:00"
-  },
-  {
-    "title": "Base Models Look Human To AI Detectors",
-    "authors": [
-      "Yixuan Even Xu",
-      "Ziqian Zhong",
-      "Aditi Raghunathan",
-      "Fei Fang",
-      "J. Zico Kolter"
-    ],
-    "summary": "As AI-generated text enters the real-world at scale, institutions increasingly use commercial AI-text detectors, especially in education and academic-integrity workflows. We report a surprising empirical finding about such systems: when evaluated by GPTZero and Pangram, generated text from base models is often judged overwhelmingly human, whereas text generated by their instruction-tuned counterparts is not. Building on this observation, we propose Humanization by Iterative Paraphrasing (HIP), a detector-agnostic pipeline that minimally fine-tunes a base model into a paraphraser and applies it iteratively. Compared with the baselines we test, HIP yields a stronger trade-off between semantic preservation and detector evasion on commercial detectors. Across Llama-3 and Qwen-3 families, spanning model sizes from 0.6B to 70B, HIP consistently improves detector human-likeness. Our findings suggest that current detectors are tracking artifacts of instruction tuning and local context more than any invariant notion of machine-generated text. This, in turn, calls for detector designs that model these factors more explicitly.",
-    "published": "May 20",
-    "pdf_url": "https://arxiv.org/pdf/2605.19516v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.19516v1",
-    "queried_author": "J Zico Kolter",
-    "matching_authors": [
-      "J Zico Kolter",
-      "Aditi Raghunathan"
     ],
     "published_iso": "2026-05-20T04:00:00+00:00"
   }
