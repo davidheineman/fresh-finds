@@ -1,5 +1,118 @@
 [
   {
+    "title": "Zero Entropy Speculative Decoding",
+    "authors": [
+      "Morris Yau",
+      "Chris Re",
+      "Percy Liang"
+    ],
+    "summary": "In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the target model can be large, the distribution is unpredictable, and therefore speculation is statistically challenging. However, by fixing the random bits used for stochastic sampling, the target rollout becomes deterministic. In this work we investigate Zero Entropy Speculative Decoding, a natural class of inference algorithms that exploits this fixed randomness to accelerate speculation. Our first algorithm, Zero Entropy Speculation (ZE), is an exact decoding algorithm that conditions on the fixed randomness to construct its draft tree. On the ten benchmarks of the DFlash-2 model release for Muse Glimmer 30B on a single H100 GPU, ZE achieves $1.15\\times$ the decoding throughput of DFlash-2. Our second algorithm, Monotone Zero Entropy Speculation (MZE), relaxes exactness while providing a certifiable counterfactual guarantee: at every prefix of the returned sequence, the next committed token is at least as likely under the target model as the token the target would draw at that prefix using the fixed randomness. Across 2,111 prompts from ten modern benchmarks, MZE achieves a $1.32\\times$ end-to-end decoding speedup over DFlash-2, whilst remaining within 1% of exact decoding in aggregate benchmark accuracy.",
+    "published": "Dec 17",
+    "published_iso": "2026-12-17T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.25280",
+    "arxiv_url": "https://arxiv.org/abs/2612.25280",
+    "queried_author": "Percy Liang",
+    "matching_authors": [
+      "Percy Liang"
+    ]
+  },
+  {
+    "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+    "authors": [
+      "Peter Sushko",
+      "Guang Yang",
+      "Mingqian Zheng",
+      "Shakti Senthil",
+      "Zixian Ma",
+      "Harsh Trivedi",
+      "Taylor Blanton",
+      "Taira Anderson",
+      "Ranjay Krishna",
+      "Noah A. Smith",
+      "Ashish Sabharwal",
+      "Pradeep Dasigi"
+    ],
+    "summary": "Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the full details of their training procedures, leaving practitioners without a clear picture of what drives performance. To address this gap, we present MolmoWeb2, a family of fully open visual web agents at 2B, 4B, 9B, and 27B parameters that sits on the Pareto frontier of size and performance. MolmoWeb2-27B is competitive with GPT-6.2 Astra and Fable 5.2, reaching 75.3% on Online-Mind2Web and perfectly solving 46.0% of tasks on the long-horizon Odysseys benchmark, while MolmoWeb2-2B, the smallest released web agent, needs 8GB of GPU memory and runs on consumer hardware. We analyze every stage of the recipe: training data, harness design, supervised fine-tuning (SFT), reinforcement learning (RL), and safety. RL on live websites drives the largest gains. An asynchronous training loop with a single-call LLM judge as reward makes each RL step about 3x faster than the synchronous OpenWebRL loop it builds on, and RL fixes the main failure modes of the SFT model: repetition loops drop by up to 3.7x, and the agent finishes with an answer far more often (64.7% to 84.2% on DeepShop) while requiring fewer steps. RL also brings out behaviors SFT does not: the agent backtracks to recover from mistakes and reasons 3-4x more per step, lifting the 27B model from 32.7% to 41.6% on WebTailBench2. Safety is cheap to add and robust to RL: a small amount of refusal data in SFT is enough for...",
+    "published": "Dec 17",
+    "published_iso": "2026-12-17T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.27067",
+    "arxiv_url": "https://arxiv.org/abs/2612.27067",
+    "queried_author": "Noah A. Smith",
+    "matching_authors": [
+      "Noah A. Smith",
+      "Ranjay Krishna"
+    ]
+  },
+  {
+    "title": "TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale",
+    "authors": [
+      "Jennifer Wang",
+      "Andy Haupt",
+      "Isaac Robinson",
+      "Phil Lewis",
+      "Erik Brynjolfsson",
+      "Diyi Yang"
+    ],
+    "summary": "Understanding how AI is reshaping work requires an accurate account of the tasks workers perform. Workers are often the first to see how their jobs are changing, as new responsibilities and tools appear in daily work before they reach formal descriptions. Interviews can help capture these changes, yet existing methods favor standardized ratings, and open-ended conversations are costly to collect and synthesize at scale. We introduce the Stanford Task Network (TaskNet), an occupational taxonomy grounded in workers' accounts of their everyday work. To construct TaskNet, we develop a mixed-initiative system that conducts interviews, standardizes reports into individual task lists, and aggregates them into occupational inventories. Applied to six occupations spanning a range of AI exposure levels, our system interviews 132 workers and produces 202 task statements from 2,726 reports, all of which were accepted by O*NET Center analysts, compared to roughly 65% of write-in suggestions in O*NET's current process. Another 318 incumbents validate them in 7,923 ratings of relevance and importance. Relative to O*NET 31.0, TaskNet covers 75% of the 118 published tasks for these occupations, adding 79 tasks with no O*NET counterpart and refining 58 existing ones. It covers 89% of tasks reported by held-out workers, compared with 79% for O*NET, and more of the activities described in job postings (72.5% vs. 70.2%). Downstream, TaskNet changes AI exposure estimates in both directions, raising them for Software Developers and Lawyers, two occupations where AI's effects are widely debated, a...",
+    "published": "Dec 17",
+    "published_iso": "2026-12-17T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.25483",
+    "arxiv_url": "https://arxiv.org/abs/2612.25483",
+    "queried_author": "Diyi Yang",
+    "matching_authors": [
+      "Diyi Yang"
+    ]
+  },
+  {
+    "title": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+    "authors": [
+      "Yuyang Wu",
+      "Qiyao Xue",
+      "Zhaoyang Chu",
+      "Yueqi Song",
+      "Yue Huang",
+      "Xujian Wang",
+      "Weichen Liu",
+      "Guanxing Lu",
+      "Filipp Nikitin",
+      "Runtian Gao",
+      "Sihan Chen",
+      "Yuhsiang Wang",
+      "Shaoning Hsu",
+      "Jingping Nie",
+      "Xiangliang Zhang",
+      "Graham Neubig",
+      "Olexandr Isayev"
+    ],
+    "summary": "Scientific research rests on software, and coding agents are beginning to write it. Existing benchmarks test isolated functions, scripts, or patches, or they ask for whole programs and check only that the code builds, runs, and matches its interface. For scientific software this is not enough, because a program can run and still return plausible but wrong scientific values. We introduce SciProgramBench, in which an agent rebuilds one of 25 real scientific products from six domains, each a command-line tool, a Python library, or a desktop GUI application. Each run starts from an empty repository and the public documentation, with optional execute-only access to the original. The original release serves as an executable reference, so 32,708 hidden cases over 1,886 capabilities grade program behavior and scientific correctness separately without an LLM judge. Of these cases, 4,825 check science against independent truth. Across 15 models with access to the original, the strongest agent, Claude Opus 5.5, passes 62.8% of cases, and GPT-6 Astra passes 59.0%. As an indicative comparison under different settings, Astra passes 87.7% on the general-purpose programs of ProgramBench. Of the science cases that Opus answers, 16.7% are wrong, and no product is rebuilt in full.",
+    "published": "Dec 17",
+    "published_iso": "2026-12-17T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.26678",
+    "arxiv_url": "https://arxiv.org/abs/2612.26678",
+    "queried_author": "Graham Neubig",
+    "matching_authors": [
+      "Graham Neubig"
+    ]
+  },
+  {
+    "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+    "authors": [
+      "Xinkun Wang",
+      "Linjie Li",
+      "Jiawei Gu",
+      "Ranjay Krishna"
+    ],
+    "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand.",
+    "published": "Dec 17",
+    "published_iso": "2026-12-17T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.27115",
+    "arxiv_url": "https://arxiv.org/abs/2612.27115",
+    "queried_author": "Ranjay Krishna",
+    "matching_authors": [
+      "Ranjay Krishna"
+    ]
+  },
+  {
     "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
     "authors": [
       "Mickel Liu",
@@ -13305,168 +13418,5 @@
       "Percy Liang"
     ],
     "published_iso": "2026-05-21T04:00:00+00:00"
-  },
-  {
-    "title": "On the limits and opportunities of AI reviewers: Reviewing the reviews of Nature-family papers with 45 expert scientists",
-    "authors": [
-      "Seungone Kim",
-      "Dongkeun Yoon",
-      "Kiril Gashteovski",
-      "Juyoung Suk",
-      "Jinheon Baek",
-      "Pranjal Aggarwal",
-      "Ian Wu",
-      "Viktor Zaverkin",
-      "Spase Petkoski",
-      "Daniel R. Schrider",
-      "Ilija Dukovski",
-      "Francesco Santini",
-      "Biljana Mitreska",
-      "Yong Jeong",
-      "Kyeongha Kwon",
-      "Young Min Sim",
-      "Dragana Manasova",
-      "Arthur Porto",
-      "Biljana Mojsoska",
-      "Makoto Takamoto",
-      "Marko Shuntov",
-      "Ruoqi Liu",
-      "Hyunjoo Jenny Lee",
-      "Niyazi Ulas Din\u00e7",
-      "Yehhyun Jo",
-      "Sunkyu Han",
-      "Chungwoo Lee",
-      "Huishan Li",
-      "Esther H. R. Tsai",
-      "Ergun Simsek",
-      "Khushboo Shafi",
-      "Yeonseung Chung",
-      "Jihye Park",
-      "Aleksandar Shulevski",
-      "Henrik Christiansen",
-      "Yoosang Son",
-      "Elly Knight",
-      "Amanda Montoya",
-      "Jeongyoun Ahn",
-      "Christian Langkammer",
-      "Heera Moon",
-      "Changwon Yoon",
-      "Nikola Stikov",
-      "Mooseok Jang",
-      "Edward Choi",
-      "Junhan Kim",
-      "Yeon Sik Jung",
-      "Woo Youn Kim",
-      "Jae Kyoung Kim",
-      "Ishraq Md Anjum",
-      "Hyun Uk Kim",
-      "Drew Bridges",
-      "Carolin Lawrence",
-      "Xiang Yue",
-      "Alice Oh",
-      "Akari Asai",
-      "Sean Welleck",
-      "Graham Neubig"
-    ],
-    "summary": "With the advancement of AI capabilities, AI reviewers are beginning to be deployed in scientific peer review, yet their capability and credibility remain in question: many scientists simply view them as probabilistic systems without the expertise to evaluate research, while other researchers are more optimistic about their readiness without concrete evidence. Understanding what AI reviewers do well, where they fall short, and what challenges remain is essential. However, existing evaluations of AI reviewers have focused on whether their verdicts match human verdicts (e.g., score alignment, acceptance prediction), which is insufficient to characterize their capabilities and limits. In this paper, we close this gap through a large-scale expert annotation study, in which 45 domain scientists in Physical, Biological, and Health Sciences spent 469 hours rating 2,960 individual criticisms (each targeting one specific aspect of a paper) from human-written and AI-generated reviews of 82 Nature-family papers on correctness, significance, and sufficiency of evidence. On a composite of all three dimensions, a reviewing agent powered by GPT-5.2 scores above each paper's top-rated human reviewer (60.0% vs. 48.2%, p = 0.009), while all three AI reviewers (including Gemini 3.0 Pro and Claude Opus 4.5) exceed the lowest-rated human across every dimension. AI reviewers' accurate criticisms are also more often rated significant and well-evidenced, and surface a distinct 26% of issues no human raises. However, AI reviewers overlap far more than humans do (21% vs. 3% for cross-reviewer pairs),...",
-    "published": "May 21",
-    "pdf_url": "https://arxiv.org/pdf/2605.20668v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.20668v1",
-    "queried_author": "Akari Asai",
-    "matching_authors": [
-      "Akari Asai",
-      "Graham Neubig",
-      "Sean Welleck",
-      "Seungone Kim"
-    ],
-    "published_iso": "2026-05-21T04:00:00+00:00"
-  },
-  {
-    "title": "Framing an AI with Values Reduces AI Reliance in AI-supported Writing Tasks",
-    "authors": [
-      "Alice Gao",
-      "Andrew N. Meltzoff",
-      "Maarten Sap",
-      "Katharina Reinecke"
-    ],
-    "summary": "Despite a global user base adopting large language models (LLMs) for daily writing tasks, model suggestions tend to align with Western values. Research has shown users commonly accept a high fraction of these AI suggestions, homogenizing writing styles and rendering outputs more ``Western'' than intended. While this suggests a need to reduce AI reliance, it remains unknown what kind of interventions could achieve this. Can framing the AI with specific values, and comparing it to one's own, make users less susceptible to overreliance and support more unique writing? We tested this hypothesis in a between-subjects online experiment with Indian and American participants (n=149) in which they were asked to perform AI-supported writing tasks, either 1) without an intervention, 2) after seeing an overview of the AI's framed values, or 3) after seeing an overview of the AI's framed values compared to their own. Our results show that seeing the AI's framed values reduces AI reliance, i.e., the proportion of the final essay generated by the AI, by an average of 20\\%. Additionally, when participants saw an overview of the AI's framed values (without comparison to their own values), the final essays contain more unique text than without intervention. Our findings emphasize the importance of educating users about potential value biases in AI, showing that raising awareness with a simple overview of values encourages users to personalize their writing.",
-    "published": "May 21",
-    "pdf_url": "https://arxiv.org/pdf/2605.20512v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.20512v1",
-    "queried_author": "Maarten Sap",
-    "matching_authors": [
-      "Maarten Sap"
-    ],
-    "published_iso": "2026-05-21T04:00:00+00:00"
-  },
-  {
-    "title": "Reinforcing Human Behavior Simulation via Verbal Feedback",
-    "authors": [
-      "Weiwei Sun",
-      "Xuhui Zhou",
-      "Jiarui Liu",
-      "Weihua Du",
-      "Haojia Sun",
-      "Yiqing Xie",
-      "Qianou Ma",
-      "Sihao Chen",
-      "Mengting Wan",
-      "Longqi Yang",
-      "Pei Zhou",
-      "Sherry Wu",
-      "Sean Welleck",
-      "Graham Neubig",
-      "Yiming Yang",
-      "Maarten Sap"
-    ],
-    "summary": "Humans learn social norms and behaviors from verbal feedback (e.g., a parent saying \"that was rude\" or a friend explaining \"here's why that hurt\"). Yet, learning from feedback for LLMs has largely focused on domains like code and math, where RL rewards are directly verifiable and condensed into scalar values. As LLMs are increasingly used to simulate human behavior, e.g., standing in for users, patients, students, and other personas, there is a pressing need to make them more human-like, which requires embracing a fundamentally different kind of signal: feedback that is verbal, subjective, and multi-faceted. We present DITTO, a model trained by treating verbal feedback as a first-class signal in reinforcement learning. After each rollout, DITTO receives verbal feedback and generates a feedback-conditioned improved rollout; both outputs are jointly optimized with GRPO, distilling verbal guidance into the base policy without requiring feedback at test time. We also introduce SOUL (Simulation gym Of hUman-Like behavior), a unified benchmark and training data suite spanning 10 tasks across six categories: Theory of Mind, character role play, social skill, learner simulation, user simulation, and persona simulation. DITTO achieves an average 36% improvement over the base model and exceeds GPT-5.4 on 6 of 10 SOUL benchmarks, demonstrating that RL with verbal feedback is a promising direction for training LLMs to simulate human behavior.",
-    "published": "May 21",
-    "pdf_url": "https://arxiv.org/pdf/2605.20506v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.20506v1",
-    "queried_author": "Graham Neubig",
-    "matching_authors": [
-      "Graham Neubig",
-      "Maarten Sap",
-      "Sean Welleck"
-    ],
-    "published_iso": "2026-05-21T04:00:00+00:00"
-  },
-  {
-    "title": "Pseudo-Formalization for Automatic Proof Verification",
-    "authors": [
-      "Slim Barkallah",
-      "Luke Bailey",
-      "Kaiyue Wen",
-      "Mohammed Abouzaid",
-      "Tengyu Ma"
-    ],
-    "summary": "Reliable verification of proofs remains a bottleneck for training and evaluating AI systems on hard mathematical reasoning. Fully formal proofs, in languages like Lean, are easy to verify because they are unambiguous and modular. Most proofs, particularly those written by AI systems, have neither property, and translating them into formal languages remains challenging in many frontier math settings. We propose Pseudo-Formalization (PF), a proof format that captures the modularity and precision of formal proofs while retaining the flexibility of natural language. A Pseudo-Formal proof is decomposed into self-contained modules, each stating its premises, conclusion, and proof in natural language. To verify the correctness of a regular natural language proof, an LLM translates it to Pseudo-Formal and then verifies each module independently, an algorithm we call Block Verification (BV). We evaluate PF+BV on two benchmarks spanning olympiad and research-level mathematics, where it pareto-dominates LLM-as-judge baselines on error-finding precision and recall. To support future work, we release our research-level proof verification benchmark ArxivMathGradingBench.",
-    "published": "May 21",
-    "published_iso": "2026-05-21T04:00:00+00:00",
-    "pdf_url": "https://arxiv.org/pdf/2605.20531v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.20531v3",
-    "queried_author": "Kaiyue Wen",
-    "matching_authors": [
-      "Kaiyue Wen",
-      "Luke Bailey"
-    ]
-  },
-  {
-    "title": "PEEK: Context Map as an Orientation Cache for Long-Context LLM Agents",
-    "authors": [
-      "Zhuohan Gu",
-      "Qizheng Zhang",
-      "Omar Khattab",
-      "Samuel Madden"
-    ],
-    "summary": "Large language model (LLM) agents increasingly operate over long and recurring external contexts, like document corpora and code repositories. Across invocations, existing approaches preserve either the agent's trajectory, passive access to raw material, or task-level strategies. None of them preserves what we argue is most needed for repeated same-context workloads: reusable orientation knowledge (e.g., what the context contains, how it is organized, and which entities, constants, and schemas have historically been useful) about the recurring context itself. We introduce PEEK, a system that caches and maintains this orientation knowledge as a context map: a small, constant-sized artifact in the agent's prompt that gives it a persistent peek into the external context. The map is maintained by a programmable cache policy with three modules: a Distiller that extracts transferable knowledge from inference-time signals, a Cartographer that translates it into structured edits, and a priority-based Evictor that enforces a fixed token budget. On long-context reasoning and information aggregation, PEEK improves over strong baselines by 6.3-34.0% while using 93-145 fewer iterations and incurring 1.7-5.8x lower cost than the state-of-the-art prompt-learning framework, ACE. On context learning, PEEK improves solving rate and rubric accuracy by 6.0-14.0% and 7.8-12.1%, respectively, at 1.4x lower cost than ACE. These gains generalize across LMs and agent architectures, including OpenAI Codex, a production-grade coding agent. Together, these results show that a context map helps long-co...",
-    "published": "May 20",
-    "pdf_url": "https://arxiv.org/pdf/2605.19932v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.19932v1",
-    "queried_author": "Omar Khattab",
-    "matching_authors": [
-      "Omar Khattab"
-    ],
-    "published_iso": "2026-05-20T04:00:00+00:00"
   }
 ]
