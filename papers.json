@@ -1,5 +1,44 @@
 [
   {
+    "title": "MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing",
+    "authors": [
+      "Pinlin Xu",
+      "Suhas Kotha",
+      "Kaiyue Wen",
+      "William Held",
+      "Percy Liang"
+    ],
+    "summary": "Pretraining a language model requires choosing a data mixture: a set of weights that determine how much to train on each of many sources. Upweighting small, high-quality sources relative to their natural proportions is often beneficial, but excessive upweighting results in repetition that makes the model overfit. Regression-based data mixing trains small proxy runs on different mixtures, fits a data-mixing model that predicts loss from the mixture weights, and proposes the mixture with the lowest predicted loss to use for the full-scale run. Common parametric models, such as log-linear ones, predict a loss that changes monotonically as the weight on a source increases, so they cannot represent a task loss that first falls and then rises. We introduce MARINER to capture this effect, modeling each source's contribution to the loss as a benefit that levels off and a harm that grows with repetition. We fit MARINER to small proxy runs trained on downsampled data, so that each proxy repeats every source as often as the full-scale run does. On three sets of proxy runs over 39 data sources, MARINER predicts mixture performance more accurately than log-linear regression and boosted trees. MARINER needs no hyperparameter tuning to regularize its proposed mixtures, such as caps on repetition or penalties on divergence from the sources' natural proportions. Proportional mixing needs an estimated 3.2 and 5.9 times the training compute to match MARINER's loss on two objectives at $10^{21}$ FLOPs, and the tuned log-linear baseline 1.6 and 1.3 times. At that compute, MARINER also raises me...",
+    "published": "Dec 18",
+    "published_iso": "2026-12-18T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.28402",
+    "arxiv_url": "https://arxiv.org/abs/2612.28402",
+    "queried_author": "Percy Liang",
+    "matching_authors": [
+      "Percy Liang",
+      "William Held",
+      "Suhas Kotha",
+      "Kaiyue Wen"
+    ]
+  },
+  {
+    "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+    "authors": [
+      "Darshan Prabhu",
+      "Dan Jurafsky",
+      "Preethi Jyothi"
+    ],
+    "summary": "Adaptive optimizers like Adam are very effective for model training, adaptively adjusting the learning rate for each learnable parameter using first- and second-order gradient statistics. However, storing these moments substantially increases the memory footprint. Existing memory-efficient optimizers aim at preserving Adam's optimizer state representation and quantizing the first- and second-order moments independently. However, these raw moments are unbounded and prone to outliers, thus requiring more elaborate and memory-intensive quantization schemes. We pose a different question: instead of improving how Adam's existing optimizer state can be quantized, can the optimizer state itself be reparameterized to be more amenable to quantization? To this end, we derive a new scale-normalized reformulation of Adam in ReAdam by separating the optimizer state into (i) a gradient scale and (ii) a normalized quantity corresponding directly to Adam's effective update. We establish that the square root of the second moment is a particularly effective choice for the scale. ReAdam is an equivalent reformulation of Adam using these two new optimizer coordinates, that are much more compression-friendly compared to the raw moments of Adam. ReAdam performs on par with existing low-bit optimizers across multiple benchmarks and modalities (text, speech, and vision), while also reducing optimizer-state memory usage by 5.3% (relative). Code for ReAdam is available here: https://github.com/Darshan7575/bitsandbytes.",
+    "published": "Dec 18",
+    "published_iso": "2026-12-18T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.29311",
+    "arxiv_url": "https://arxiv.org/abs/2612.29311",
+    "queried_author": "Dan Jurafsky",
+    "matching_authors": [
+      "Dan Jurafsky"
+    ]
+  },
+  {
     "title": "Zero Entropy Speculative Decoding",
     "authors": [
       "Morris Yau",
@@ -13382,41 +13421,5 @@
       "Sean Welleck"
     ],
     "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "SMDD-Bench: Can LLMs Solve Real-World Small Molecule Drug Design Tasks?",
-    "authors": [
-      "Kevin Han",
-      "Renfei Zhang",
-      "Kathy Wei",
-      "Hamed Mahdavi",
-      "Niloofar Mireshghallah",
-      "Amir Barati Farimani"
-    ],
-    "summary": "LLM agents have incredible potential for scientific discovery applications. However, the performance of LLM agents on real-world, small molecule drug design (SMDD) tasks across diverse chemistries and targets is unclear. Current evaluation methods are either ad hoc, too simple for real-world discovery, limited in scale, or restricted to single-turn question answering. In effort to standardize the evaluation of LLM agents on small molecule design, we introduce SMDD-Bench, a challenging, multi-turn, long-horizon agentic benchmark consisting of 502 guaranteed-solvable task instances spanning 5 task types: 2D Pharmacophore Identification, Interaction Point Discovery, Scaffold Hopping, Lead Optimization, and Fragment Assembly. SMDD-Bench tasks span a wide region of chemical space and involve 102 unique protein targets. Completely solving the benchmark would require having strong chemical and biological reasoning and 3D intuition, understanding specialized tool use, and displaying planning expertise over a limited number of oracle calls. We benchmark 7 frontier open and closed source LLMs and find even the most performant LLM, GPT5.4, solves only 40.2\\% of tasks. We hope SMDD-Bench provides a standardized testbed to invigorate the field towards training and evaluating LLM agents for fully autonomous computational drug design. We host a public leaderboard at smddbench.com .",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.21740v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.21740v2",
-    "queried_author": "Niloofar Mireshghallah",
-    "matching_authors": [
-      "Niloofar Mireshghallah"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "Self-Verified Distillation: Your Language Model Is Secretly Its Own Synthetic Data Pipeline",
-    "authors": [
-      "Tony Lee",
-      "Percy Liang"
-    ],
-    "summary": "Can post-trained large language models (LLMs) further improve themselves using only unlabeled prompts, without external teachers or feedback from tools? We study this setting starting only from unlabeled seed questions with no ground-truth solutions, across three reasoning domains: math, science, and coding. We propose Self-Verified Distillation, a simple post-training refinement algorithm in which the model generates candidate solutions to these seed questions, filters them using prompt-based self-verification, and trains on the resulting self-curated dataset. Inspired by the UQ benchmark's use of multiple validators to screen candidate answers to hard unsolved questions, we adapt this validation-based filtering idea to self-training: the model filters its own generated solutions through a three-stage cascade of cycle-consistency, factuality, and correctness checks, accepting a solution only if it passes all stages with unanimous judge votes. We find that sampling more candidate generations and using a larger verification budget during training data construction produces higher-quality self-curated data and, in turn, better reasoning models. We then train Qwen3 models at multiple scales with Self-Verified Distillation and obtain gains across all three domains. For Qwen3-4B, our method improves aggregate held-out pass@1 by +16.7 points in math (AIME26 and HMMT), +11.1 points in science (GPQA Diamond and HLE), and +8.3 points in coding (LCBv5 and LCBv6), with gains also extending to 0.6B and 8B models. Compared to our test-time-only baseline (UQ-TTC), which improves performa...",
-    "published": "May 21",
-    "pdf_url": "https://arxiv.org/pdf/2605.26132v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.26132v1",
-    "queried_author": "Percy Liang",
-    "matching_authors": [
-      "Percy Liang"
-    ],
-    "published_iso": "2026-05-21T04:00:00+00:00"
   }
 ]
