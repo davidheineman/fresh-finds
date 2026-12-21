@@ -1,5 +1,27 @@
 [
   {
+    "title": "How Do Stories Influence Online Conversations?",
+    "authors": [
+      "Joel Mire",
+      "Sophie Wu",
+      "Karina H. Halevy",
+      "Jocelyn J. Shen",
+      "Maria Antoniak",
+      "Steven R. Wilson",
+      "Andrew Piper",
+      "Maarten Sap"
+    ],
+    "summary": "How does informal storytelling influence diverse online discourse? Narrative communication has been theorized as a means of persuasion and perspective-taking, yet prior research has mostly relied on lab experiments or narrow observational settings, limiting ecological validity. To address this gap, we conduct a matched observational study of narrative influence on various forms of reader perspective in $25{,}458$ conversations across $48$ online communities, using context-grounded LLM predictions of reader stance, empathy, and integrative reasoning. We further investigate how communicative intent and reader engagement moderate narrative influence. We find that while narrative communication has small positive associations with stance support and, more weakly, empathy in replies, it has a weak negative association with integrative reasoning, and that the heterogeneous storytelling contexts in social media complicate prominent psychological accounts of narrative influence. Altogether, our work advances understanding of narrative influence in naturalistic online settings, while identifying open questions at the intersection of narrative and online discourse.",
+    "published": "Dec 21",
+    "published_iso": "2026-12-21T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.31017",
+    "arxiv_url": "https://arxiv.org/abs/2612.31017",
+    "queried_author": "Maarten Sap",
+    "matching_authors": [
+      "Maarten Sap"
+    ]
+  },
+  {
     "title": "MARINER: Measuring and Modeling Repetition Harm for Multi-Epoch Data Mixing",
     "authors": [
       "Pinlin Xu",
@@ -13401,24 +13423,6 @@
     "queried_author": "Niloofar Mireshghallah",
     "matching_authors": [
       "Niloofar Mireshghallah"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "ImProver 2: Iteratively Self-Improving LMs for Neurosymbolic Proof Optimization",
-    "authors": [
-      "Riyaz Ahuja",
-      "Tate Rowney",
-      "Jeremy Avigad",
-      "Sean Welleck"
-    ],
-    "summary": "Formal mathematics libraries are rapidly expanding, creating a growing need to refactor verified proofs for maintainability and to improve training data quality for neural provers. However, scalable proof optimization is hindered by heterogeneous and heuristically specified objectives, scarce data, and high training and inference costs. To overcome these challenges, we introduce ImProver 2, a neurosymbolic framework for automated proof optimization in Lean 4. ImProver 2 combines a data-efficient expert-iteration pipeline with a scaffold that exposes formal structure alongside lightweight informal abstractions. We further introduce a suite of metrics capturing structural proof properties. Using ImProver 2, we train a 7B-parameter model that outperforms orders-of-magnitude larger models within the same model family, and is competitive with mid-tier frontier models across metrics. We additionally demonstrate that our neurosymbolic scaffold significantly improves performance across both small and frontier models. We show that with proper scaffolding and training, small models can effectively restructure research-level proofs over complex and varied metrics, matching substantially larger systems and establishing proof optimization as a scalable, learnable task.",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22885v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.22885v1",
-    "queried_author": "Sean Welleck",
-    "matching_authors": [
-      "Sean Welleck"
     ],
     "published_iso": "2026-05-22T04:00:00+00:00"
   }
