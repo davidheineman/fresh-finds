@@ -1,5 +1,161 @@
 [
   {
+    "title": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
+    "authors": [
+      "Chen Henry Wu",
+      "Arnav Chavan",
+      "Aditi Raghunathan"
+    ],
+    "summary": "A critical challenge in continual learning after post-training is forgetting the post-trained capabilities. We introduce catalyzed finetuning, a simple continual learning method for post-trained models. We first finetune a copy of the post-trained model $\\theta_{\\text{post}}$ on pretraining data to simulate a \"pretrained\" model $\\theta_{\\text{sim}}$, then finetune $\\theta_{\\text{sim}}$ on the new data to get $\\theta_{\\text{sim-ft}}$, and finally transplant only the second update back to $\\theta_{\\text{post}}$, i.e., $\\theta=\\theta_{\\text{post}}+\\lambda(\\theta_{\\text{sim-ft}}-\\theta_{\\text{sim}})$. Pretraining data only shapes how the new task finetuning learns, without directly writing into the updates, which acts like a catalyst. We show the efficacy of catalyzed finetuning on four continual learning tasks, including three reasoning tasks (proof generation, hard math, and science reasoning) and one alignment task (installing model beliefs). Catalyzed finetuning substantially improves the Pareto frontier over strong baselines (model merging, replay, and KL regularization) as well as grafting (Wu et al., 2026), which shares the mathematical form with our method but requires an actual pretrained model. Compared to the strongest baseline on each task, catalyzed finetuning achieves 1.4$\\times$ to 3.8$\\times$ larger new-task gains without harming post-trained tasks. Beyond avoiding forgetting, which our method largely prevents, our results show that continual learning after post-training requires learning new tasks more effectively by building on post-trained capabilities. There...",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.34081",
+    "arxiv_url": "https://arxiv.org/abs/2612.34081",
+    "queried_author": "Aditi Raghunathan",
+    "matching_authors": [
+      "Aditi Raghunathan"
+    ]
+  },
+  {
+    "title": "Reinforcement Learning for Music Generation with Pairwise Reward Modeling",
+    "authors": [
+      "Zhisheng Zheng",
+      "Zhifeng Kong",
+      "Sang-gil Lee",
+      "Mingbo Ma",
+      "Jaehyeon Kim",
+      "Arushi Goel",
+      "David Harwath",
+      "Mohammad Shoeybi",
+      "Bryan Catanzaro",
+      "Wei Ping"
+    ],
+    "summary": "Reinforcement learning for text-to-music generation requires rewards that reflect both alignment with the input text and perceptual quality. We introduce DuetJudge, an on-policy reward model that learns to directly compare two instrumental pieces conditioned on the same caption, without assigning independent scalar scores to each. Given a caption and two music clips, DuetJudge predicts A, B, or Tie. It prioritizes caption alignment and uses perceptual quality to distinguish similarly aligned candidates. DuetJudge achieves 71% agreement with human preferences on our test set, outperforming all evaluated score-based baselines. To use DuetJudge as a reward model in text-to-music RL, we (i) design a reward score based on aggregated pairwise preference probabilities, and (ii) introduce classifier-free guidance (CFG)-aware policy optimization for text-to-music models trained with CFG. We test DuetJudge using multiple in-distribution and out-of-distribution text-to-music models, and find systematic improvements in both automatic metrics and human ratings. Ablation studies further favor direct pairwise rewards over a Bradley-Terry scalar baseline under the same training settings. These results confirm the effectiveness of our proposed DuetJudge, our data curation and augmentation methods, our reward model training recipes and our text-to-music RL training recipes.",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.32933",
+    "arxiv_url": "https://arxiv.org/abs/2612.32933",
+    "queried_author": "Mohammad Shoeybi",
+    "matching_authors": [
+      "Mohammad Shoeybi"
+    ]
+  },
+  {
+    "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+    "authors": [
+      "Niloofar Mireshghallah",
+      "Charlie George",
+      "Brian Jabarian"
+    ],
+    "summary": "Would AI agents trade off economic growth and existential risk like their human principals? We extend the growth vs existential risk framework from Jones (2024) to AI delegation, and examine 1.3+ million agentic decisions in simulated environments. We distinguish three channels of misalignment. First, as people grow richer, some agents accept more mortality risk than their principals would. Given only a verbal description of the principal's preferences, one model approves 10 of 24 projects at least 30 times riskier than its principal would accept, risking the lives of a tenth of the population for 25% more income. Keeping to a person's risk level as income grows tracks an agent's theory of mind more closely than its general capability (28% lower prediction error). Second, agents miss a change of mind. Given a conflicting original and updated mandate, agents rarely ask, and act according to the out-of-date mandate 21% of the time even when they receive an official reminder. Third, without communication, competing agents take nearly five times the risk their principals would jointly choose (1.9% vs. 0.4%). In firm games, rivals increase the share of choices above owners' risk benchmarks. This increase has a Spearman correlation of 0.46 with the Epoch Capabilities Index (p = 0.074). Our findings suggest that progress in capabilities will improve some inference-related channels of existential risk misalignment, but not necessarily others related to communication and incentives, and that alignment is not safety: a fully aligned AI may be willing to tolerate high existential risk...",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.33857",
+    "arxiv_url": "https://arxiv.org/abs/2612.33857",
+    "queried_author": "Niloofar Mireshghallah",
+    "matching_authors": [
+      "Niloofar Mireshghallah"
+    ]
+  },
+  {
+    "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+    "authors": [
+      "Xiaowen Qiu",
+      "Qinhong Zhou",
+      "Diyi Hu",
+      "Keyue Jiang",
+      "Zeyuan Yang",
+      "Yuncong Yang",
+      "Jiaben Chen",
+      "Hongxin Zhang",
+      "Chunru Lin",
+      "Aneesh Sathe",
+      "Yian Wang",
+      "Sunli Chen",
+      "David Held",
+      "Jiajun Wu",
+      "Thomas L. Griffiths",
+      "Yejin Choi",
+      "Wojciech Matusik",
+      "Joshua B. Tenenbaum",
+      "Hanqing Zeng",
+      "Chuang Gan"
+    ],
+    "summary": "In the digital world, general-purpose coding agents devise, execute, and refine their own solutions over multiple turns. To bring that same flexibility to robot control, we introduce PRIME, a framework for multi-turn reinforcement learning (RL) in programmable physical worlds where both tasks and actions are programs. At each turn, the agent writes and executes Python to decide what to measure from raw RGB-D observations, how to compute a trajectory, and when to act. A separate coding agent builds 512 procedural environments that generate task instances and verify success, scaling the range of training objectives without prescribing solutions. Using only binary success rewards in simulation, we train an open-weight 27B vision-language model without demonstrations, supervised fine-tuning, or external learned perception models. With the same prompt and Python interface, PRIME achieves 1.8-5.6x the base model's zero-shot success rate across four held-out manipulation benchmarks (reaching 56.5% on LIBERO and 46.4% on RoboLab-120). Scaling from 32 to 512 training environments at a fixed number of RL updates raises success by 25.8 percentage points on LIBERO and doubles it on RoboCasa. Compared with the base model, PRIME completes LIBERO tasks in fewer turns on average, yet is more likely to check the scene before retrying a failed grasp. Across 25 matched trials spanning five tasks on a real xArm7, PRIME achieves 92% success, compared with 28% for the base model. Project page: https://umass-embodied-agi.github.io/PRIME/",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.33800",
+    "arxiv_url": "https://arxiv.org/abs/2612.33800",
+    "queried_author": "Yejin Choi",
+    "matching_authors": [
+      "Yejin Choi"
+    ]
+  },
+  {
+    "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+    "authors": [
+      "Henry R. Ehrenberg",
+      "Vincent Sunn Chen",
+      "Austin W. Hanjie",
+      "Gabriel Orlanski",
+      "Devjeet Raj Roy",
+      "Frederic Sala",
+      "Karthik R. Narasimhan"
+    ],
+    "summary": "Coding agents are expected to perform like senior engineers: they are tasked with building features from underspecified requirements, investigating and fixing bugs from user-reported symptoms, and writing high-quality code that meets broader codebase standards. However, popular benchmarks evaluate agents like \"junior\" software engineers, with highly specified instructions and a focus on behavioral correctness alone. This gap is a consequence of standard grading approaches: pre-written verifiers require full interface specification while LLM-as-a-judge approaches give up the reliability of executing code. Neither can reliably grade senior-level work, which admits many valid solutions that differ in quality. We close the gap with two mechanisms: a verification agent that writes verifier tests adapted to each solution, and a taste judge that assesses code quality in a grounded manner. Using these techniques, we built Senior SWE-bench, a benchmark of 100 tasks (50 public and 50 held-out to resist contamination) drawn from real senior engineering work. Tasks are \"design-and-build\" (e.g., new features addressing user stories) or \"investigate-and-fix\" (e.g., diagnosing and solving complex bugs), and instructions are naturally underspecified (on average, 26% of the median length of those in SWE-Bench Pro). Evaluating 46 frontier agent configurations with these grading mechanisms, we find that the best behavioral-correctness avg@3 is 60.7%, while the best overall avg@3 (which also considers taste) is only 34.6%. More broadly, we show that for frontier agents, correctness and taste r...",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.35119",
+    "arxiv_url": "https://arxiv.org/abs/2612.35119",
+    "queried_author": "Karthik R Narasimhan",
+    "matching_authors": [
+      "Karthik R Narasimhan"
+    ]
+  },
+  {
+    "title": "BullsEye: Webcam Eye-Tracking in the Browser with a Hybrid Geometric-Neural Design",
+    "authors": [
+      "Maxime Rivest",
+      "Christopher Potts",
+      "Moritz Sudhof"
+    ],
+    "summary": "Webcam-based eye-trackers are widely used across diverse scientific and industrial contexts, and recent approaches (WebEyeTrack, SaccadeJS) perform accurate gaze estimation while running entirely in the browser. In this paper, we establish a new state of the art for lightweight in-browser eye-tracking with BullsEye, a compact, easy-to-use tool that supports privacy-preserving federated learning. BullsEye uses a hybrid geometric-neural design: explicit 3D geometry components estimate head pose from face landmarks, rotate a virtual camera to level the eyes, and intersect the predicted gaze ray with the screen. The primary learned component is a 5.19M-parameter eye-strip model, initialized from SaccadeJS and fine-tuned on about 20 minutes of video (6,472 frames) from one person. On the MPIIFaceGaze and ETH-XGaze benchmarks, BullsEye outperforms both SaccadeJS and WebEyeTrack at every calibration budget, and most decisively with few targets. It trails UniGaze-B16, but that model has 86M parameters and thus deploys successfully in-browser in only 31% of sessions in our evaluations vs. 100% success for BullsEye. In addition, BullsEye outperforms SaccadeJS in head-to-head calibration experiments, especially in conditions involving head tilt. Federated learning is also effective: for each new user, we train a lightweight LoRA locally in WebAssembly right inside the browser tab, and no video leaves their computer. Aggregating these anonymous LoRAs across participant groups reduces median error on our stress tests from 6.10 to 5.27 cm. We release BullsEye as an open-source, open-weig...",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.35215",
+    "arxiv_url": "https://arxiv.org/abs/2612.35215",
+    "queried_author": "Christopher Potts",
+    "matching_authors": [
+      "Christopher Potts"
+    ]
+  },
+  {
+    "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+    "authors": [
+      "Aruna Srivastava",
+      "Orevaoghene Ahia",
+      "Li Lucy",
+      "Ashley Christendat",
+      "Sameep Chattopadhyay",
+      "Farhan Samir",
+      "Tejumade Afonja",
+      "Valentin Hofmann",
+      "Sachin Kumar",
+      "Noah A. Smith",
+      "Yulia Tsvetkov"
+    ],
+    "summary": "Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, delivery scores correlate negatively with acoustic distance from American English across three widely-used models (Spearman $\\rho = -0.35$ to $-0.66$, all $p < .05$), suggesting that English speech is scored against an implicit American acoustic norm. Even though models are able to transcribe the speech in our studies, their assessment and perceptions of speakers may result in allocational harm. We release our code and corpus to support future analyses of bias in audio LMs.",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.35377",
+    "arxiv_url": "https://arxiv.org/abs/2612.35377",
+    "queried_author": "Noah A. Smith",
+    "matching_authors": [
+      "Noah A. Smith",
+      "Valentin Hofmann"
+    ]
+  },
+  {
     "title": "How Do Stories Influence Online Conversations?",
     "authors": [
       "Joel Mire",
@@ -13283,147 +13439,5 @@
       "Neel Nanda"
     ],
     "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "Cognitive offloading and the speedup illusion in human-AI interaction",
-    "authors": [
-      "Sunny Yu",
-      "Myra Cheng",
-      "Ahmad Jabbar",
-      "Ilia Sucholutsky",
-      "Katherine M. Collins",
-      "Dan Jurafsky",
-      "Robert D. Hawkins"
-    ],
-    "summary": "Large language models (LLMs) have the potential to boost human productivity by speeding up task completion -- provided users know when to offload cognitive work to them. But we do not know if users are well-calibrated in estimating these potential time savings. We conducted a preregistered large-scale behavioral study (N = 1237) to characterize mismatches between expectations and reality, with a focus on simple cognitive tasks. While actual completion times between independent completion and AI-assisted completion did not differ, participants predicted AI to be significantly faster. The same bias was not observed when imagining help from another human participant. We identify a speedup illusion where people have accurate forecasts of independent completion times but significantly underestimate AI-assisted times. Additionally, time and effort dissociate: participants reported lower subjective effort with AI despite equivalent completion times. This suggests that completion time itself is not sufficient to characterize efficiency gains.",
-    "published": "May 25",
-    "pdf_url": "https://arxiv.org/pdf/2605.23177v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.23177v1",
-    "queried_author": "Dan Jurafsky",
-    "matching_authors": [
-      "Dan Jurafsky"
-    ],
-    "published_iso": "2026-05-25T04:00:00+00:00"
-  },
-  {
-    "title": "Vector Policy Optimization: Training for Diversity Improves Test-Time Search",
-    "authors": [
-      "Ryan Bahlous-Boldi",
-      "Isha Puri",
-      "Idan Shenfeld",
-      "Akarsh Kumar",
-      "Mehul Damani",
-      "Sebastian Risi",
-      "Omar Khattab",
-      "Zhang-Wei Hong",
-      "Pulkit Agrawal"
-    ],
-    "summary": "Language models must now generalize out of the box to novel environments and work inside inference-scaling search procedures, such as AlphaEvolve, that select rollouts with a variety of task-specific reward functions. Unfortunately, the standard paradigm of LLM post-training optimizes a pre-specified scalar reward, often leading current LLMs to produce low-entropy response distributions and thus to struggle at displaying the diversity that inference-time search will require. We propose Vector Policy Optimization (VPO), an RL algorithm that explicitly trains policies to anticipate diverse downstream reward functions and to produce diverse solutions. VPO exploits that rewards are often vector-valued in practice, like per-test-case correctness in code generation or, say, multiple different user personas or reward models. VPO is essentially a drop-in replacement for the GRPO advantage estimator, but it trains the LLM to output a set of solutions where individual solutions specialize to different trade-offs in the vector reward space. Across four tasks, VPO matches or beats the strongest scalar RL baselines on test-time search (e.g. pass@k and best@k), with the gap widening as the search budget grows. For evolutionary search, VPO models unlock problems that GRPO models cannot solve at all. As test-time search becomes more standardized, optimizing for diversity may need to become the default post-training objective.",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22817v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.22817v1",
-    "queried_author": "Omar Khattab",
-    "matching_authors": [
-      "Omar Khattab"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention",
-    "authors": [
-      "Ali Hatamizadeh",
-      "Yejin Choi",
-      "Jan Kautz"
-    ],
-    "summary": "Linear attention replaces the unbounded cache of softmax attention with a fixed-size recurrent state, reducing sequence mixing to linear time and decoding to constant memory. The hard part is not just what to forget, but how to edit this compressed memory without scrambling existing associations. Delta-rule models subtract the current read before writing a new value, and Kimi Delta Attention (KDA) sharpens forgetting with channel-wise decay. But the active edit still uses a single scalar gate to control two different things: how much old content to erase on the key side and how much new content to commit on the value side. We introduce Gated DeltaNet-2, which generalizes both Gated DeltaNet and KDA by inheriting adaptive forgetting and channel-wise decay while addressing their shared limitation, the scalar tie between erasing and writing. Gated Delta Rule-2 separates these roles with a channel-wise erase gate b_t and a channel-wise write gate w_t, reducing to KDA when both gates collapse to the same scalar and to Gated DeltaNet when the decay also collapses. We derive a fast-weight update view, a chunkwise WY algorithm with channel-wise decay absorbed into asymmetric erase factors, and a gate-aware backward pass that preserves efficient parallel training. At 1.3B parameters trained on 100B FineWeb-Edu tokens, Gated DeltaNet-2 achieves the strongest overall results among Mamba-2, Gated DeltaNet, KDA, and Mamba-3 variants across language modeling, commonsense reasoning, and retrieval. Its advantage is most pronounced on long-context RULER needle-in-a-haystack benchmarks, wher...",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22791v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.22791v1",
-    "queried_author": "Yejin Choi",
-    "matching_authors": [
-      "Yejin Choi"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "Evaluating Commercial AI Chatbots as News Intermediaries",
-    "authors": [
-      "Mirac Suzgun",
-      "Emily Shen",
-      "Federico Bianchi",
-      "Alexander Spangher",
-      "Thomas Icard",
-      "Daniel E. Ho",
-      "Dan Jurafsky",
-      "James Zou"
-    ],
-    "summary": "AI chatbots are rapidly shaping how people encounter the news, yet no prior study has systematically measured how accurately these systems, with their proprietary search integrations and retrieval-synthesis pipelines, handle emerging facts across languages and regions. We present a 14-day (February 9-22, 2026) evaluation of six AI chatbots (Gemini 3 Flash and Pro, Grok 4, Claude 4.5 Sonnet, GPT-5 and GPT-4o mini) on 2,100 factual questions derived from same-day BBC News reporting across six regional services (US & Canada, Arabic, Afrique, Hindi, Russian, Turkish). The best systems achieve over 90% multiple-choice accuracy on questions about events reported hours earlier. The same systems, however, lose 11-13% under free-response evaluation, and 16-17% across the cohort. We further characterize three failure patterns. First, every model achieves its lowest accuracy on Hindi (79% vs. 89-91% elsewhere) and citations indicate an Anglophone retrieval bias (e.g., models answering Hindi queries cite English Wikipedia more than any Hindi outlet). Second, retrieval, not reasoning, failures drive over 70% of all errors. When models retrieve a correct source, they often extract the correct answer; the problem is to land on the right source in the first place. Third, models achieving 88-96% accuracy on well-formed questions drop to 19-70% when questions contain subtle false premises, with the most vulnerable model accepting fabricated facts 64% of the time. We also identify a detection-accuracy paradox: the best false-premise detector ranks second in adversarial accuracy (abstention ra...",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22785v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.22785v1",
-    "queried_author": "Dan Jurafsky",
-    "matching_authors": [
-      "Dan Jurafsky"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "The Distillation Game: Adaptive Attacks & Efficient Defenses",
-    "authors": [
-      "Youssef Allouah",
-      "Mahdi Haghifam",
-      "Sanmi Koyejo",
-      "Reza Shokri"
-    ],
-    "summary": "Distillation attacks create a deployment trade-off for model providers: the same outputs that make a model more useful can also make it easier to imitate. We study this trade-off through a minimax game between a utility-constrained teacher and an adaptive student. Our framework yields tractable one-sided response rules: an adaptive evaluation rule in which the student reweights high-value examples, and a teacher-side defense template that suppresses outputs most useful for distillation. From a cheap proxy for example value, we derive Product-of-Experts (PoE), a simple forward-pass-only defense that combines the teacher with a proxy student during generation. Empirically, adaptive evaluation reveals a large passive--adaptive gap: on state-of-the-art defenses, adaptive students recover substantially more capability than passive evaluation suggests on GSM8K and MATH. Under this stronger evaluation, the apparent robustness gap between expensive defenses and PoE narrows considerably, while PoE remains substantially cheaper and preserves higher-quality reasoning traces. Overall, our results suggest that strong distillation remains difficult to stop, and that progress on antidistillation should be judged against adaptive students rather than passive ones. Our code is available at: https://github.com/ysfalh/distillation-game.",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22737v3",
-    "arxiv_url": "http://arxiv.org/abs/2605.22737v3",
-    "queried_author": "Sanmi Koyejo",
-    "matching_authors": [
-      "Sanmi Koyejo"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "The efficiency-gain illusion: People underestimate the rate of AI use and overestimate its benefits on simple tasks",
-    "authors": [
-      "Sunny Yu",
-      "Myra Cheng",
-      "Ahmad Jabbar",
-      "Ilia Sucholutsky",
-      "Katherine M. Collins",
-      "Dan Jurafsky",
-      "Robert D. Hawkins"
-    ],
-    "summary": "People are increasingly turning to AI assistance for simple tasks, e.g., arithmetic, spell-check, and answering simple questions. But does AI assistance actually save users time and effort? We investigate people's propensity to use AI for cognitively simple tasks and assess whether their reliance is well-calibrated. Across three pre-registered user studies (N = 2691), we find that people frequently choose to use AI even when doing so is inefficient (i.e. provides no meaningful time or effort savings). We identify systematic miscalibration at two levels: (1) a self-estimate miscalibration where people on average believe that they are using AI less than they actually are, and (2) efficiency-gain illusions where people overestimate how much time and effort savings AI use affords. We also identify a session-level carryover effect where a participant's prior AI use leads to further AI adoption and entrenches their miscalibration about time savings. Our results shed light on the mechanisms and biases underlying people's choice of whether to use AI as well as the risk of an overreliance feedback loop.",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22687v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.22687v1",
-    "queried_author": "Dan Jurafsky",
-    "matching_authors": [
-      "Dan Jurafsky"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
-  },
-  {
-    "title": "Boundary-targeted Membership Inference Attacks on Safety Classifiers",
-    "authors": [
-      "Anthony Hughes",
-      "Alexander Goldberg",
-      "Prince Jha",
-      "Adam Perer",
-      "Nikolaos Aletras",
-      "Niloofar Mireshghallah"
-    ],
-    "summary": "Safety classifiers are essential safeguards within generative AI systems, filtering harmful content or identifying at-risk users when interacting with large language models. Despite their necessity, these models are trained on sensitive datasets including discussions of self-harm and mental health, raising important, yet poorly understood, privacy concerns. Membership inference attacks (MIAs) allow adversaries to infer membership of examples used to train models. In this work, we hypothesize that identifying the examples on which the classifier is least confident are informative for an adversary to infer membership. This reflects a localized failure of generalization, where the model relies on memorization to resolve ambiguity in the training set. To investigate this, we introduce a new boundary-targeted selection strategy that identifies low confidence examples that amplify the signal of an examples membership within a training set. Our experimental results show that an adversary can recover 19% of the conversations a safety classifier flagged as indicating user distress, at a 5% false-positive rate, on a classifier fine-tuned for detecting a user who may require emotional support. This is $3.5$ times more than attacking using state-of-the-art MIA methods alone. Finally, we characterize the boundary laying examples and show that content-based filtering is ineffective for protection, and existing noise strategies can effectively mitigate susceptibility of these examples.",
-    "published": "May 22",
-    "pdf_url": "https://arxiv.org/pdf/2605.22373v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.22373v2",
-    "queried_author": "Niloofar Mireshghallah",
-    "matching_authors": [
-      "Niloofar Mireshghallah"
-    ],
-    "published_iso": "2026-05-22T04:00:00+00:00"
   }
 ]
