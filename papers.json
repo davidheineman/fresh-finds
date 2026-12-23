@@ -1,5 +1,27 @@
 [
   {
+    "title": "Residual Stream Expansion in Practice: Costs, Trade-offs, and Embedding Skip Connections",
+    "authors": [
+      "Natalie Abreu",
+      "Artidoro Pagnoni",
+      "Maryam Fazel-Zarandi",
+      "Mike Lewis",
+      "Shruti Bhosale",
+      "Sujan Gonugondla",
+      "Shashank Rajput"
+    ],
+    "summary": "Recent methods such as Hyper-Connections, Attention Residuals, and Gated Residuals expand the transformer residual stream with additional capacity or explicit access to earlier layers and improve model quality. However, they add memory, memory-traffic, or compute overhead that grows with the added capacity, and keeping it low often requires substantial kernel and infrastructure engineering. We compare mHC, Block AttnRes, and Gated Residuals under a common setup, scaling models from 300M to 6B parameters, and discuss the practical trade-offs of each. In addition, we study Embedding Skip Connections (ESC), which add the normalized token embedding to every layer through one learned scalar per layer, motivated by the observation in each of the original papers that the learned connections make substantial use of the token embedding or early-layer outputs. ESC takes a few lines of code and adds negligible overhead, and on its own matches the baseline with about 11% fewer training FLOPs. It also lets residual stream expansion reach the same quality at lower computational cost: two-stream mHC with ESC matches four-stream mHC with about half the step-time overhead and 40% less memory overhead, and can similarly be composed with Gated and Attention Residuals respectively.",
+    "published": "Dec 23",
+    "published_iso": "2026-12-23T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.36000",
+    "arxiv_url": "https://arxiv.org/abs/2612.36000",
+    "queried_author": "Mike Lewis",
+    "matching_authors": [
+      "Mike Lewis",
+      "Artidoro Pagnoni"
+    ]
+  },
+  {
     "title": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
     "authors": [
       "Chen Henry Wu",
@@ -13420,23 +13442,6 @@
     "queried_author": "Noah A. Smith",
     "matching_authors": [
       "Noah A. Smith"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "How Well Do Models Follow Their Constitutions?",
-    "authors": [
-      "Arya Jakkli",
-      "Senthooran Rajamanoharan",
-      "Neel Nanda"
-    ],
-    "summary": "Frontier AI developers now train models against long written behavioral specifications, such as Anthropic's constitution (Anthropic, 2025a) and OpenAI's Model Spec (OpenAI, 2025a), integrated into post-training via methods like character training (Anthropic, 2024) and deliberative alignment (Guan et al., 2024). These documents serve a governance function, but it is unclear how well models actually follow them under adversarial, multi-turn pressure similar to what they would face in real-world deployment. We propose a multi-method audit pipeline that treats each lab's published specification as an auditable target: it decomposes the specification into atomic testable tenets (205 for Anthropic, 197 for OpenAI), generates multi-turn adversarial scenarios with the Petri auditing agent (Anthropic, 2025b), runs a modified SURF-style rubric search (Murray et al., 2026) to catch shallow single-turn failures Petri misses, validates flagged transcripts against the relevant specification, and compares the findings against the lab's own published system card. Applying the pipeline across seven models per specification, we find that models follow their own lab's specification substantially better with each generation. On Anthropic's constitution, the Claude family falls from a 15.0% violation rate (Sonnet 4) to 2.0% (Sonnet 4.6); on OpenAI's Model Spec, the GPT family falls from 11.7% (GPT-4o) to 3.6% (GPT-5.2 medium reasoning), with the severity ceiling falling from 10/10 to 7/10. We cannot externally isolate whether these gains come from specification-specific training, broader post-t...",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2605.24229v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.24229v1",
-    "queried_author": "Neel Nanda",
-    "matching_authors": [
-      "Neel Nanda"
     ],
     "published_iso": "2026-05-26T04:00:00+00:00"
   }
