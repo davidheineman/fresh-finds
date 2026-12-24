@@ -178,6 +178,26 @@
     ]
   },
   {
+    "title": "Plato's Key: The Shared Geometry of Language Models",
+    "authors": [
+      "Vivien Cheng",
+      "Jerry Liu",
+      "Stuart H. Sul",
+      "Yasa Baig",
+      "Morris Yau",
+      "Christopher R\u00e9"
+    ],
+    "summary": "The Platonic Representation Hypothesis posits that independently trained neural networks converge toward a shared representation of reality. If so, can a simple affine map enable one frozen large language model (LLM) to use another's hidden state as its own during inference? We introduce Plato's Key, a closed-form affine map between a donor and a recipient LLM consisting only of centering, orthogonal alignment, and uniform scaling. Across 12 base LLMs spanning eight families and 1.5B-27B parameters, Plato's Key transfers representations of held-out facts, retaining a median 72.5% of within-model transfer accuracy and performing on par with more expressive maps such as ridge regression and multilayer perceptrons. Plato's Key also composes transitively across model triples $A \\to B \\to C$ at 97.9% of direct $A \\to C$ accuracy without running $B$, and recovers stored facts a recipient fails to recall on a zero-shot prompt, which we call dark memories. These results provide functional evidence for a shared factual geometry across LLMs, pointing toward direct model-to-model communication in latent space.",
+    "published": "Dec 22",
+    "published_iso": "2026-12-22T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.33762v1",
+    "arxiv_url": "http://arxiv.org/abs/2612.33762v1",
+    "queried_author": "Christopher R\u00e9",
+    "matching_authors": [
+      "Christopher R\u00e9"
+    ]
+  },
+  {
     "title": "How Do Stories Influence Online Conversations?",
     "authors": [
       "Joel Mire",
@@ -13424,24 +13444,6 @@
     "matching_authors": [
       "J Zico Kolter",
       "Aditi Raghunathan"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "Rubato: Transcribing Piano Music with Timestamps",
-    "authors": [
-      "Nazif Can Tamer",
-      "Victoria Ebert",
-      "Guang Yang",
-      "Noah A. Smith"
-    ],
-    "summary": "We consider the conversion of musical recordings into human-readable sheet music annotated with timestamps. Such output lets a listener clearly visualize rubato (temporally expressive playing), a learner diagnose ensemble precision and timing choices against the written music, and a musicology scholar compare performance styles across recordings of the same work. We introduce (1) a prompt-conditioned encoder-decoder model, named Rubato, trained to output (2) a new textual representation for polyphonic music, named InterMo, which we designed for compatibility with sequence-to-sequence training. Our experiments demonstrate that Rubato produces timestamped piano sheet music from audio with higher notational accuracy than the best existing approaches, which are based on cascades. We find that even if the cascade is given ground-truth MIDI instead of audio, Rubato performs better, suggesting that the ceiling of existing approaches is primarily representational, not acoustic. Further, because Rubato is trained on several related tasks (with prompts), it competes with or outperforms the best single-task systems on related but simpler tasks like MIDI note grounding and beat/downbeat detection. A demo is available at https://nctamer.github.io/rubato-transcription .",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2605.24291v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.24291v1",
-    "queried_author": "Noah A. Smith",
-    "matching_authors": [
-      "Noah A. Smith"
     ],
     "published_iso": "2026-05-26T04:00:00+00:00"
   }
