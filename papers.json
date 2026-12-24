@@ -1,5 +1,87 @@
 [
   {
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "authors": [
+      "Kazuki Fujii",
+      "Hayate Iso",
+      "Yueying Li",
+      "Pavani Majety",
+      "Pantea Zardoshti",
+      "Zichao Yue",
+      "Shreya Gupta",
+      "Rahul Raman",
+      "Akash Mehra",
+      "Parth Mannan",
+      "Terry Kong",
+      "Jon Barker",
+      "Vitaly Kurin",
+      "Jorge Albericio Latorre",
+      "Preyesh Dalmia",
+      "Jonathan Raiman",
+      "Saurabh Mishra",
+      "Ashwath Aithal",
+      "Mohammad Shoeybi",
+      "Bita Darvish Rouhani"
+    ],
+    "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing $W_{\\max}$ yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight $W_{\\max}$ settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by $1.80$--$2.15\\times$, reduces 300-step wall-clock time by $1.70$--$2.11\\times$, and accelerates time to target AIME accuracy by $1.47$--$2.24\\times$ at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward...",
+    "published": "Dec 24",
+    "published_iso": "2026-12-24T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.39594",
+    "arxiv_url": "https://arxiv.org/abs/2612.39594",
+    "queried_author": "Mohammad Shoeybi",
+    "matching_authors": [
+      "Mohammad Shoeybi"
+    ]
+  },
+  {
+    "title": "What Makes a Good Harness for Robot-Use Agents?",
+    "authors": [
+      "Hengyi Liu",
+      "Jiawei Gu",
+      "Linjie Li",
+      "Benlin Liu",
+      "Kangrui Wang",
+      "Yiming Liu",
+      "Xiang Fan",
+      "Manling Li",
+      "Ranjay Krishna"
+    ],
+    "summary": "When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that cannot wait for the model's next reply. For actions that would be hard to undo, the model should use the program to check its plan before the robot moves. We build Robo-Pi, a simple, extensible harness that runs the model's code in a persistent Python workspace. Its core can schedule a controller to read sensors and adjust commands while the model reasons. Before issuing a motion command, the program can use saved depth maps and camera calibration to check a planned path for collisions. Skills written in plain text can guide the choice of checks, and the program can call learned control policies as tools. With GPT-6.1 Sol at high reasoning effort, Robo-Pi closely matched Codex's success rate across all 481 Embodied First Exam (EFE) Standard core tasks. It used 48.8% fewer input tokens per trial. Robo-Pi's simple, modular design provides a common baseline for studying what makes a good harness for robot use. The harness should let the program correct actions between model calls and supply tools the model struggles to replace with its own code.",
+    "published": "Dec 24",
+    "published_iso": "2026-12-24T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.38661",
+    "arxiv_url": "https://arxiv.org/abs/2612.38661",
+    "queried_author": "Ranjay Krishna",
+    "matching_authors": [
+      "Ranjay Krishna"
+    ]
+  },
+  {
+    "title": "WSDM Cup: Writing Agents for Community Notes",
+    "authors": [
+      "Brad Miller",
+      "Nikil Selvam",
+      "Jay Baxter",
+      "Jiansong Chao",
+      "Soham De",
+      "Sophie Hilgard",
+      "Haiwen Li",
+      "Michiel Bakker",
+      "Keith Coleman",
+      "Sanmi Koyejo",
+      "Ellen Vitercik"
+    ],
+    "summary": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displacing professional fact-checkers. Contributors rate proposed notes, often containing one or two sentences with supporting links. An open-source algorithm identifies notes rated Helpful from different perspectives, which show broadly on X alongside the associated post. Community Notes allows proposed notes from humans and AI via a public API. AI note writing has achieved scale and improved coverage: among posts displaying a Helpful note, 64% include a Helpful note written by AI, including 48% that have no human proposed note. Simultaneously, AI note writing faces challenges: when a proposed human note is available, only 31% of posts with a Helpful note include a Helpful note written by AI. The WSDM Cup on Writing Agents for Community Notes encourages research addressing fundamental challenges that constrain AI note writing. Note writing agents must research potentially misleading posts, draft concise notes with added context and predict whether human contributors will find the added context helpful. Participants operate agents, supported by a model of their choice, to submit notes on the production Community Notes system to be evaluated by humans through Community Notes' bridging-based scoring system, yielding direct impact on millions of people. The organizers provide an open-source...",
+    "published": "Dec 24",
+    "published_iso": "2026-12-24T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.39668",
+    "arxiv_url": "https://arxiv.org/abs/2612.39668",
+    "queried_author": "Sanmi Koyejo",
+    "matching_authors": [
+      "Sanmi Koyejo"
+    ]
+  },
+  {
     "title": "Residual Stream Expansion in Practice: Costs, Trade-offs, and Embedding Skip Connections",
     "authors": [
       "Natalie Abreu",
@@ -13386,64 +13468,6 @@
     "queried_author": "Sanmi Koyejo",
     "matching_authors": [
       "Sanmi Koyejo"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "Building Better Activation Oracles",
-    "authors": [
-      "Jan Bauer",
-      "Celeste De Schamphelaere",
-      "Adam Karvonen",
-      "Niclas Luick",
-      "Neel Nanda"
-    ],
-    "summary": "Activation Oracles (AOs) are promising methods for interpreting residual stream activations. However, current AOs face important issues, such as hallucinations and vagueness. Additionally, text-inversion confounds make them hard to evaluate. To this end, we improve the Activation Oracle (AO) training regime in four ways: training on on-policy rollouts, improving the conversational dataset, feeding more layers and an improvement to the injection formula. The capability improvements are marginal, but quality of life improvements are quite substantial. In addition, we open source the first comprehensive evaluation suite for AO quality, which we call AObench. Overall, we hope that our work sets a foundation that helps improve AOs and other models in the paradigm of scalable, end-to-end interpretability.",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2606.02609v2",
-    "arxiv_url": "http://arxiv.org/abs/2606.02609v2",
-    "queried_author": "Neel Nanda",
-    "matching_authors": [
-      "Neel Nanda"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "Found in Conversation: LLMs Teach Themselves to Close the Multi-Turn Gap",
-    "authors": [
-      "Tianlang Chen",
-      "Shirley Wu",
-      "Jure Leskovec"
-    ],
-    "summary": "Large Language Model (LLM) interactions are typically underspecified, with users clarifying all necessary details across multiple conversational turns. Yet recent work shows that LLMs perform far worse in this multi-turn setting than in a single turn with same information being available at once, a phenomenon termed \"Lost-in-Conversation.\" However, bridging this gap effectively remains an open problem. Here we introduce Found in Conversation (FiC), a training framework where a model teaches itself to find and recover its single-turn competence given underspecified multi-turn prompts. We develop View-Asymmetric Self-Distillation, which distills across two views of the same task information--single-turn view for the teacher, multi-turn view for the student--transferring strong single-turn behavior into weak multi-turn behavior. This requires no stronger external teacher, which is unavailable as even frontier LLMs exhibit this gap. Across model families (Llama, Qwen, Phi, and OLMo) and sizes (3B-14B), FiC recovers at least 92% of single-turn performance and reaches 100% on two Llama backbones, yielding more efficient and helpful multi-turn conversations with single-turn capabilities intact.",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2605.24432v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.24432v1",
-    "queried_author": "Jure Leskovec",
-    "matching_authors": [
-      "Jure Leskovec"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "Understanding and Mitigating Premature Confidence for Better LLM Reasoning",
-    "authors": [
-      "Jingchu Gai",
-      "Guanning Zeng",
-      "Christina Baek",
-      "Chen Wu",
-      "J. Zico Kolter",
-      "Andrej Risteski",
-      "Aditi Raghunathan"
-    ],
-    "summary": "Long chains of thought (CoT) from current language models frequently contain logical gaps and unjustified leaps, limiting the gains from additional test-time compute. Improving reasoning quality directly would require process reward models, but the step-level annotations needed to train them are expensive and scarce. We find such a signal in how the model's confidence evolves during reasoning: premature confidence, the tendency to commit to an answer early and use the remaining tokens to rationalize it, strongly predicts flawed reasoning across tasks and model scales. We exploit this in progressive confidence shaping, a reinforcement learning objective that trains models to update their confidence as they reason rather than commit early -- rewarding gradual confidence growth and penalizing early commitment, with no external labels or reward models. The method improves accuracy and reasoning quality from 1.5B to 8B parameters across arithmetic (Countdown), math (DAPO, AIME), and science (ScienceQA): on Countdown, accuracy improves 3.2x (+42.0pp) and flawed reasoning drops 48pp; on AIME, Pass@64 improves 6.6pp. Consistent with this mechanism, the method also improves faithfulness: on a safety benchmark, our models more transparently surface misleading content in their reasoning traces rather than concealing it. Controlled experiments reveal that the problem and its remedy scale together: premature confidence grows with model size and task difficulty, and so do the gains from addressing it.",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2605.24396v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.24396v2",
-    "queried_author": "J Zico Kolter",
-    "matching_authors": [
-      "J Zico Kolter",
-      "Aditi Raghunathan"
     ],
     "published_iso": "2026-05-26T04:00:00+00:00"
   }
