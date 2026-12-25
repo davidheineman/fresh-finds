@@ -1,5 +1,25 @@
 [
   {
+    "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+    "authors": [
+      "Huanran Chen",
+      "Kaiyue Wen",
+      "Haodong Wen",
+      "Ke Shen",
+      "Kaifeng Lyu",
+      "Jun Zhu"
+    ],
+    "summary": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four striking phenomena: (i) the learning rate multiplied by the maximal Hessian eigenvalue can remain far above the classical stability threshold of 2, while its directional counterpart continues to oscillate around 2; (ii) projecting out the leading Hessian eigenvector to suppress oscillations either triggers severe loss spikes or fails to accelerate optimization; (iii) moving along the leading Hessian eigenvector achieves surprisingly little loss reduction; and (iv) model merging fails to replace learning rate decay despite its superior asymptotic convergence rate on noisy quadratic models. To understand these phenomena, we turn to one of the simplest nonquadratic models, logistic regression with only two training examples. We prove that gradient descent can sustain arbitrarily large supercritical sharpness over any prescribed horizon while more than halving the loss. The key insight is that while sharpness remains high, the samples dominating the local curvature change at every step, inducing dramatic Hessian rotation. We further discover a strong dependence of Hessian rotation on the learning rate in LLM pretraining. Under full-batch gradient descent, the sharpe...",
+    "published": "Dec 25",
+    "published_iso": "2026-12-25T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.40275",
+    "arxiv_url": "https://arxiv.org/abs/2612.40275",
+    "queried_author": "Kaiyue Wen",
+    "matching_authors": [
+      "Kaiyue Wen"
+    ]
+  },
+  {
     "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
     "authors": [
       "Kazuki Fujii",
@@ -13445,29 +13465,6 @@
     "queried_author": "Tri Dao",
     "matching_authors": [
       "Tri Dao"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
-  },
-  {
-    "title": "AI Cartography: Mapping the Latent Landscape of AI Benchmark Ecosystems",
-    "authors": [
-      "Michael Hardy",
-      "Anka Reuel",
-      "Lijin Zhang",
-      "Jodi M. Casabianca",
-      "Sang Truong",
-      "Yash Dave",
-      "Hansol Lee",
-      "Benjamin Domingue",
-      "Sanmi Koyejo"
-    ],
-    "summary": "While aggregate leaderboard scores drive AI development, they contain substantial measurement noise whose sources and magnitudes remain unquantified, making it unclear when rankings reflect genuine capability differences versus evaluation artifacts. We introduce a framework for measuring the latent landscape in AI benchmark ecosystems. Applying Confirmatory Factor Analysis (CFA) and Generalizability Theory to 4,000+ models from the Open LLM Leaderboard, we decompose sources of ranking variance and establish: (1) structures assumed in current reporting practice underestimate the strength of relationships between benchmarks; (2) evidence of local dependence among leaderboard items, undermining uses of benchmarks as measurement instruments under current scoring systems; (3) contributor metadata explains more rank-relevant variance ($\\approx9\\%$) than architecture or deployment categories in this context; (4) a manifest-score \"scaling law\" slope has low reliability ($R_\u03b2=0.53$); by contrast, the latent general-factor size slope is highly stable across ecosystem controls ($R_g=0.97$). We are able to provide unique insights into benchmark dynamics, such as which benchmarks are a function of LLM size and which can be oppositely impacted by post-training practices. We provide actionable diagnostics to determine how benchmark rankings can be trusted and how benchmark design can be improved.",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2605.25272v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.25272v1",
-    "queried_author": "Sanmi Koyejo",
-    "matching_authors": [
-      "Sanmi Koyejo"
     ],
     "published_iso": "2026-05-26T04:00:00+00:00"
   }
