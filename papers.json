@@ -50,6 +50,22 @@
     ]
   },
   {
+    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+    "authors": [
+      "Yilun Hua",
+      "Yoav Artzi"
+    ],
+    "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the computation. We treat routing as a contextual bandit problem, and experiment with several non-stationary data stream distributions. Experiments demonstrate the effectiveness of our method, and show that competing incentives can be balanced to significantly advance the Pareto efficiency of LLM serving, even without access to the teacher's logits (i.e., with API models).",
+    "published": "Dec 29",
+    "published_iso": "2026-12-29T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.45373",
+    "arxiv_url": "https://arxiv.org/abs/2612.45373",
+    "queried_author": "Yoav Artzi",
+    "matching_authors": [
+      "Yoav Artzi"
+    ]
+  },
+  {
     "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
     "authors": [
       "Huanran Chen",
@@ -13458,25 +13474,5 @@
       "Yejin Choi"
     ],
     "published_iso": "2026-05-27T04:00:00+00:00"
-  },
-  {
-    "title": "Forgetting in Language Models: Capacity, Optimization, and Self-Generated Replay",
-    "authors": [
-      "Martin Marek",
-      "Dongkyu Cho",
-      "Shikai Qiu",
-      "Rumi Chunara",
-      "Pavel Izmailov",
-      "Andrew Gordon Wilson"
-    ],
-    "summary": "Models trained on a new task typically degrade on prior tasks, a phenomenon known as forgetting. Traditionally, mitigating forgetting has required replaying stored exemplars from prior tasks, which is often impractical. By contrast, language models can sample from their own training distribution, and we show that these self-generated samples serve as effective replay data, nearly eliminating forgetting. We find that forgetting nonetheless persists when the model has little remaining capacity: models pretrained close to saturation cannot absorb new information without overwriting prior knowledge. When capacity is not the limiting factor, low learning rates reduce forgetting but require substantially more training steps. Replay breaks this tradeoff, enabling fast, high-learning-rate finetuning without forgetting.",
-    "published": "May 26",
-    "pdf_url": "https://arxiv.org/pdf/2605.26097v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.26097v1",
-    "queried_author": "Pavel Izmailov",
-    "matching_authors": [
-      "Pavel Izmailov"
-    ],
-    "published_iso": "2026-05-26T04:00:00+00:00"
   }
 ]
