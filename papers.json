@@ -122,6 +122,30 @@
     ]
   },
   {
+    "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+    "authors": [
+      "Jon Saad-Falcon",
+      "Avanika Narayan",
+      "Catherine Deng",
+      "Ravenor Davion",
+      "Elliot Slusky",
+      "Amirreza Zeinali",
+      "Matthew Hart",
+      "John Hennessy",
+      "Azalia Mirhoseini",
+      "Christopher R\u00e9"
+    ],
+    "summary": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whethe...",
+    "published": "Dec 29",
+    "published_iso": "2026-12-29T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.42955v1",
+    "arxiv_url": "http://arxiv.org/abs/2612.42955v1",
+    "queried_author": "Christopher R\u00e9",
+    "matching_authors": [
+      "Christopher R\u00e9"
+    ]
+  },
+  {
     "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
     "authors": [
       "Huanran Chen",
@@ -13423,25 +13447,5 @@
       "Sanmi Koyejo"
     ],
     "published_iso": "2026-05-28T04:00:00+00:00"
-  },
-  {
-    "title": "Algorithmic Monocultures in Hiring",
-    "authors": [
-      "Rishi Bommasani",
-      "Sarah H. Bana",
-      "Kathleen A. Creel",
-      "Dan Jurafsky",
-      "Percy Liang"
-    ],
-    "summary": "Many employers screen job applicants with algorithms built by the same few algorithm vendors. We hypothesize that algorithmic monoculture leads to the same individuals and members of the same racial groups facing rejection. We acquire and analyze a novel dataset of 3 million applicants submitting 4 million applications where all the applications are screened by algorithms built by the same vendor. We find clear racial disparities in applicant outcomes. Of all applications submitted by Asian and Black applicants, 14.74% and 25.87% are submitted to positions that adversely impact Asian and Black applicants, respectively, according to U.S. employment discrimination standards. Individuals also receive homogeneous outcomes: 4% of all applicants who apply to 10 positions are recommended for rejection from all positions, a rate higher than expected by chance. To better understand this homogeneity, we leverage the deterministic replicability of hiring algorithms to generate the outcomes applicants would have received if they applied to all positions. We show that applicants would need to apply widely in order to ensure their applications are considered by a human",
-    "published": "May 27",
-    "pdf_url": "https://arxiv.org/pdf/2605.27371v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.27371v1",
-    "queried_author": "Dan Jurafsky",
-    "matching_authors": [
-      "Dan Jurafsky",
-      "Percy Liang"
-    ],
-    "published_iso": "2026-05-27T04:00:00+00:00"
   }
 ]
