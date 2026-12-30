@@ -1,5 +1,23 @@
 [
   {
+    "title": "Toner: Improving Muon and AdamW with Input Geometry",
+    "authors": [
+      "Mohamad Amin Mohamadi",
+      "Kaiyue Wen",
+      "Tianhao Wang",
+      "Zhiyuan Li"
+    ],
+    "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, paired with weight decay shaped by the outer factor. Although the coordinate derivation uses equal exponents on both sides, the inner and outer factors play distinct roles: the inner factor primarily reorients the update, while the outer factor rescales output changes along each input direction. Decoupling the two exponents to use stronger inner than outer preconditioning works markedly better in practice. The same preconditioning rule extends to AdamW (AdamT) with equal exponents. Across Marin and modded-nanoGPT pretraining, MuonT (up to 1.2B parameters) and AdamT (up to 520M) match or improve on their base optimizers, with larger gains at larger batch sizes. At 1.2B, MuonT saves an estimated 13.0% of tokens at a 4M-token batch while adding under 2% to training time, and 22.5% at an 8M-token batch; at 130M, it beats Muon using one-third fewer updates at the same token budget.",
+    "published": "Dec 30",
+    "published_iso": "2026-12-30T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.47176v1",
+    "arxiv_url": "http://arxiv.org/abs/2612.47176v1",
+    "queried_author": "Kaiyue Wen",
+    "matching_authors": [
+      "Kaiyue Wen"
+    ]
+  },
+  {
     "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
     "authors": [
       "Benedikt Schink",
@@ -13449,29 +13467,6 @@
       "Luke Zettlemoyer",
       "Pang Wei Koh",
       "Ranjay Krishna"
-    ],
-    "published_iso": "2026-05-27T04:00:00+00:00"
-  },
-  {
-    "title": "SurfDesign: Effective Protein Design on Molecular Surfaces",
-    "authors": [
-      "Fang Wu",
-      "Shuting Jin",
-      "Xiangru Tang",
-      "Mark Gerstein",
-      "Xiangxiang Zeng",
-      "Yejin Choi",
-      "Jure Leskovec",
-      "Jinbo Xu"
-    ],
-    "summary": "Protein function is largely determined by molecular surface geometry and physicochemical complementarity, yet most protein design methods condition only on backbone structure. We introduce SurfDesign, a surface-conditioned protein design framework that models molecular surfaces as continuous geometric manifolds and integrates them with pretrained protein language models. SurfDesign employs surface-based equivariant message passing to capture surface normals, curvature, and directional geometry, together with a parameter-efficient fine-tuning strategy. Focusing on functional protein design, we show that SurfDesign consistently outperforms prior surface-conditioned and backbone-only methods on de novo binder and enzyme design benchmarks. We also report strong performance on inverse-folding benchmarks as a diagnostic of structural compatibility. Our results highlight manifold-aware surface representations as a principled foundation for functional protein and enzyme design. Code is available at https://github.com/smiles724/SurfDesign.",
-    "published": "May 27",
-    "pdf_url": "https://arxiv.org/pdf/2606.07567v1",
-    "arxiv_url": "http://arxiv.org/abs/2606.07567v1",
-    "queried_author": "Jure Leskovec",
-    "matching_authors": [
-      "Jure Leskovec",
-      "Yejin Choi"
     ],
     "published_iso": "2026-05-27T04:00:00+00:00"
   }
