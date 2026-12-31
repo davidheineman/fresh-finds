@@ -1,5 +1,79 @@
 [
   {
+    "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+    "authors": [
+      "Souradip Chakraborty",
+      "Noah Ziems",
+      "Furong Huang",
+      "Meng Jiang",
+      "Amrit Singh Bedi",
+      "Omar Khattab"
+    ],
+    "summary": "Typical LLM post-training algorithms operate $\\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They rely on $\\textit{privileged information}$ (e.g., labeled final answer or execution feedback) to $\\textit{evaluate}$ rollouts but not for $\\textit{finding}$ rollouts worth learning from in the first place. Can we leverage privileged information to actively sample the rollouts that on-policy RL wants to stumble upon through sheer compute? We introduce Pedagogical RL, a simple recipe for training LLMs to convert access to privileged information into self-teachable rollouts, i.e. correct attempts whose every step is reachable by the model without privileged information. This outperforms on-policy RL and on-policy self-distillation on reasoning and agentic tasks that are difficult for the LLMs being trained, in most cases improving 3B--14B models by over $\\textbf{10--40%}$ in regression, coding, and competition math and by over $\\textbf{170--200%}$ in molecule generation and agentic search.",
+    "published": "Dec 31",
+    "published_iso": "2026-12-31T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.47284",
+    "arxiv_url": "https://arxiv.org/abs/2612.47284",
+    "queried_author": "Omar Khattab",
+    "matching_authors": [
+      "Omar Khattab"
+    ]
+  },
+  {
+    "title": "Learning When to Forget at Long Contexts",
+    "authors": [
+      "Jatin Prakash",
+      "Aviv Bick",
+      "Luke McDermott",
+      "Rajesh Ranganath",
+      "Albert Gu",
+      "Nimit Sohoni"
+    ],
+    "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding entirely (NoPE) keeps every token reachable, but without any recency bias language modeling suffers. Neither approach suits every query token: some need local context, others need distant information. Since attention keeps every past token in the cache already, each query could set its own decay at read time. To do just that, we introduce Query-Dependent Decay (QDecay), a controller that sets the strength of the decay for each query: keeping it to favor recent tokens, or removing it entirely to recover NoPE. Applied to ALiBi, QDecay keeps perplexity stable through 16x the training length, where every other tested encoding degrades. On RULER recall tasks, it beats every baseline by at least 17 absolute points at 32K and 64K, and after context extension to 128K, it more than doubles the recall of the strongest baseline. These gains come at no cost at short context, where QDecay matches the best tested encodings and outperforms RoPE. QDecay adds under 0.1% parameters, and is fully compatible with fast FlashAttention-style algorithms. Our efficient kernels are available at https://github.com/bicycleman15/qdecay",
+    "published": "Dec 31",
+    "published_iso": "2026-12-31T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.49109",
+    "arxiv_url": "https://arxiv.org/abs/2612.49109",
+    "queried_author": "Albert Gu",
+    "matching_authors": [
+      "Albert Gu"
+    ]
+  },
+  {
+    "title": "Machine Studying",
+    "authors": [
+      "Jacob Xiaochen Li",
+      "Rick Battle",
+      "Omar Khattab"
+    ],
+    "summary": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+    "published": "Dec 31",
+    "published_iso": "2026-12-31T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.47254",
+    "arxiv_url": "https://arxiv.org/abs/2612.47254",
+    "queried_author": "Omar Khattab",
+    "matching_authors": [
+      "Omar Khattab"
+    ]
+  },
+  {
+    "title": "OpenPerspectiveAPI: Open Distillations of the Perspective API",
+    "authors": [
+      "Hewen Xu",
+      "Joel Mire",
+      "Maarten Sap"
+    ],
+    "summary": "Perspective API (P-API) has long served as a standard tool for measuring toxicity and other conversational attributes in text, but it is a closed service and is scheduled to shut down at the end of 2026. We present OpenPerspectiveAPI (OpenP-API), an open model distilled from P-API that predicts 20 of its attributes: 6 toxicity attributes in all 18 languages that P-API supports, and 2 sexual/romantic, 7 bridging, and 5 divisive attributes in English, the only language in which P-API provides them. We build a dataset of 38.5M instances from 147 datasets, each scored by P-API, and train a 140M-parameter mmBERT-small model on it. On held-out test data, OpenP-API reproduces P-API's scores with a micro-averaged mean absolute error (MAE) of .030 across all 20 attributes, remains close to P-API on datasets unseen during training, and ranks texts far more similarly to P-API than existing open toxicity classifiers. Evaluated against human toxicity labels, it is as accurate as P-API itself (macro AUC .846 vs. .845). To inform responsible use, we report performance across languages, domains, and attributes, and we release the model on Hugging Face, along with two variants trained on more permissively licensed data and a drop-in API wrapper.",
+    "published": "Dec 31",
+    "published_iso": "2026-12-31T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.48737",
+    "arxiv_url": "https://arxiv.org/abs/2612.48737",
+    "queried_author": "Maarten Sap",
+    "matching_authors": [
+      "Maarten Sap"
+    ]
+  },
+  {
     "title": "Toner: Improving Muon and AdamW with Input Geometry",
     "authors": [
       "Mohamad Amin Mohamadi",
@@ -13370,82 +13444,5 @@
       "Aditi Raghunathan"
     ],
     "published_iso": "2026-05-29T04:00:00+00:00"
-  },
-  {
-    "title": "How's it going? Reinforcement learning in language models recruits a functional welfare axis",
-    "authors": [
-      "Andy Q Han",
-      "David J. Chalmers",
-      "Pavel Izmailov"
-    ],
-    "summary": "How does reinforcement learning shape a language model's internal representations? We present evidence that RL recruits a pre-existing representation of functional welfare: an estimate of how well or badly the system is doing, relative to its goals. We train several language models in a novel, semantically neutral maze environment. We then extract concept vectors for rewarded and punished trajectories, and evaluate those vectors in settings unrelated to the maze environment. The punishment vector behaves like a representation of negative welfare: it promotes failure and impossibility tokens, it aligns with negative emotion concepts, it negatively tracks goal-achievement, and steering with it induces negative self-reports, pathological backtracking, refusal, and uncertainty. The positive reward vector behaves as the mirror image, and the two are nearly antiparallel. These effects are robust when controlling for tile-to-reward mapping, scale, instruct tuning, RL training algorithm, model family, and LoRA versus full-finetuning, and largely persist when we replace RL with supervised fine-tuning. Importantly, the vectors are effective in models before they have undergone maze training. Combined with observations that the effects also appear in pretrain-only models, we therefore argue that this functional welfare axis pre-exists post-training: it is recruited, rather than created, by post-training. While we make no claims about any experience of welfare, the axis offers a demonstration that minimal reward signals can broadly affect model behavior by recruiting pre-existing welfa...",
-    "published": "May 29",
-    "pdf_url": "https://arxiv.org/pdf/2605.30232v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.30232v1",
-    "queried_author": "Pavel Izmailov",
-    "matching_authors": [
-      "Pavel Izmailov"
-    ],
-    "published_iso": "2026-05-29T04:00:00+00:00"
-  },
-  {
-    "title": "Why Larger Models Learn More: Effects of Capacity, Interference, and Rare-Task Retention",
-    "authors": [
-      "Jing Huang",
-      "Daniel Wurgaft",
-      "Rachit Bansal",
-      "Laura Ruis",
-      "Naomi Saphra",
-      "David Alvarez-Melis",
-      "Andrew Kyle Lampinen",
-      "Christopher Potts",
-      "Ekdeep Singh Lubana"
-    ],
-    "summary": "Larger models learn tasks smaller models do not. What drives this phenomenon? We develop a simple phenomenological argument that power-law scaling already suggests that a larger model will be able to learn a part of the data distribution that a smaller model fails to learn, even with infinite training data. To validate this claim and identify its causes, we study the effects of model scaling on a synthetic setup consisting of a mixture of tasks that show monotonic scaling curves. The results point to a data-induced competition over resources (neurons). Specifically, smaller models allocate their neurons to high frequency or low complexity tasks, and so they learn solutions that perform poorly on rare and complex tasks. Moreover, this happens even when solutions capable of expressing the desired task exist. We then assess how a larger model circumvents this data-centric bottleneck, finding that it traces to a reduced interference mechanism: larger models can allocate enough resources to common tasks that the gradient updates for those tasks become weak, which means that they do not overwrite rare-task features as they slowly accumulate. Finally, to further validate these claims, we pretrain OLMo models (4M to 4B parameters) on novel tasks of varying frequency and complexity. The results mirror those from our synthetic data experiments: only the larger OLMo models learn the infrequent and complex tasks, and these larger models embed more task features in their representations and show less gradient interference between tasks. Overall, we offer a data-centric account of why la...",
-    "published": "May 29",
-    "pdf_url": "https://arxiv.org/pdf/2605.29548v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.29548v2",
-    "queried_author": "Christopher Potts",
-    "matching_authors": [
-      "Christopher Potts"
-    ],
-    "published_iso": "2026-05-29T04:00:00+00:00"
-  },
-  {
-    "title": "Offloading Score: Measuring AI Reliance Through Counterfactual Workflows",
-    "authors": [
-      "Vishakh Padmakumar",
-      "Lujain Ibrahim",
-      "Zora Zhiruo Wang",
-      "Jennifer Wang",
-      "Q. Vera Liao",
-      "Diyi Yang"
-    ],
-    "summary": "AI tools are increasingly integrated into real-world workflows. However, existing measures of reliance on these tools focus on AI output adoption or on self-reported indicators, rather than how task effort is distributed between users and tools. Here, we introduce offloading score, a measure of reliance that quantifies the fraction of cognitive effort offloaded to an AI tool. Offloading Score is simulation-based -- we construct a counterfactual workflow by estimating how the user would have completed the task without the tool, and then computing the fraction of steps saved by using the tool. We validate offloading score through intrinsic evaluations of metric validity, and a controlled user study ($n=40$) with developers performing programming tasks using AI tools. We vary time pressure to test whether reliance measures capture the known increase in reliance under time pressure. We show that offloading score detects significantly higher reliance in time-constrained settings ($+43\\%$, $p=0.018$), while usage-based and self-reported baseline measures of reliance do not distinguish the conditions. We complement this with descriptive insights showing that higher reliance manifests as greater delegation of subtasks to the tool and more direct reuse of AI outputs. Finally, we demonstrate an approach of using offloading score in combination with target outcomes of a task (e.g., code understanding) to identify when reliance may be (in)appropriate. Our framework offers two contributions: an instrument users can apply to measure and reflect on their own reliance, and a quantitative s...",
-    "published": "May 29",
-    "pdf_url": "https://arxiv.org/pdf/2605.29392v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.29392v1",
-    "queried_author": "Diyi Yang",
-    "matching_authors": [
-      "Diyi Yang"
-    ],
-    "published_iso": "2026-05-29T04:00:00+00:00"
-  },
-  {
-    "title": "Is Backpropagation Optimal? When Synthetic Gradients Improve Sample Efficiency",
-    "authors": [
-      "Yibo Jacky Zhang",
-      "Zeyu Tang",
-      "Sanmi Koyejo"
-    ],
-    "summary": "Backpropagation is the default learning rule for artificial neural networks and is often treated as the settled approach whenever differentiability is available. In this work, we revisit this convention through a theoretical lens of sample efficiency. We introduce a unified vectorized feedback framework for loss-based and reward-based learning on computational graphs, in which synthetic gradients emerge as a natural alternative to backpropagation. We characterize the conditions under which synthetic gradients can achieve a lower gradient-estimation mean squared error than backpropagation. We construct examples illustrating that this sample efficiency advantage can be arbitrarily large. Experiments on contextual bandits and reinforcement learning tasks demonstrate the potential of our theoretical findings.",
-    "published": "May 28",
-    "pdf_url": "https://arxiv.org/pdf/2605.27946v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.27946v1",
-    "queried_author": "Sanmi Koyejo",
-    "matching_authors": [
-      "Sanmi Koyejo"
-    ],
-    "published_iso": "2026-05-28T04:00:00+00:00"
   }
 ]
