@@ -130,6 +130,25 @@
     ]
   },
   {
+    "title": "Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context",
+    "authors": [
+      "Yunze Xiao",
+      "Haokai Zhao",
+      "Lizhen Qu",
+      "Niloofar Mireshghallah",
+      "Hyunwoo Kim"
+    ],
+    "summary": "The same information may be essential to one recipient yet confidential to another. Can language models adapt their disclosure decisions accordingly? We introduce Privasis Enterprise, a benchmark and training corpus for need-to-know sanitization. By pairing different sharing requests for identical documents, we evaluate whether models correctly preserve a fact in one context and withhold it in another (Swap). Even with explicit guidance, models frequently remove necessary information. Without such guidance, Swap declines across all evaluated general-purpose models. Our trained 4B span editor achieves higher full compliance than GPT-5.6 Sol and Kimi-K3 with explicit guidance and improves context-only Swap from 1.0% to 39.8%. Yet it still leaks protected information in 84.1% of context-only requests, highlighting the gap between adapting individual disclosure decisions and reliably sanitizing entire document collections.",
+    "published": "Dec 30",
+    "published_iso": "2026-12-30T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.45799v1",
+    "arxiv_url": "http://arxiv.org/abs/2612.45799v1",
+    "queried_author": "Niloofar Mireshghallah",
+    "matching_authors": [
+      "Niloofar Mireshghallah"
+    ]
+  },
+  {
     "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
     "authors": [
       "Benedikt Schink",
@@ -13426,22 +13445,6 @@
     "queried_author": "Yejin Choi",
     "matching_authors": [
       "Yejin Choi"
-    ],
-    "published_iso": "2026-05-29T04:00:00+00:00"
-  },
-  {
-    "title": "Self-Trained Verification for Training- and Test-Time Self-Improvement",
-    "authors": [
-      "Chen Henry Wu",
-      "Aditi Raghunathan"
-    ],
-    "summary": "Self-improvement at scale has been a longstanding goal for reasoning models, and there are two natural places to do it: at test time, through verification-refinement (V-R) loops; and at training time, through self-training methods. Both are gated by the same bottleneck: the verifier. V-R loops stall when verifier scores inflate while accuracy stagnates, and when feedback is too generic to act on; self-training fails similarly when bad self-generated data are added to training. Better verification would unlock both, but the capability we want to train, i.e., catching self-generated errors, lacks training signal. To address this challenge, we propose self-trained verification (STV). Our key observation is that, while a model cannot catch these errors alone, it can when shown the reference solution. We turn this asymmetry into a supervision target and train the verifier to imitate a more informed version of itself. At test time, STV substantially improves V-R loops on hard problems, while alternatives (e.g., SFT, RL on verifier scores, and even meta-verifiers) do not. STV roughly doubles accuracy on hard math and lifts it 14x on scientific reasoning tasks (1.5% to 21%). At training time, we additionally train the generator using RL with STV verifier's feedback inside the V-R loop - a procedure we call verifier-in-the-loop training (ViL). Starting from an RL-converged generator, ViL yields a further 33% gain in pass@1. More notably, the generator's standalone pass@1, with no verifier at test time, climbs 30% relative past where standard RL had converged. Hence, the next frontie...",
-    "published": "May 29",
-    "pdf_url": "https://arxiv.org/pdf/2605.30290v2",
-    "arxiv_url": "http://arxiv.org/abs/2605.30290v2",
-    "queried_author": "Aditi Raghunathan",
-    "matching_authors": [
-      "Aditi Raghunathan"
     ],
     "published_iso": "2026-05-29T04:00:00+00:00"
   }
