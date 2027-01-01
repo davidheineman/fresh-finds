@@ -1,5 +1,53 @@
 [
   {
+    "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+    "authors": [
+      "Lexin Zhou",
+      "Michel Liao",
+      "Ruiyu Wang",
+      "Kaiqu Liang",
+      "Boyi Wei",
+      "Zeyu Shen",
+      "Wenhao Chai",
+      "James Zhang",
+      "Luxi He",
+      "Hayoung Jung",
+      "Siji Chen",
+      "Bo Peng",
+      "Narutatsu Ri",
+      "Chenyue Li",
+      "Kylie Zhang",
+      "Zirui Cheng",
+      "Joie Zhang",
+      "Zhuofu Chen",
+      "Zhifei Li",
+      "Jiashi Yin",
+      "Ethan Kim",
+      "Chengyue Zhang",
+      "Kincaid MacDonald",
+      "Nimra Nadeem",
+      "Patty Liu",
+      "Naicheng He",
+      "Sunny Yu",
+      "Kei Yasoda",
+      "Kai Yamagami",
+      "Blossom Metevier",
+      "Chung Peng Lee",
+      "Dominik Stammbach",
+      "Thomas L. Griffiths",
+      "Peter Henderson"
+    ],
+    "summary": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI system's performance on a new problem, given reported evaluation results. Using a model of human expectations, we evaluate five families of AI systems on a new suite of 81 diverse benchmarks, GeneralBench, and demonstrate our metric's useful properties. First, generalization surprise can identify AI systems that generalize better than others, even if they appear indistinguishable based on standard benchmark scores. Second, our metric can penalize inflated performance that cannot generalize (e.g., reward hacking, overfitting to the test set). Third, generalization surprise provides a scalable approach to identifying surprising failure patterns. We create SurpriseBench, a collection of problems on which frontier AI systems score at most 22% and fail in ways not apparent from frontier evaluations. Fourth, our metric exposes gaps in frontier model cards and identifies improvements to reduce surprise. We hope these contributions advance the frontier of AI evaluation toward generalized AI systems that match human expectations.",
+    "published": "Jan 01",
+    "published_iso": "2027-01-01T05:00:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2612.51058",
+    "arxiv_url": "https://arxiv.org/abs/2612.51058",
+    "queried_author": "Peter Henderson",
+    "matching_authors": [
+      "Peter Henderson"
+    ]
+  },
+  {
     "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
     "authors": [
       "Souradip Chakraborty",
@@ -13425,27 +13473,5 @@
       "Antoine Bosselut"
     ],
     "published_iso": "2026-06-01T04:00:00+00:00"
-  },
-  {
-    "title": "RoboWits: Unexpected Challenges for Robotic Creative Problem Solving",
-    "authors": [
-      "Chunru Lin",
-      "Hongxin Zhang",
-      "Fenghao Yu",
-      "Zhehuan Chen",
-      "Thomas L. Griffiths",
-      "Yejin Choi",
-      "David Held",
-      "Chuang Gan"
-    ],
-    "summary": "The ability to reason, adapt, and creatively solve problems under unexpected challenges is essential for robots operating in real-world environments. However, current robotic benchmarks primarily emphasize skill-level execution and provide limited insight into such cognitive reasoning capabilities. We introduce RoboWits, a bi-manual robotic benchmark designed to systematically evaluate cognitive reasoning, creative tool use, and robustness to unexpected conditions. To enable scalable construction of high-quality reasoning-centric unexpected scenarios, we propose an automated task generation pipeline formulated as a multi-agent cooperative framework, comprising agents for seed task generation and verification, metric generation, scene generation, and task mutation. Using the pipeline, we curated 30 diverse seed tasks and 208 tasks with mutations and graded difficulty across geometry, material, and assembly-based reasoning. We benchmark popular robot policies, pre-trained VLAs, and oracle-state planners. Our results reveal a significant performance gap: while pre-trained VLAs exhibit preliminary success on seed tasks after single-task fine-tuning, they struggle to perform on mutated tasks, implying their brittleness in manipulation tasks requiring reasoning, strategy adaptation, and robustness to deceptive or constrained environments. Project page is available at https://umass-embodied-agi.github.io/RoboWits.",
-    "published": "May 29",
-    "pdf_url": "https://arxiv.org/pdf/2605.30326v1",
-    "arxiv_url": "http://arxiv.org/abs/2605.30326v1",
-    "queried_author": "Yejin Choi",
-    "matching_authors": [
-      "Yejin Choi"
-    ],
-    "published_iso": "2026-05-29T04:00:00+00:00"
   }
 ]
